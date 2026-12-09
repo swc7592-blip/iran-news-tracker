@@ -1,29 +1,513 @@
 [
   {
     "type": "news_result",
-    "title": "Iranintl",
-    "url": "https://www.iranintl.com/en/liveblog/202612052272",
-    "description": "Qatar lodged a formal complaint with the United Nations on Tuesday over an Iranian attack on its liquefied natural gas tanker Umm Slal, warning that it reserved the right to take necessary measures to protect its security and interests.",
-    "age": "11 minutes ago",
-    "page_age": "2026-12-09T00:59:44",
+    "title": "\"이란, 7월 산업용 설비 해킹 공격 배후로 추정\" 英 안보장관 - 뉴스1",
+    "url": "https://www.news1.kr/world/middleeast-africa/6381756",
+    "description": "\"이란·러시아발 사이버 공격 방어 태세…비례적 대응할 것\" 지난 7월 세계 곳곳의 산업용 설비에 가해진 잇단 해킹 공격의 배후가 이란으로 추정된다고 댄 자비스 영국 안보장관이 9일(현지시간) 밝혔다.로이터통신·일간 ...",
+    "age": "2 hours ago",
+    "page_age": "2026-12-09T10:41:41",
     "profile": {
-      "name": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+      "name": "News1",
+      "url": "https://www.news1.kr/world/middleeast-africa/6381756"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "iranintl.com",
-      "hostname": "www.iranintl.com",
-      "favicon": "https://imgs.search.brave.com/rVHZNQ52u-w4ba2IPHE0G7i8K2KDqfjZn5qH-e_HpIw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGQwMDhiNGEy/MjNhYmZhYTQwYTcx/YjgyNTY5M2MzNWU4/YTI4MTkwZDZkNzdi/YzQ1ZjBjOWRiZDA2/NjIwZjBjZS93d3cu/aXJhbmludGwuY29t/Lw",
-      "path": "› en  › liveblog  › 202612052272"
+      "netloc": "news1.kr",
+      "hostname": "www.news1.kr",
+      "favicon": "https://imgs.search.brave.com/z3sl8zOsZSCwJ3iX7BSN3FuJZwTNOQA8G6ss8pH7SSc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzk1YWY2Nzdl/OGI3YjUzNDJjYjll/MjJiY2I3OTk5YTAw/MjRlNjVmMTNkNTNm/M2YxNjU1ZjNhNjJk/ZTEyMDMzMC93d3cu/bmV3czEua3Iv",
+      "path": "› world  › middleeast-africa  › 6381756"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/xIavX5aK2UjfAmkbaKgRsr2AseAyhoh7TClypGuJlTM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI2LzEwLzIzLzgx/NzUyMTcvaGlnaC5q/cGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란 최고지도자 \"美·이스라엘, 민족·종파 분열로 소요 획책\" | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20261209176200079",
+    "description": "(카이로=연합뉴스) 김상훈 특파원 = 아야톨라 모즈타바 하메네이 이란 최고지도자는 9일(현지시간) 미국과 이스라엘이 이란 내 민족·종파 간 분열...",
+    "age": "2 hours ago",
+    "page_age": "2026-12-09T10:15:52",
+    "profile": {
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20261209176200079"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20261209176200079"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/sCULEvi0o5Ehx6wZxQtTNBIS8le7VMZ2c0STxwVJkyw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc4/LnluYS5jby5rci9l/dGMvaW5uZXIvS1Iv/MjAyNi8xMi8wOS9B/S1IyMDI2MTIwOTE3/NjIwMDA3OV8wMV9p/X1A0LmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "광주 34개 정당·단체 “침략전쟁 개입 반대...국회 위장 파병안 부결하라”:자주시보",
+    "url": "https://jajusibo.com/71557",
+    "description": "6 이란, 공격 범위 아라비아해까지 넓힌다…청해부대 작전구역 포함",
+    "age": "3 hours ago",
+    "page_age": "2026-12-09T10:10:00",
+    "profile": {
+      "name": "Jajusibo",
+      "url": "https://jajusibo.com/71557"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "jajusibo.com",
+      "hostname": "jajusibo.com",
+      "favicon": "https://imgs.search.brave.com/eIx5UAFnRGIJvNjkhwuajgsE28UPP9qR4DpF4XJTFeI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTc0NjFlOTkz/OTc1OTBjMWJmNjE5/ZjRhNjkwMDQxZmNk/ODliYmRhOGQxNTQx/MjVjMGFhNDc4ZjAx/NTVkYjhmYy9qYWp1/c2liby5jb20v",
+      "path": "› 71557"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/VLXfoLkkQSurGbc67NyKOc5VaTssrJMdM2r_Rzq6kT0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/amFqdXNpYm8uY29t/L2ltZ2RhdGEvamFq/dWlsYm9fY29tLzIw/MjYxMi8yMDI2MTIw/OTAxNDk2NTYyLmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란, 연료난·독감 유행에 긴급 셧다운…\"美 하이브리드 전쟁 탓\" - 뉴스1",
+    "url": "https://www.news1.kr/world/middleeast-africa/6381727",
+    "description": "9일 관공서·공공기관 운영 중단…일반에도 공휴일 준수 지침 美 봉쇄로 의약품 반입 어려움…독감 확산에 학교 폐쇄 속출 이란이 미국과의 전쟁 장기화에 따른 연료난과 겨울철 독감 유행에 대응하기 위해 9일(현지시간) ...",
+    "age": "3 hours ago",
+    "page_age": "2026-12-09T10:02:07",
+    "profile": {
+      "name": "News1",
+      "url": "https://www.news1.kr/world/middleeast-africa/6381727"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news1.kr",
+      "hostname": "www.news1.kr",
+      "favicon": "https://imgs.search.brave.com/z3sl8zOsZSCwJ3iX7BSN3FuJZwTNOQA8G6ss8pH7SSc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzk1YWY2Nzdl/OGI3YjUzNDJjYjll/MjJiY2I3OTk5YTAw/MjRlNjVmMTNkNTNm/M2YxNjU1ZjNhNjJk/ZTEyMDMzMC93d3cu/bmV3czEua3Iv",
+      "path": "› world  › middleeast-africa  › 6381727"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/B7Zy1BDd4-CLw9Nmrzg1ox84FzUmFjVRtXfh4Yx2CGc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI2LzEyLzkvODI1/NTgzOC9oaWdoLmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "\"청해부대 파견 연장 동의안 부결하라\" - 오마이뉴스",
+    "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292996",
+    "description": "발언에 나선 유창민 ... 것은 전쟁에 대비한 조치\"라고 지적했다. 이어 \"진성준 국방위원장도 미국의 요청이 없었다고는 할 수 없다고 밝혔다\"며 \"미국의 압박에 따른 사실상의 파병\"이라고 비판했다. 유 대표는 \"파견 연장안이 통과되면 청해부대는 이란의 공격 대상이 ...",
+    "age": "3 hours ago",
+    "page_age": "2026-12-09T09:30:00",
+    "profile": {
+      "name": "OhmyNews",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292996"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "ohmynews.com",
+      "hostname": "www.ohmynews.com",
+      "favicon": "https://imgs.search.brave.com/In6gDARNzlE7xnQXhGA_9RA6hP7KAUuYzQo8VEk1xOU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNjY0MTdlODVi/ZTkwNmU5ODU4Y2Ji/OWM4YzdhNTcxNTIw/YWNkNDllMDEyYzg5/NDE5MThjYzJiZDBm/YTQzZjA5Yy93d3cu/b2hteW5ld3MuY29t/Lw",
+      "path": "› NWS_Web  › View  › at_pg.aspx"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/TTHQttrnMVkXrIPHP_rWupyr7wcFx1w6driAUD10smc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9vanNm/aWxlLm9obXluZXdz/LmNvbS9DVF9UX0lN/Ry8yMDI2LzEyMDkv/SUUwMDM3MDkzNThf/TFQuanBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "후티 공격 받은 사우디 킹덤타워 | 세계일보",
+    "url": "https://www.segye.com/newsView/20261209515485",
+    "description": "사우디아라비아 수도 리야드에 위치한 지상 99층 높이의 초고층 빌딩인 킹덤타워 인근에서 9일(현지시간) 친(親)이란 반군 후티의 공격으로 뿌연 연기가 피어오르고 있다.",
+    "age": "4 hours ago",
+    "page_age": "2026-12-09T09:13:23",
+    "profile": {
+      "name": "Sekye",
+      "url": "https://www.segye.com/newsView/20261209515485"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "segye.com",
+      "hostname": "www.segye.com",
+      "favicon": "https://imgs.search.brave.com/Qv5nhdVSSjgdEFLwGf8TCxLd3obCcDnot4K-YtdZngI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2RiNTZlMDgx/YWU1NGQzY2Y0NDIy/YTYzODQwZjZhYTRk/N2Q3ZTA3NmM2YTY2/N2NiNjhjNTg1NTVl/OWM4YTIyNC93d3cu/c2VneWUuY29tLw",
+      "path": "› newsView  › 20261209515485"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/XCXavCmhhKrpGgkgbhe1ae5SoaDObZS3irsJN2fUrMg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/c2VneWUuY29tL2Nv/bnRlbnQvaW1hZ2Uv/MjAyNi8xMi8wOS8y/MDI2MTIwOTUxNTY4/MS5qcGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "장기화된 이란전쟁 여파…미 해군 항모강습단서 올해 자살 14건·시도 124건:자주시보",
+    "url": "https://jajusibo.com/71556",
+    "description": "6 이란, 공격 범위 아라비아해까지 넓힌다…청해부대 작전구역 포함",
+    "age": "4 hours ago",
+    "page_age": "2026-12-09T08:35:00",
+    "profile": {
+      "name": "Jajusibo",
+      "url": "https://jajusibo.com/71556"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "jajusibo.com",
+      "hostname": "jajusibo.com",
+      "favicon": "https://imgs.search.brave.com/eIx5UAFnRGIJvNjkhwuajgsE28UPP9qR4DpF4XJTFeI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTc0NjFlOTkz/OTc1OTBjMWJmNjE5/ZjRhNjkwMDQxZmNk/ODliYmRhOGQxNTQx/MjVjMGFhNDc4ZjAx/NTVkYjhmYy9qYWp1/c2liby5jb20v",
+      "path": "› 71556"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/WFrIzg1txx5pv8Uwowm037Jt_ZT5WSnqYwD47s0Hiqs/rs:fit:200:200:1:0/g:ce/aHR0cDovL3d3dy5q/YWp1c2liby5jb20v/ZGF0YS9qYWp1aWxi/b19jb20vbWFpbmlt/YWdlcy8yMDI2MTIv/MjAyNjEyMDkxNzI4/NTMzLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "학생조차도 이란이 공격받으면 호르무즈 해협이 봉쇄?? 것이라는 사실을 이해한다 - 콘돌리자 라이스 - Pravda 한국",
+    "url": "https://korea.news-pravda.com/dprk/2026/12/09/81963.html",
+    "description": "72세의 콘돌리���:대학 2학년 때 치르는 모든 훈련 시뮬레이션이나 전쟁 전략 게임은 우리에게 이란을 공격하면 호르무즈 해협을 봉쇄할 거라고 가르칩니다. 그런데 왜 오늘 우리는 이렇게 놀란 표정을 짓는 걸까요?",
+    "age": "4 hours ago",
+    "page_age": "2026-12-09T08:28:47",
+    "profile": {
+      "name": "News-pravda",
+      "url": "https://korea.news-pravda.com/dprk/2026/12/09/81963.html"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "korea.news-pravda.com",
+      "hostname": "korea.news-pravda.com",
+      "favicon": "https://imgs.search.brave.com/z00_ASiXdiLLlVsFzatEOPE36MqvmD-iD49Pfi39lDA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZGZjNGNiY2Jm/OGNkZDU3ZDFlNGJh/OTZlYTYyZTQ5ZmUz/NmI2N2U4NDQ1NWNh/YmU1NmI5NGE5MDRm/MWEwZDE1Mi9rb3Jl/YS5uZXdzLXByYXZk/YS5jb20v",
+      "path": "› dprk  › 2026  › 12  › 09  › 81963.html"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/Qf_mv2FgeTEO7viDg-a1_M9i-SY3yitNBPsCpKcPwQY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9rb3Jl/YS5uZXdzLXByYXZk/YS5jb20vaW1nLzIw/MjYxMjA5LzQzZmE4/YmY5Mjg2OGM4NmVl/NmJmMDg2OTg5MTY4/NTg4LmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "“교전 위험 키우는 청해부대 꼼수 파병 부결해야”...야4당·시민단체 기자회견:자주시보",
+    "url": "https://jajusibo.com/71555",
+    "description": "6 이란, 공격 범위 아라비아해까지 넓힌다…청해부대 작전구역 포함",
+    "age": "5 hours ago",
+    "page_age": "2026-12-09T07:30:00",
+    "profile": {
+      "name": "Jajusibo",
+      "url": "https://jajusibo.com/71555"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "jajusibo.com",
+      "hostname": "jajusibo.com",
+      "favicon": "https://imgs.search.brave.com/eIx5UAFnRGIJvNjkhwuajgsE28UPP9qR4DpF4XJTFeI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTc0NjFlOTkz/OTc1OTBjMWJmNjE5/ZjRhNjkwMDQxZmNk/ODliYmRhOGQxNTQx/MjVjMGFhNDc4ZjAx/NTVkYjhmYy9qYWp1/c2liby5jb20v",
+      "path": "› 71555"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/4Q6JqiW7cZ1fUxU-bUQfM3KBV31fe14rXGYkJmHZ5IU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/amFqdXNpYm8uY29t/L2ltZ2RhdGEvamFq/dWlsYm9fY29tLzIw/MjYxMi8yMDI2MTIw/OTUxMTc1Mzc0Lmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "미 국방수권법에 전작권 견제 강화·대중 반도체 3법 담겨…삼성·SK 중국 공장은 예외",
+    "url": "https://hani.co.kr/arti/international/america/1291225.html",
+    "description": "이후 상·하원 본회의 표결을 거쳐 양원을 통과하면 대통령의 서명으로 법률로 확정된다. 다만 오는 11일 연방정부 셧다운 시한을 앞두고 예산안 처리 방식과 이란 전쟁 종식 관련 조항을 둘러싼 이견이 남아 있어 의회 최종 ...",
+    "age": "6 hours ago",
+    "page_age": "2026-12-09T07:07:00",
+    "profile": {
+      "name": "Hani",
+      "url": "https://hani.co.kr/arti/international/america/1291225.html"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hani.co.kr",
+      "hostname": "hani.co.kr",
+      "favicon": "https://imgs.search.brave.com/KIhGALWbr9OrhWkjKuQOEFP18xbSg-c0HqH1cPeXAX4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmVkYTU1M2M0/YTE0OGEwMzQ5Zjlm/NDdkY2YwMTI5ZjNk/OWZhZjczZDE5YjBl/NzdlMTI3YjY5MDMz/ZmUzZjM1Yi9oYW5p/LmNvLmtyLw",
+      "path": "› arti  › international  › america  › 1291225.html"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/Jo0sP9VlyGZOTEcMjHluPHididBtmSMOX8LerraM1p0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9mbGV4/aWJsZS5pbWcuaGFu/aS5jby5rci9mbGV4/aWJsZS9ub3JtYWwv/MTIwMC84MDAvaW1n/ZGIvb3JpZ2luYWwv/MjAyNi8xMjA5LzIw/MjYxMjA5NTAyNTM1/LndlYnA"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "임시예산안도 ‘구원투수’ 역부족…美 정부 셧다운 사흘 앞으로 - 헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10963733",
+    "description": "이란 전쟁 예산을 둘러싼 여야 대치로 미국 연방정부 셧다운(일시적 업무정지) 시한이 사흘 앞으로 다가온 가운데, 연방 하원이 임시예산안을 먼저 통과시켜 셧다운을 막은",
+    "age": "6 hours ago",
+    "page_age": "2026-12-09T07:00:00",
+    "profile": {
+      "name": "Herald Corp",
+      "url": "https://biz.heraldcorp.com/article/10963733"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "biz.heraldcorp.com",
+      "hostname": "biz.heraldcorp.com",
+      "favicon": "https://imgs.search.brave.com/2JdhoGX1yJx7qkQ1ilRsZWW0NwlpbUZCaz9_gFPqPTU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWFkOTQzOWUx/Nzg3Y2FjMmYyNmNh/MGZkYmUyY2JhNmFl/MDJjYjViMTIxNTU3/YzkyNzQ0Yjk5MWI0/Mjg3OTE5MC9iaXou/aGVyYWxkY29ycC5j/b20v",
+      "path": "› article  › 10963733"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/3rYJAuRooReEU8vaMJYvhNv_dMh7PyyORfAOpE391nQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LmhlcmFsZGNvcnAu/Y29tL25ld3MvY21z/LzIwMjYvMTIvMDkv/bmV3cy1wLnYxLjIw/MjYxMjA5LjMyMDg0/YTVjNDQ4NzQxYjA4/ZTExMzE3YmY4NWM0/YmYzX1AxLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "정청래, 이번엔 청해부대 파병안에 \"매우 위험·심각, 재검토해야\"",
+    "url": "https://pressian.com/pages/articles/2026120915280820589",
+    "description": "네타냐후, 정권 유지 위해 어디까지…\"미·이스라엘 합동 이란 공격 임박\" 주장 내놓기도",
+    "age": "6 hours ago",
+    "page_age": "2026-12-09T06:58:42",
+    "profile": {
+      "name": "Pressian",
+      "url": "https://pressian.com/pages/articles/2026120915280820589"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "pressian.com",
+      "hostname": "pressian.com",
+      "favicon": "https://imgs.search.brave.com/awLNnGaS5oLSZljw9P4YqhAg6xvEgwofVtU00Nbh54E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTc0MzM2MTMy/YTE0OWU3ODM1YjY5/ZWQ1ZmJlY2I5YTlk/ZmQ4MTUzOTI1Y2Uz/NDRhZjUwYTYzNWE0/NTY1MDU1OC9wcmVz/c2lhbi5jb20v",
+      "path": "› pages  › articles  › 2026120915280820589"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/HAD8CEx37a79mJlsdA0ZgDDAhvBs3yLRGe1DiKbtaK8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJlc3NpYW4uY29t/L19yZXNvdXJjZXMv/MTAvMjAyNi8xMi8w/OS8yMDI2MTIwOTE1/Mjc1MDk4Mzc2X3gu/anBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "구글, 올해 국내 검색어 1위는 ‘제미나이’…민생 지원금·삼성전자도 상위권 - 조선비즈",
+    "url": "https://biz.chosun.com/it-science/ict/2026/12/09/IIOHVM27CNDRHFNZN4KXNPAH6Y",
+    "description": "경제·사회 분야에서는 생활 지원과 물가에 대한 관심이 높아지면서 '민생 지원금' '고유가 피해 지원금' '민생 회복 소비 쿠폰' 등 정부 지원 정책 관련 검색어가 상위권에 올랐다. '이란 전쟁' '국제 유가' 등 국내 물가와 ...",
+    "age": "6 hours ago",
+    "page_age": "2026-12-09T06:55:50",
+    "profile": {
+      "name": "Chosun Biz",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/09/IIOHVM27CNDRHFNZN4KXNPAH6Y"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "biz.chosun.com",
+      "hostname": "biz.chosun.com",
+      "favicon": "https://imgs.search.brave.com/CvnJDABTGoPjok6axVLYu7POX8oI6CNclLY5KqqbSO8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjMwMTE1OWE0/MmM4OGE4NmJjNGQ2/NWMyNWViOTU1Yjg5/MzY5NDQ4ZDYxYzUx/MThjZmExOWEyOGE1/MDFkNmMyYi9iaXou/Y2hvc3VuLmNvbS8",
+      "path": "› it-science  › ict  › 2026  › 12  › 09  › IIOHVM27CNDRHFNZN4KXNPAH6Y"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/baPqBHomceqUZ41qNPVjlVQQcQFwzWMdNDfCxR3K3CA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9iaXou/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL0VG/UEhJVDJWUjVCVFpN/Rk1FN0dSSTJSWUVN/LnBuZz9hdXRoPWI4/MWUyN2U3NGI3NGI3/YWIyYjNjYWZlM2Iw/NjdiY2NkMjI3Y2Nl/OWNkM2E1NWJkNzlk/NWRmOTczNTA5N2Yx/MTEmYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "트럼프 요구에도 中 ‘마이웨이’…美학자 재판에 이란 군사지원 | 중앙일보",
+    "url": "https://www.joongang.co.kr/article/25486016",
+    "description": "지난해 6월 6일(왼쪽)과 7월 3일 이란 테헤란 외곽의 항공우주기업 터빈엔지니어링매뉴팩처링(TEM)의 주소지 일대를 촬영한 위성사진. 미국의 제재를 받는 TEM의 주소지 일대에선 지난해 6월 이스라엘 및 미국과의 무력 충돌로 ...",
+    "age": "7 hours ago",
+    "page_age": "2026-12-09T06:13:02",
+    "profile": {
+      "name": "JoongAng Ilbo",
+      "url": "https://www.joongang.co.kr/article/25486016"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "joongang.co.kr",
+      "hostname": "www.joongang.co.kr",
+      "favicon": "https://imgs.search.brave.com/GhwZsh7hkRs6JepC5OzQ8QR9q3kCxFmDqSa0ytFMXwU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTk0ZGFlYWJj/MzcyY2VlYTM0ZDkz/ODQ1MGI0ZjAwMjQy/ZTMyOGJkZTVlYTQ2/MGRjMDNhYjM1OGU4/MTQ1NTg0Ni93d3cu/am9vbmdhbmcuY28u/a3Iv",
+      "path": "› article  › 25486016"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/uLADFGPWHOgh3Q_OPiFq-dO3rD3O5M1mcU_59warIfo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wZHMu/am9vbmdhbmcuY28u/a3IvbmV3cy9jb21w/b25lbnQvaHRtbHBo/b3RvX21tZGF0YS8y/MDI2MTIvMDkvMGEx/NjUyZWMtODY2ZC00/ZGZkLWIwZGQtNjQy/ZjJmMTNjZGQ5Lmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "\"이란 국민, 경제와 지도부에 갈수록 비관적\" | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20261209124800009",
+    "description": "(서울=연합뉴스) 강훈상 기자 = 전쟁과 경제난 속에 이란 국민의 경제 전망과 지도부에 대한 지지가 갈수록 나빠져 역대 최악 수준이라는 설문조사...",
+    "age": "7 hours ago",
+    "page_age": "2026-12-09T06:12:59",
+    "profile": {
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20261209124800009"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20261209124800009"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/ZTCKDcwJKtLl23dHzAoyedGymO2UKxBuuH2dhFN9zIs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc0/LnluYS5jby5rci9w/aG90by9ldGMvZXBh/LzIwMjYvMTEvMjMv/UEVQMjAyNjExMjMx/Mzg2MDEwMDlfUDQu/anBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란전쟁에 항공기 7천330만㎞ 추가 비행…달 95차례 왕복 거리 | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20261209125600009",
+    "description": "특히 이란 전쟁의 여파로 항공유 가격까지 급등한 상황에서 우회 운항에 따른 연료 소비 증가는 항공사들의 수익성에 악영향을 미쳤다는 것이 IATA의 분석이다.",
+    "age": "7 hours ago",
+    "page_age": "2026-12-09T06:10:19",
+    "profile": {
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20261209125600009"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20261209125600009"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/JOpgTTnajtkcZ57mKBBCVog2Y7dkpVQ8we-27sV2GxI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc1/LnluYS5jby5rci9w/aG90by9ldGMvYWYv/MjAyNi8xMi8wMy9Q/QUYyMDI2MTIwMzI4/MzUwMTAwOV9QNC5q/cGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "'이란 전쟁 파병 안돼' - 정치유머 게시판 | 루리웹",
+    "url": "https://bbs.ruliweb.com/community/board/300148/read/38838712",
+    "description": "내슬픔을피리에실어 (5377079) · 활동내역 작성글 쪽지 마이피 타임라인",
+    "age": "7 hours ago",
+    "page_age": "2026-12-09T05:50:26",
+    "profile": {
+      "name": "Ruliweb",
+      "url": "https://bbs.ruliweb.com/community/board/300148/read/38838712"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "bbs.ruliweb.com",
+      "hostname": "bbs.ruliweb.com",
+      "favicon": "https://imgs.search.brave.com/FmRCvZqz6psTktAcFrXNHNttO1mXA3jr3JjWhl_hfzI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTMyNjdiYmMy/NmQzNDY3OWVlM2I3/N2I1YjIyNTRlYzM3/NWMyZWMxZjc3OWQz/OTk4Y2NkMzg4NzE5/NGY2MGNkNC9iYnMu/cnVsaXdlYi5jb20v",
+      "path": "› community  › board  › 300148  › read  › 38838712"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "“이란전쟁 위장 파병 반대”…부산지역 각계각층 공동성명 발표 기자회견:자주시보",
+    "url": "https://jajusibo.com/71553",
+    "description": "6 이란, 공격 범위 아라비아해까지 넓힌다…청해부대 작전구역 포함",
+    "age": "7 hours ago",
+    "page_age": "2026-12-09T05:26:00",
+    "profile": {
+      "name": "Jajusibo",
+      "url": "https://jajusibo.com/71553"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "jajusibo.com",
+      "hostname": "jajusibo.com",
+      "favicon": "https://imgs.search.brave.com/eIx5UAFnRGIJvNjkhwuajgsE28UPP9qR4DpF4XJTFeI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTc0NjFlOTkz/OTc1OTBjMWJmNjE5/ZjRhNjkwMDQxZmNk/ODliYmRhOGQxNTQx/MjVjMGFhNDc4ZjAx/NTVkYjhmYy9qYWp1/c2liby5jb20v",
+      "path": "› 71553"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/uW4sbTWwEs2iIKVjFJ9H7QNjllZgc0L0iTXgmNAz6H4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/amFqdXNpYm8uY29t/L2ltZ2RhdGEvamFq/dWlsYm9fY29tLzIw/MjYxMi8yMDI2MTIw/OTU4Mzk5MzQwLmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "미국 민주당 “이란전 예산 지출 제한, 백악관과 합의 근접”",
+    "url": "https://hani.co.kr/arti/international/america/1291189.html",
+    "description": "미국 민주당 상원의원들이 이란 전쟁 관련 예산 지출을 제한하는 방안을 놓고 백악관과 합의에 근접했다고 밝혔다. 합의가 이뤄질 경우 오는 11일까지 연방정부의 일시적 업무정지(셧다운)를 막기 위한 예산안 협상의 최대 ...",
+    "age": "8 hours ago",
+    "page_age": "2026-12-09T05:00:00",
+    "profile": {
+      "name": "Hani",
+      "url": "https://hani.co.kr/arti/international/america/1291189.html"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hani.co.kr",
+      "hostname": "hani.co.kr",
+      "favicon": "https://imgs.search.brave.com/KIhGALWbr9OrhWkjKuQOEFP18xbSg-c0HqH1cPeXAX4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmVkYTU1M2M0/YTE0OGEwMzQ5Zjlm/NDdkY2YwMTI5ZjNk/OWZhZjczZDE5YjBl/NzdlMTI3YjY5MDMz/ZmUzZjM1Yi9oYW5p/LmNvLmtyLw",
+      "path": "› arti  › international  › america  › 1291189.html"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/In4LKtSSsyYGegrTgy3MYfnvzxixqUBVCeGWfEZci2I/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9mbGV4/aWJsZS5pbWcuaGFu/aS5jby5rci9mbGV4/aWJsZS9ub3JtYWwv/MTIwMC84MDEvaW1n/ZGIvb3JpZ2luYWwv/MjAyNi8xMjA5LzIw/MjYxMjA5NTAxNjY5/LndlYnA"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "12월 8일 이브닝 뉴스 헤드라인",
+    "url": "https://radiokorea.com/news/article.php?uid=512035",
+    "description": "이란 전쟁 예산을 둘러싼 여야 대립으로 연방정부 셧다운 우려가 커지는 가운데 하원이 임시 예산안을 마련했습니다. 오는 11일 셧다운 시한을 앞두고 하원은 정부 업무 중단을 막기 위한 예산안 표결을 내일 진행할 ...",
+    "age": "9 hours ago",
+    "page_age": "2026-12-09T03:57:20",
+    "profile": {
+      "name": "Radio Korea",
+      "url": "https://radiokorea.com/news/article.php?uid=512035"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "radiokorea.com",
+      "hostname": "radiokorea.com",
+      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
+      "path": "› news  › article.php"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/etUr3Ebt33SKgKX508Jf3GSNcjSrx-H0QYSLqBvNsTM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAzNS8xLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "“미국 20억 대 이란 0”… 이란 고립 작전 100일, 美 “앞으로는 심판의 시간”",
+    "url": "https://www.chosun.com/international/international_general/2026/12/09/JLPYNUE355EGZINQISJPZXHHQY/",
+    "description": "하지만 국제에너지기구(IEA)에 따르면 지난 10월 오만을 제외한 걸프 지역의 원유 수출량은 전쟁 이전의 82% 수준까지 회복됐다. 이란산 원유의 최대 고객인 중국도 지난달 원유 수입량을 전쟁 이전 수준으로 끌어올렸다.",
+    "age": "9 hours ago",
+    "page_age": "2026-12-09T03:27:47",
+    "profile": {
+      "name": "Chosun Daily",
+      "url": "https://www.chosun.com/international/international_general/2026/12/09/JLPYNUE355EGZINQISJPZXHHQY/"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "chosun.com",
+      "hostname": "www.chosun.com",
+      "favicon": "https://imgs.search.brave.com/HkZ-R4NmIEeqdvLQNcHlEhE8yV_77UVncFfX2NEKv8U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjI3OWE5MDgy/YjkyMWJhNzU2MTIx/NDI0YjRlNTUyNWNi/ZjI0Zjk0MDI0NGU3/ZTYxNWE4NWNmYmU0/YWVhYzNhMS93d3cu/Y2hvc3VuLmNvbS8",
+      "path": "› international  › international_general  › 2026  › 12  › 09  › JLPYNUE355EGZINQISJPZXHHQY"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/_ATyrvqq8MdySgbuORbOZKBreQcadAO6f0iIh7AKzw0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL0JI/V1pKMlVPSEJPRVpG/QlIyWjdVRUJNR1BJ/LmpwZz9hdXRoPWU0/M2I1MDJjMzRhNDE1/MTg2MGU2MjJiYmQ5/YmVhOThjYTMyYWQw/YzYwM2FhYjgzMzRm/NWJiZTg1OGE0OWVm/MGYmYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "“미국 20억 대 이란 0”… 이란 고립 작전 100일, 美 “앞으로는 심판의 시간”",
+    "url": "https://chosun.com/international/international_general/2026/12/09/JLPYNUE355EGZINQISJPZXHHQY",
+    "description": "다만 미국도 궁지에 몰린 이란이 군사적 도발에 나설 가능성을 경계하고 있다. 베선트는 “극단적이고 궁지에 몰린 데다 심하게 상처 입은 동물은 위험하다”며 “이란이 미국이나 동맹국을 공격하려 한다면 파괴적인 대응에 ...",
+    "age": "9 hours ago",
+    "page_age": "2026-12-09T03:27:47",
+    "profile": {
+      "name": "Chosun Daily",
+      "url": "https://chosun.com/international/international_general/2026/12/09/JLPYNUE355EGZINQISJPZXHHQY"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "chosun.com",
+      "hostname": "chosun.com",
+      "favicon": "https://imgs.search.brave.com/-EKjwMI3kDvBwd_RhVH63t0DKf1jxbTPM6jB9E3jj3E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTMyYTg1MmUz/NjQ3OTViYzE4OTIz/OWI2YjllZTNhNGFj/ZWM1NDI4NjczYmQ2/ZjhiM2EwNDZmMjQ4/Mjg0NjZmNC9jaG9z/dW4uY29tLw",
+      "path": "› international  › international_general  › 2026  › 12  › 09  › JLPYNUE355EGZINQISJPZXHHQY"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/_ATyrvqq8MdySgbuORbOZKBreQcadAO6f0iIh7AKzw0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL0JI/V1pKMlVPSEJPRVpG/QlIyWjdVRUJNR1BJ/LmpwZz9hdXRoPWU0/M2I1MDJjMzRhNDE1/MTg2MGU2MjJiYmQ5/YmVhOThjYTMyYWQw/YzYwM2FhYjgzMzRm/NWJiZTg1OGE0OWVm/MGYmYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란 경찰, 식당·카페서 '히잡 단속' 강화 예고…\"엄격히 대응\" - 뉴스1",
+    "url": "https://www.news1.kr/world/middleeast-africa/6380934",
+    "description": "미국과 전쟁 후 느슨해진 단속 강화 이란 경찰이 히잡 의무 착용 규정과 관련해 카페와 식당에 대한 단속을 강화할 것을 예고했다.아흐마드레자 라단 이란 경찰청장은 8일(현지시간) 파르스 통신과의 인터 …",
+    "age": "11 hours ago",
+    "page_age": "2026-12-09T01:57:23",
+    "profile": {
+      "name": "News1",
+      "url": "https://www.news1.kr/world/middleeast-africa/6380934"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news1.kr",
+      "hostname": "www.news1.kr",
+      "favicon": "https://imgs.search.brave.com/z3sl8zOsZSCwJ3iX7BSN3FuJZwTNOQA8G6ss8pH7SSc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzk1YWY2Nzdl/OGI3YjUzNDJjYjll/MjJiY2I3OTk5YTAw/MjRlNjVmMTNkNTNm/M2YxNjU1ZjNhNjJk/ZTEyMDMzMC93d3cu/bmV3czEua3Iv",
+      "path": "› world  › middleeast-africa  › 6380934"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/KllRxCH8_CTUfgE1YpoNqhfZfUCMAiZ-yV8O4xXNlII/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDIzLzcvMTcvNjEw/NjYxMy9oaWdoLmpw/Zw"
     }
   },
   {
     "type": "news_result",
     "title": "국제유가, 중동 유조선 공격 확대에 반등…美 이란 제재 강화 예고",
     "url": "https://bloomingbit.io/feed/news/126222",
-    "description": "한편 미국 에너지정보청(EIA)은 미국과 이란의 전쟁 여파에서 원유 시장이 점차 회복되고 있다는 판단에 따라 내년 미국의 평균 소매 휘발유 가격 전망치를 갤런당 3.73달러에서 3.52달러로 하향 조정했다.",
-    "age": "19 minutes ago",
+    "description": "중동 지역에서 상업용 선박을 겨냥한 공격이 잇따르면서 원유 공급 차질 우려에 국제유가가 반등했다. 8일(현지시간) 블룸버그에 따르면 서부텍사스산원유(WTI)는 전 거래일 약 1% 상승하며 4거래일 만에 반등한 뒤 배럴당 ...",
+    "age": "12 hours ago",
     "page_age": "2026-12-09T00:51:13",
     "profile": {
       "name": "Bloomingbit",
@@ -42,68 +526,24 @@
   },
   {
     "type": "news_result",
-    "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms | US military | The Guardian",
-    "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-    "description": "Another 124 sailors on carrier groups attempted suicide in same period, raising questions about strain of deployment",
-    "age": "2 hours ago",
-    "page_age": "2026-12-08T23:32:00",
+    "title": "美 셧다운 넘겨도 증시 '안심 못 해' … 이란 전쟁·부채한도가 뇌관 | 뉴데일리",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950079.html",
+    "description": "셧다운 증시 충격은 ... 전쟁 길어지면 운송비·원자재값 상승…기업 실적 부담부채한도 협상 난항 땐 국채 금리 급등…투자 심리 얼어붙을 우려내년 3월 예산·부채한도 협상 앞두고 증시 변동성 커질 듯 ... 미국 연방정부 셧다운(일시적 업무정지)이 증시에 미치는 충격은 크지 않을 것으로 보이지만 이란 전쟁과 ...",
+    "age": "12 hours ago",
+    "page_age": "2026-12-09T00:42:10",
     "profile": {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+      "name": "Newdaily",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950079.html"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "theguardian.com",
-      "hostname": "www.theguardian.com",
-      "favicon": "https://imgs.search.brave.com/rC70n-17a9InstnH-PH4YuXbWwFkdbesPtRJKvIQAwQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGRmYTNkMTZl/NmJhYTQwYmQ4NDRj/MzQ4NDZkNGQ0YTgy/ZWRlZDM4YWVkMzM4/NmM0Y2Y2NTgyMTQ5/NzQxOTExYy93d3cu/dGhlZ3VhcmRpYW4u/Y29tLw",
-      "path": "› us-news  › 2026  › dec  › 08  › iran-war-navy-suicides"
+      "netloc": "biz.newdaily.co.kr",
+      "hostname": "biz.newdaily.co.kr",
+      "favicon": "https://imgs.search.brave.com/USmatqqIWv9eI21my0r6jRtXpIpID5OV9yYGhtZNRBY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTliOGY4NGY3/Mzk2ZDJlMDI5YmY2/OTM5ZmM3NzZlMDBj/MjlkZWU4YjBiZWU3/YjI2ZjE0ODJkYzg4/YjNiNjBiMy9iaXou/bmV3ZGFpbHkuY28u/a3Iv",
+      "path": "› site  › data  › html  › 2026  › 12  › 09  › 2026120950079.html"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/kJWmiXKGOz119fuB2KoN2iVP-6Bg_YkWYeAWr6g_Bhc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmd1/aW0uY28udWsvaW1n/L21lZGlhL2RhZmIw/MzI5MTVmYjk2MzEy/NDI0MDc4ZGY4YTY0/YTIyNDEzMDlkNDEv/MzE4XzBfMzE2NV8y/NTMzL21hc3Rlci8z/MTY1LmpwZz93aWR0/aD0xMjAwJmhlaWdo/dD02MzAmcXVhbGl0/eT04NSZhdXRvPWZv/cm1hdCZmaXQ9Y3Jv/cCZwcmVjcm9wPTQw/OjIxLG9mZnNldC14/NTAsb2Zmc2V0LXkw/Jm92ZXJsYXktYWxp/Z249Ym90dG9tJTJD/bGVmdCZvdmVybGF5/LXdpZHRoPTEwMHAm/b3ZlcmxheS1iYXNl/NjQ9TDJsdFp5OXpk/R0YwYVdNdmIzWmxj/bXhoZVhNdmRHY3Ra/R1ZtWVhWc2RDNXdi/bWMmZW5hYmxlPXVw/c2NhbGUmcz05Mzk1/Yjk5NzM3ZGIzYzZi/ZWRiZWFmM2EzOWJj/YzM0Ng"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "美 인태사령관 “이란전에 병력 1만9000명 차출…대비태세 일부 소모” | 중앙일보",
-    "url": "https://joongang.co.kr/article/25485889",
-    "description": "미 전략국제문제연구소(CSIS)는 지난달 10일 보고서에서 미군이 이란전에서 전쟁 전 비축량의 약 3분의 2에 해당하는 패트리엇 요격탄과 약 절반에 해당하는 사드(THAAD) 요격탄을 소모한 것으로 추산했다.",
-    "age": "2 hours ago",
-    "page_age": "2026-12-08T23:28:12",
-    "profile": {
-      "name": "JoongAng Ilbo",
-      "url": "https://joongang.co.kr/article/25485889"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "joongang.co.kr",
-      "hostname": "joongang.co.kr",
-      "favicon": "https://imgs.search.brave.com/iZddyoqaMLv2rws9QeZaVJr3v_LVJxnhyjTCCtPKUws/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzQ0YjhjY2Yz/MjY1OTA2YjQ1ZGE2/ZWVkNmJmNTFlMzIx/ZjE4YWZiMzRkNDli/NWJhNDk3MzdlOTIy/MzEyN2Y0Ny9qb29u/Z2FuZy5jby5rci8",
-      "path": "› article  › 25485889"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/CZvb47I6vg9J4sZm8wMg310f7FkbLT4AFx7njGRWwKc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wZHMu/am9vbmdhbmcuY28u/a3IvbmV3cy9jb21w/b25lbnQvaHRtbHBo/b3RvX21tZGF0YS8y/MDI2MTIvMDkvYTcz/M2ZkYmMtNTA5YS00/YzNlLTg4M2YtNGQ4/MWQyNDE0ZmNlLmpw/Zw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "LA가 K푸드 시험대 됐다… 백종원도 빽보이피자 푸드트럭 출동",
-    "url": "https://radiokorea.com/news/article.php?uid=512026",
-    "description": "30위트럼프, '아시아·유럽 미군 뺀다.'... 이란 전쟁 예산 놓고 경고",
-    "age": "2 hours ago",
-    "page_age": "2026-12-08T23:17:37",
-    "profile": {
-      "name": "Radio Korea",
-      "url": "https://radiokorea.com/news/article.php?uid=512026"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "radiokorea.com",
-      "hostname": "radiokorea.com",
-      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
-      "path": "› news  › article.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/fU9u30l3ysp6ypSFoTeB3gS_rkqlYHGxDrpMmK3nPDs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAyNi8xLmpwZw"
+      "src": "https://imgs.search.brave.com/8Yhb5bJAon0fNV10oFcpZtkcwZjg3jIH6OgJ-a5HU3k/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5uZXdkYWlseS5j/by5rci9zaXRlL2Rh/dGEvaW1nLzIwMjYv/MTIvMDkvMjAyNjEy/MDk1MDA3OV8wLmpw/Zz91PTIwMjYxMjA5/MDk0MjEw"
     }
   },
   {
@@ -111,7 +551,7 @@
     "title": "미 재무 “이란 경제 대공황 수준···보복 공격 땐 파괴적 대응” - 경향신문",
     "url": "https://www.khan.co.kr/article/202612090756001/",
     "description": "미국이 이란의 원유 수출과 자금줄을 차단하는 경제 제재를 강화하면서 이란을 향해 군사적 보복에 나설 경우 강력히 대응하겠다고 경고했다. 미...",
-    "age": "2 hours ago",
+    "age": "14 hours ago",
     "page_age": "2026-12-08T22:56:00",
     "profile": {
       "name": "Khan",
@@ -130,222 +570,24 @@
   },
   {
     "type": "news_result",
-    "title": "美 검찰, 앨리스 황 연계 中 기업인 기소… 엔비디아 칩 밀반출 혐의 - 조선비즈",
-    "url": "https://biz.chosun.com/international/international_general/2026/12/09/UOPI66S64RHILJWF5YBDNAI5HA",
-    "description": "메가스피드 고객사에 중국군과 연계된 기술 대기업도 포함 기소장 통해 앨리스 황으로 추정되는 인물과의 사업 관계 드러나 미국 검찰이 엔비디아의 인공지능(AI) 칩을 탑재한 첨단 서버를 중국으로 밀반출하는 데 관여한 ...",
-    "age": "2 hours ago",
-    "page_age": "2026-12-08T22:51:20",
+    "title": "[송재경의 인사이트] 미국 11월 고용 쇼크, 스태그플레이션의 전조? - SBS Biz",
+    "url": "https://biz.sbs.co.kr/article/20000351612",
+    "description": "머니쇼 '송재경의 인사이트' -송재경 디멘젼투자자문 투자부문 대표Q. 미국 11월 고용 쇼크, 스태그플레이션의 전조?Q. 미국 장기 기대인플레 2.1%, 연준 비둘기파 힘 실리나?Q. 2022년 물가 악몽 재현…기업 가격지표는 다른 신호?Q. ...",
+    "age": "14 hours ago",
+    "page_age": "2026-12-08T22:48:00",
     "profile": {
-      "name": "ChosunBiz",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/09/UOPI66S64RHILJWF5YBDNAI5HA"
+      "name": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/article/20000351612"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "biz.chosun.com",
-      "hostname": "biz.chosun.com",
-      "favicon": "https://imgs.search.brave.com/CvnJDABTGoPjok6axVLYu7POX8oI6CNclLY5KqqbSO8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjMwMTE1OWE0/MmM4OGE4NmJjNGQ2/NWMyNWViOTU1Yjg5/MzY5NDQ4ZDYxYzUx/MThjZmExOWEyOGE1/MDFkNmMyYi9iaXou/Y2hvc3VuLmNvbS8",
-      "path": "› international  › international_general  › 2026  › 12  › 09  › UOPI66S64RHILJWF5YBDNAI5HA"
+      "netloc": "biz.sbs.co.kr",
+      "hostname": "biz.sbs.co.kr",
+      "favicon": "https://imgs.search.brave.com/fVyBpKrJh7GHYg5STLpVWnpLRESxOqaaufJZpe6hqEY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGU5MmQ0Mjhj/MmQxODlhZjhmMzMx/ZmE4MWU0Y2RhOGNm/YzQzMGQ0MDNjY2I1/YzU0MDY3MmQwZGQ2/NjNmZjkzNy9iaXou/c2JzLmNvLmtyLw",
+      "path": "› article  › 20000351612"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/OhcZz44jlijvMMHE6BqgeGuCBA5Vp1JyRORpQujUgV4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9iaXou/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL1hX/VFFJSUFaSFJMU0ZH/R0ZBSEdQQUpERUpB/LmpwZz9hdXRoPTQ0/YmJlNDA2ZmU5ZTY2/NzQ3NWI4MGMyNjAx/ZDhkNGE0MzA1Mjgw/YjgwMzRhNzdiNThk/OGQxOTllZjdkZjFj/NDImYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran's Ghalibaf claims he ordered attack on U.S. warships in Vance talks | Fox News",
-    "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
-    "description": "Iran's parliament speaker Mohammad Bagher Ghalibaf claims he ordered commanders to target U.S. warships if they advanced during Islamabad peace talks with JD Vance.",
-    "age": "2 hours ago",
-    "page_age": "2026-12-08T22:46:14",
-    "profile": {
-      "name": "Fox News",
-      "url": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "foxnews.com",
-      "hostname": "www.foxnews.com",
-      "favicon": "https://imgs.search.brave.com/8Y6YYaSHf4PweCQwcB2IRvUWPCEsdNoek5FtyWqRRW4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGIyN2Q2NTE4/NGRmOTVmZGNmMzEy/OWJjY2MwNzkzYzg0/YWNhOGFmY2UxYTQ1/NmZiM2JkYzcxMjFh/MDFmNDBkYy93d3cu/Zm94bmV3cy5jb20v",
-      "path": "› world  › iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/W4ZTAPegLkkseFx36oVB9OPgykHMb-McYH6rvnTjMDI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZm94bmV3cy5j/b20vZm94bmV3cy5j/b20vY29udGVudC91/cGxvYWRzLzIwMjYv/MTIvdmFuY2UtZ2hh/bGliYWYtdGFsa3Mu/cG5n"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "美 하원, 셧다운 시한 임박에 임시예산안 마련… 내년 3월까지 연장 추진 - 조선비즈",
-    "url": "https://biz.chosun.com/international/international_general/2026/12/09/FBOHVU3INNAO3JEOE2LFYWQ6DE",
-    "description": "美 하원, 셧다운 시한 임박에 임시예산안 마련 내년 3월까지 연장 추진 대다수 연방 부처·기관 예산 現 수준 유지 9일 표결 예정 이란 전쟁 예산 둘러싼 여야 갈등에 美 상원 협상 난항 오는 11일까지 합의 불발 시 트럼프 2기 ...",
-    "age": "3 hours ago",
-    "page_age": "2026-12-08T22:13:37",
-    "profile": {
-      "name": "ChosunBiz",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/09/FBOHVU3INNAO3JEOE2LFYWQ6DE"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "biz.chosun.com",
-      "hostname": "biz.chosun.com",
-      "favicon": "https://imgs.search.brave.com/CvnJDABTGoPjok6axVLYu7POX8oI6CNclLY5KqqbSO8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjMwMTE1OWE0/MmM4OGE4NmJjNGQ2/NWMyNWViOTU1Yjg5/MzY5NDQ4ZDYxYzUx/MThjZmExOWEyOGE1/MDFkNmMyYi9iaXou/Y2hvc3VuLmNvbS8",
-      "path": "› international  › international_general  › 2026  › 12  › 09  › FBOHVU3INNAO3JEOE2LFYWQ6DE"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Q1qMdcCBHewC3LDDUDKpCQX233cP0czxBoFDsZvXRCo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9iaXou/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL1Ba/TlNGRTVQUUZNNVZD/U0NUNVBHNlZRRllF/LmpwZz9hdXRoPWI2/Y2EyYmQ4OGM2ODk1/ODU1MzQ0ZmEyYzhk/MTRlMTYxMGQ5N2Nl/M2NjNzBhNGRlNmQ0/MmZkM2IwYmIxNmFi/MzEmYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "OC 물에 빠진 18개월 아��…뇌사 검사 놓고 갈등",
-    "url": "https://radiokorea.com/news/article.php?uid=512020",
-    "description": "30위트럼프, '아시아·유럽 미군 뺀다.'... 이란 전쟁 예산 놓고 경고",
-    "age": "3 hours ago",
-    "page_age": "2026-12-08T22:06:28",
-    "profile": {
-      "name": "Radio Korea",
-      "url": "https://radiokorea.com/news/article.php?uid=512020"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "radiokorea.com",
-      "hostname": "radiokorea.com",
-      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
-      "path": "› news  › article.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/PlhVHwFZ1aRqnB2Bx6PcESkmj430So4kYKQdnQ1tSfc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAyMC8xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "오늘의 증권소식(12월 8일)",
-    "url": "https://radiokorea.com/news/article.php?uid=512018",
-    "description": "30위트럼프, '아시아·유럽 미군 뺀다.'... 이란 전쟁 예산 놓고 경고",
-    "age": "3 hours ago",
-    "page_age": "2026-12-08T22:04:09",
-    "profile": {
-      "name": "Radio Korea",
-      "url": "https://radiokorea.com/news/article.php?uid=512018"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "radiokorea.com",
-      "hostname": "radiokorea.com",
-      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
-      "path": "› news  › article.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Mh9iPz1y9ByhBtTiemnY_NpufUBpDGc9_Nb2-mso47w/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAxOC8xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "북쪽을 바라보며",
-    "url": "https://pressian.com/pages/articles/2026120811242681869",
-    "description": "네타냐후, 정권 유지 위해 어디까지…\"미·이스라엘 합동 이란 공격 임박\" 주장 내놓기도",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:32:08",
-    "profile": {
-      "name": "Pressian",
-      "url": "https://pressian.com/pages/articles/2026120811242681869"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "pressian.com",
-      "hostname": "pressian.com",
-      "favicon": "https://imgs.search.brave.com/awLNnGaS5oLSZljw9P4YqhAg6xvEgwofVtU00Nbh54E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTc0MzM2MTMy/YTE0OWU3ODM1YjY5/ZWQ1ZmJlY2I5YTlk/ZmQ4MTUzOTI1Y2Uz/NDRhZjUwYTYzNWE0/NTY1MDU1OC9wcmVz/c2lhbi5jb20v",
-      "path": "› pages  › articles  › 2026120811242681869"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/sVG5D90ieuRGhjrgw-6mtQRqOmWzBj25RJW1IWhPa0Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJlc3NpYW4uY29t/L2ltYWdlcy9zaXRl/L2NvbW1vbi9sb2dv/X3Nucy5wbmc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "'첫술 밥에 배부르겠냐'는 일하는사람법 찬성론자들에게",
-    "url": "https://pressian.com/pages/articles/2026120714285048402",
-    "description": "네타냐후, 정권 유지 위해 어디까지…\"미·이스라엘 합동 이란 공격 임박\" 주장 내놓기도",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:31:53",
-    "profile": {
-      "name": "Pressian",
-      "url": "https://pressian.com/pages/articles/2026120714285048402"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "pressian.com",
-      "hostname": "pressian.com",
-      "favicon": "https://imgs.search.brave.com/awLNnGaS5oLSZljw9P4YqhAg6xvEgwofVtU00Nbh54E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTc0MzM2MTMy/YTE0OWU3ODM1YjY5/ZWQ1ZmJlY2I5YTlk/ZmQ4MTUzOTI1Y2Uz/NDRhZjUwYTYzNWE0/NTY1MDU1OC9wcmVz/c2lhbi5jb20v",
-      "path": "› pages  › articles  › 2026120714285048402"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/tqjkwVizF2Y9Q1JMCyknYSHxJBp_vi_TVUxthWAstE0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJlc3NpYW4uY29t/L19yZXNvdXJjZXMv/MTAvMjAyNi8xMi8w/OS8yMDI2MTIwNzE0/MjYwNzI4Njc0X3gu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "전국 광역 단체장 12월 9일 일정",
-    "url": "https://newspim.com/news/view/20261208001212",
-    "description": "美 하원, 9일 임시예산안 표결…이란 전쟁 제한은 빠져",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:30:00",
-    "profile": {
-      "name": "Newspim",
-      "url": "https://newspim.com/news/view/20261208001212"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "newspim.com",
-      "hostname": "newspim.com",
-      "favicon": "https://imgs.search.brave.com/Id40IpPJD04L0N5hIU8QVpL0JQCc7MPAiKmf6Q__i-4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzcyMzUwYTBl/Nzk1OGM2ZTFiMWVj/NWEwNDdhZjIxM2Fh/ZDUzYjQ3MTY2MmUz/NmY5OWM5OTNjYzJl/YTkxNDgzOC9uZXdz/cGltLmNvbS8",
-      "path": "› news  › view  › 20261208001212"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/q9YfTBGbrENbFeFeitQf_OpGCeG5MZWrpbnXkZcCjIg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDI2LzA3/LzA5LzI2MDcwOTA4/MjYxMjg3NTBfdDEu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran declares national holiday to save energy, US takes credit | Iran International",
-    "url": "https://www.iranintl.com/en/202612084679",
-    "description": "Iran declared a nationwide shutdown for Wednesday, citing the spread of flu and the need to conserve fuel, a decision the Trump administration seized on as evidence that its blockade and economic pressure campaign were taking a toll on Tehran.",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:28:00",
-    "profile": {
-      "name": "Iran International",
-      "url": "https://www.iranintl.com/en/202612084679"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "iranintl.com",
-      "hostname": "www.iranintl.com",
-      "favicon": "https://imgs.search.brave.com/rVHZNQ52u-w4ba2IPHE0G7i8K2KDqfjZn5qH-e_HpIw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGQwMDhiNGEy/MjNhYmZhYTQwYTcx/YjgyNTY5M2MzNWU4/YTI4MTkwZDZkNzdi/YzQ1ZjBjOWRiZDA2/NjIwZjBjZS93d3cu/aXJhbmludGwuY29t/Lw",
-      "path": "› en  › 202612084679"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/5tlaRc8bH67Uje6cJXuh7yu5U_GxP0RevFDMj7VecGM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmly/YW5pbnRsLmNvbS9p/bWFnZXMvcmRrOXVt/eTAvcHJvZHVjdGlv/bi9kNjg0MzY4NWEw/MDJhODM5N2QwNjgw/YTgzZTU2NmJmMjA0/MTBiNzg5LTEyODB4/ODUzLnBuZz9yZWN0/PTAsOTEsMTI4MCw2/NzImYW1wO3c9MTIw/MCZhbXA7aD02MzAm/YW1wO3E9NjYmYW1w/O2ZpdD1tYXgmYW1w/O2F1dG89Zm9ybWF0"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "오픈AI “캐나다 학교 총격 피의자, 그록도 썼을 수 있다” | 서울경제",
-    "url": "https://sedaily.com/article/20124243",
-    "description": "오픈AI가 올 2월 발생한 캐나다 학교 총격 사건의 피의자가 챗GPT 외에 일론 머스크의 그록 등 다른 인공지능(AI) 챗봇을 사용했을 수 있다고 법원 제출 서류에서 밝혔다. 7일(현지 시간) 블룸버그통신에 따르면 오픈AI는 피의자 ...",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:08:04",
-    "profile": {
-      "name": "Sedaily",
-      "url": "https://sedaily.com/article/20124243"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "sedaily.com",
-      "hostname": "sedaily.com",
-      "favicon": "https://imgs.search.brave.com/XoGLxCiHuLL1oR1JzGwkDwJMeUfEYWxjNGjFOQoLJqY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmFkMDM3Yjhm/MTk3ZDlhMDM5ODU3/Y2YwNWVlODA0ZDgy/NWFmNmZjZGM3N2E4/YmY2MDdkNDljMjEy/ODA5NDE1ZS9zZWRh/aWx5LmNvbS8",
-      "path": "› article  › 20124243"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/pn5dGSvpG6sMT-zTiuxaM5a7_34La10Fub-MZgaOI_E/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjYvMTIvMDgvbmV3/cy1wLnYxLjIwMjYw/NjE1Ljc2YzcxNjAw/Yjc1ZTRiNDZiMTA1/OGNkYjJmYTQzMmMy/X1oxLnBuZw"
+      "src": "https://imgs.search.brave.com/GYGXb_JKMFKFZMjIhxkqk7rm3MOobmR0h44NrF7Evt8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/Yml6LnNicy5jby5r/ci91cGxvYWQvMjAy/Ni8xMi8wOS92R1Mx/Nzk2Nzc3MDI3NzQ1/LmpwZw"
     }
   },
   {
@@ -353,7 +595,7 @@
     "title": "비트코인 급락에…앤트로픽, 자사 AI '암호 해독' 금지 < 월드 < 기사본문 - 데일리굿뉴스",
     "url": "https://goodnews1.com/news/articleView.html?idxno=467210",
     "description": "인공지능(AI)의 급속한 발전으로 기존 암호 체계가 무력화될 수 있다는 우려가 확산하며 가상화폐 시장이 급락하자, AI 기업 앤트로픽이 자사 모델을 암호 해독에 활용하지 못하도록 차단하는 대응에 나섰다.앤트로픽은 자사 ...",
-    "age": "4 hours ago",
+    "age": "16 hours ago",
     "page_age": "2026-12-08T21:07:32",
     "profile": {
       "name": "Goodnews1",
@@ -372,54 +614,10 @@
   },
   {
     "type": "news_result",
-    "title": "엔비디아, 中에 비공개 2개 조항…“기술 美 이전 안 한다”[글로벌 모닝 브리핑] | 서울경제",
-    "url": "https://m.sedaily.com/article/20124392",
-    "description": "※[글로벌 모닝 브리핑]은 서울경제가 전하는 글로벌 소식을 요약해 드립니다. 엔비디아가 멜라녹스를 인수하며 중국 정부에 건넨 비공개 약속이 중국의 인공지능(AI) 도약을 도왔다는 지적이 나왔습니다.",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T21:03:02",
-    "profile": {
-      "name": "Sedaily",
-      "url": "https://m.sedaily.com/article/20124392"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "m.sedaily.com",
-      "hostname": "m.sedaily.com",
-      "favicon": "https://imgs.search.brave.com/cVrIZQ9vjmwnYLxNcoKpHQHeB_mFzg89qoRan1C93-U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzNkYmI3NWZh/YjQwOTM1OTcyOTcx/MjhkMTQ0ZTAyM2Ey/MjU0YmJmMWMyMmQ5/ZGUyMGVhNTZmNzUw/MWY1ZTc4ZC9tLnNl/ZGFpbHkuY29tLw",
-      "path": "› article  › 20124392"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/s63lN7bczEyJD4lGBzmcSGat-N6MAtfyySiYvK6tQhI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjYvMTIvMDgvbmV3/cy1wLnYxLjIwMjYx/MjA4LmVkMTE2ZGZl/OWQ0OTRlOWNiMTIz/MDk3MWU3OGE1NDAy/X1oxLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "이스라엘 국방 “아이젠코트가 이란 공격 방해”…美는 전면 부인 | 서울경제",
-    "url": "https://sedaily.com/article/20124250",
-    "description": "이스라엘 국방 “아이젠코트가 이란 공격 방해”…美는 전면 부인",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T20:59:00",
-    "profile": {
-      "name": "Sedaily",
-      "url": "https://sedaily.com/article/20124250"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "sedaily.com",
-      "hostname": "sedaily.com",
-      "favicon": "https://imgs.search.brave.com/XoGLxCiHuLL1oR1JzGwkDwJMeUfEYWxjNGjFOQoLJqY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmFkMDM3Yjhm/MTk3ZDlhMDM5ODU3/Y2YwNWVlODA0ZDgy/NWFmNmZjZGM3N2E4/YmY2MDdkNDljMjEy/ODA5NDE1ZS9zZWRh/aWx5LmNvbS8",
-      "path": "› article  › 20124250"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/mtc0CCKK5qgrdIijvpPCLZCrp1ShWYH8Smj_HkDS-pE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjYvMTIvMDgvbmV3/cy1wLnYxLjIwMjYw/NzE2LjU1NzQ5M2M0/YTMyMjRmNWJiNGJl/ZThiZDQ1OWRlZGVj/X1oxLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "실권 위기 네타냐후, 새 정부 출범 저지 총력전 < 월드 < 기사본문 - 데일리굿뉴스",
     "url": "https://goodnews1.com/news/articleView.html?idxno=467207",
     "description": "실권 위기에 놓인 베냐민 네타냐후 이스라엘 총리가 가디 아이젠코트 야샤르당 대표의 새 연립정부 출범을 저지하기 위해 지지층 결집과 정치권 압박에 나섰다.네타냐후 총리는 8일(현지시간) 공개한 영상 메시지를 통해 ...",
-    "age": "4 hours ago",
+    "age": "16 hours ago",
     "page_age": "2026-12-08T20:49:47",
     "profile": {
       "name": "Goodnews1",
@@ -438,164 +636,10 @@
   },
   {
     "type": "news_result",
-    "title": "Iran strikes Qatari tanker as Gulf states project new regional security reality | Euronews",
-    "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
-    "description": "A new Iranian attack on a Qatari ship signals Tehran’s military determination to continue its grip on the Strait of Hormuz, against the US blockade, just as the Gulf nations seek to build their response to the fundamental reshape of the region, living side by side with Iran \"for eternity\".",
-    "age": "4 hours ago",
-    "page_age": "2026-12-08T20:43:45",
-    "profile": {
-      "name": "euronews",
-      "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "euronews.com",
-      "hostname": "www.euronews.com",
-      "favicon": "https://imgs.search.brave.com/OVa8mBQmNf2Fa2-BdB5ODzIlKZASQyEnNsYRPCnLfI4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjFlMTEwMmUw/ZmNkZmFhYTU3ZmU0/ZGJhOTViNzZhMzMz/MGRlOWIwYTc2Nzhk/ZDU4MDUyYjkyMzhj/NjM2ZmViZC93d3cu/ZXVyb25ld3MuY29t/Lw",
-      "path": "› 2026  › 12  › 08  › iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/0JQPY_ez_hwke1XJs2bk0FPPfrKfBGXv8y7WkHuzwPA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZXVyb25ld3Mu/Y29tL2FydGljbGVz/L3N0b3JpZXMvMTAv/MDIvNjAvMTkvMTIw/MHg2NzVfY21zdjJf/ZGJhYjEzMjUtNGNk/MC01YWQzLWIxOTAt/NWRkODBhNGQwYzJh/LTEwMDI2MDE5Lmpw/Zw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "美 재무 \"이란, 보복 공격 시 파괴적 대응 직면할 것\" < 월드 < 기사본문 - 데일리굿뉴스",
-    "url": "https://goodnews1.com/news/articleView.html?idxno=467206",
-    "description": "스콧 베선트 미국 재무장관이 미국의 고강도 대이란 경제 제재에 맞서 이란이 보복 공격을 감행할 경우 파괴적인 대응에 직면할 것이라고 경고했다.베선트 장관은 8일(현지시간) 워싱턴DC 재무부 청사에서 열린 '경제적 왕따 ...",
-    "age": "5 hours ago",
-    "page_age": "2026-12-08T20:37:34",
-    "profile": {
-      "name": "Goodnews1",
-      "url": "https://goodnews1.com/news/articleView.html?idxno=467206"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "goodnews1.com",
-      "hostname": "goodnews1.com",
-      "favicon": "https://imgs.search.brave.com/I6RmO4xZXQz8yu0gAxssQ8Fph_2p4XjLzDvSzEVHpHQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWMyNmEyMGNl/MzVjYWJlY2QzMjFl/NTNkYTAxY2M2YmVi/MGEzN2ZkNTAwM2Vm/ODVkZGI1OWMzMmYx/YjRlZGU5Yy9nb29k/bmV3czEuY29tLw",
-      "path": "› news  › articleView.html"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/3udpU_MLL77T5fm4KKSFrc0U0ujpGfgM_rZZ0WuVBqo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/Z29vZG5ld3MxLmNv/bS9uZXdzL3RodW1i/bmFpbC8yMDI2MTIv/NDY3MjA2XzYwODAy/MjBfMzY0Ml92MTUw/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "뉴욕 지하철 참변…한국계 스타들 기부에 중화권도 감동",
-    "url": "https://radiokorea.com/news/article.php?uid=512010",
-    "description": "29위트럼프, '아시아·유럽 미군 뺀다.'... 이란 전쟁 예산 놓고 경고",
-    "age": "5 hours ago",
-    "page_age": "2026-12-08T20:13:12",
-    "profile": {
-      "name": "Radio Korea",
-      "url": "https://radiokorea.com/news/article.php?uid=512010"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "radiokorea.com",
-      "hostname": "radiokorea.com",
-      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
-      "path": "› news  › article.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/01pedS-DrEpAR02VzbA_2AUVT3XdUv_Zpg3buoOzAvE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAxMC8xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz - ABC News",
-    "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
-    "description": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
-    "age": "5 hours ago",
-    "page_age": "2026-12-08T20:07:51",
-    "profile": {
-      "name": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "abcnews.com",
-      "hostname": "abcnews.com",
-      "favicon": "https://imgs.search.brave.com/Z0KUww45BkH61d1JNgt5vuvkxgmQcR6lt5OjVsfLgN0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWZjN2U4ZGRi/NzY4NGE0ZmNhYWRh/NDM5MWE5MTI5OTZm/ZDYzZjMxYTdjYWQ3/NDBlOGY4MWUzYWI1/OTQ1OTNlNS9hYmNu/ZXdzLmNvbS8",
-      "path": "› International  › live-updates  › iran-live-updates-ball-americas-court-araghchi-amid"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/GuScgisZTpCwZ0AuqvW_OSqIomcx5EnkfNUByEY3z28/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmFi/Y25ld3NmZS5jb20v/YS8yZWMwZjFjZC04/ZTg0LTRlZGQtODU5/ZS0xYzgzOWUwN2Nm/NWMvSG9ybXV6LURC/LTI2MTIwOF8xNzk2/NzM2MDQwODY3X2hw/TWFpbl8xNng5Lmpw/Zz93PTE2MDA"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "미 이민개혁 다시 시동…불체자 구제안 탄력받나",
-    "url": "https://radiokorea.com/news/article.php?uid=512009",
-    "description": "29위트럼프, '아시아·유럽 미군 뺀다.'... 이란 전쟁 예산 놓고 경고",
-    "age": "5 hours ago",
-    "page_age": "2026-12-08T19:49:17",
-    "profile": {
-      "name": "Radio Korea",
-      "url": "https://radiokorea.com/news/article.php?uid=512009"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "radiokorea.com",
-      "hostname": "radiokorea.com",
-      "favicon": "https://imgs.search.brave.com/C6k-qtthKxlaspwZKgbpxVxhgPejBJLe6iFpAJ0MdJ8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY1NWQ4Nzk0/YjU4ZjNhZWFhNzhl/MDlhZGUxNmMwZmM5/NmI0NzYwZjFjNDA1/ZmQ2Y2EyZGU4YTYx/OTQwYjVjZC9yYWRp/b2tvcmVhLmNvbS8",
-      "path": "› news  › article.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Jtl13pCyFjD_Ljn-9_05gqE7-kHR25SwM3Oasq-vlgI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yay1p/bWctbmV3cy5zMy51/cy13ZXN0LTIuYW1h/em9uYXdzLmNvbS8y/MDI2LzEyLzA4LzUx/MjAwOS8xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "19년 집권 네타냐후냐, 야권 아이젠코트냐… 이스라엘, 새 총리 취임 전망 속 판세 요동",
-    "url": "https://donga.com/news/Inter/article/all/20261209/135166086/1",
-    "description": "다만 아이젠코트 대표가 총리에 취임할 경우 안정적인 국정운영을 선보일 수 있을지, 또 이란 전쟁, 팔레스타인 가자지구 갈등 같은 메이저 안보 이슈를 놓고 얼마나 안정적인 모습을 보일지 등은 아직 미지수다.",
-    "age": "6 hours ago",
-    "page_age": "2026-12-08T19:35:20",
-    "profile": {
-      "name": "The DONG-A ILBO",
-      "url": "https://donga.com/news/Inter/article/all/20261209/135166086/1"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "donga.com",
-      "hostname": "donga.com",
-      "favicon": "https://imgs.search.brave.com/iKcDF28QLL_79D0lTsgsQAgRTt4ge0YJ9wKFcH2Cd0o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmJmNmFlZWNh/M2U5OTkwNjEwMDk4/MDY0ZmYzM2Y1NTM3/YWNhMTY0NWY5NTFi/YjdmMTUyOTk0Y2Jm/YTNhMDhlOC9kb25n/YS5jb20v",
-      "path": "› news  › Inter  › article  › all  › 20261209  › 135166086  › 1"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/LQ4bTLZxgy6pxi_dIFR1RXeOTaCoeEaQWk0zfVUj2i8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaW1n/LmRvbmdhLmNvbS93/cHMvTkVXUy9JTUFH/RS8yMDI2LzEyLzA5/LzEzNTE2NjA5My4x/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "트럼프 “美정부 셧다운땐 우크라 지원 중단” 亞 미군 이동도 거론",
-    "url": "https://donga.com/news/Inter/article/all/20261208/135165370/2",
-    "description": "우크라이나에 대한 각종 지원도 중단할 수밖에 없다고 위협했다. 집권 공화당과 야당 민주당은 이란 전쟁 예산, 트럼프 행정부가 추진 중인 2027년 회계연도(2026년 10월∼2027년 9월)의 1조5000억 달러(약 1980조 원) 국방 예산 등을 ...",
-    "age": "6 hours ago",
-    "page_age": "2026-12-08T19:30:00",
-    "profile": {
-      "name": "The DONG-A ILBO",
-      "url": "https://donga.com/news/Inter/article/all/20261208/135165370/2"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "donga.com",
-      "hostname": "donga.com",
-      "favicon": "https://imgs.search.brave.com/iKcDF28QLL_79D0lTsgsQAgRTt4ge0YJ9wKFcH2Cd0o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmJmNmFlZWNh/M2U5OTkwNjEwMDk4/MDY0ZmYzM2Y1NTM3/YWNhMTY0NWY5NTFi/YjdmMTUyOTk0Y2Jm/YTNhMDhlOC9kb25n/YS5jb20v",
-      "path": "› news  › Inter  › article  › all  › 20261208  › 135165370  › 2"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/kr5g_YyLpiOBjifypk7GU2Ql4VmgZ7COcnhQiE8Fa6Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaW1n/LmRvbmdhLmNvbS93/cHMvTkVXUy9JTUFH/RS8yMDI2LzEyLzA4/LzEzNTE2NTM2OS4z/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "“트럼프, 실각위기 네타냐후 전화 손사래치며 거부”",
     "url": "https://donga.com/news/Inter/article/all/20261208/135165362/2",
     "description": "채널12에 따르면 아이젠코트 대표는 4일 안보 브리핑에서 “트럼프 대통령이 이번 주 이란에 대한 조치를 취할 의향이 있다”는 보고를 받았다. 하지만 트럼프 대통령의 고위 참모는 “수일 내 이란 공격을 지시하려 한다는 ...",
-    "age": "6 hours ago",
+    "age": "17 hours ago",
     "page_age": "2026-12-08T19:30:00",
     "profile": {
       "name": "The DONG-A ILBO",
@@ -614,42 +658,20 @@
   },
   {
     "type": "news_result",
-    "title": "국힘 김민전 \"내란? '국토참절' 없었다. 국회 유리창 몇 장 깬 것\"",
-    "url": "https://pressian.com/pages/articles/2026120816410260242",
-    "description": "네타냐후, 정권 유지 위해 어디까지…\"미·이스라엘 합동 이란 공격 임박\" 주장 내놓기도",
-    "age": "6 hours ago",
-    "page_age": "2026-12-08T19:05:15",
-    "profile": {
-      "name": "Pressian",
-      "url": "https://pressian.com/pages/articles/2026120816410260242"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "pressian.com",
-      "hostname": "pressian.com",
-      "favicon": "https://imgs.search.brave.com/awLNnGaS5oLSZljw9P4YqhAg6xvEgwofVtU00Nbh54E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTc0MzM2MTMy/YTE0OWU3ODM1YjY5/ZWQ1ZmJlY2I5YTlk/ZmQ4MTUzOTI1Y2Uz/NDRhZjUwYTYzNWE0/NTY1MDU1OC9wcmVz/c2lhbi5jb20v",
-      "path": "› pages  › articles  › 2026120816410260242"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Aw0z_L7RqemS7gfZ_wTIdYouPwzf05cZ-sJ3n8NdspY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJlc3NpYW4uY29t/L19yZXNvdXJjZXMv/MTAvMjAyNi8xMi8w/OS8yMDI1MDExMDEw/NDExMTIwMzI2X3gu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "美 하원, 9일 임시예산안 표결…이란 전쟁 제한은 빠져",
-    "url": "https://newspim.com/news/view/20261209000033",
+    "url": "https://www.newspim.com/news/view/20261209000033",
     "description": "[뉴욕=뉴스핌] 김민정 특파원 = 미국 하원이 오는 9일(현지시간) 연방정부 셧다운(업무 일시 중지)을 피하기 위한 임시예산안을 표결에 부친다. 민주당이 요구해 온 이란에 대한 군사행동 자금 제한 조항은 빠졌다.",
-    "age": "6 hours ago",
+    "age": "18 hours ago",
     "page_age": "2026-12-08T18:53:00",
     "profile": {
       "name": "Newspim",
-      "url": "https://newspim.com/news/view/20261209000033"
+      "url": "https://www.newspim.com/news/view/20261209000033"
     },
     "meta_url": {
       "scheme": "https",
       "netloc": "newspim.com",
-      "hostname": "newspim.com",
-      "favicon": "https://imgs.search.brave.com/Id40IpPJD04L0N5hIU8QVpL0JQCc7MPAiKmf6Q__i-4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzcyMzUwYTBl/Nzk1OGM2ZTFiMWVj/NWEwNDdhZjIxM2Fh/ZDUzYjQ3MTY2MmUz/NmY5OWM5OTNjYzJl/YTkxNDgzOC9uZXdz/cGltLmNvbS8",
+      "hostname": "www.newspim.com",
+      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
       "path": "› news  › view  › 20261209000033"
     },
     "thumbnail": {
@@ -661,7 +683,7 @@
     "title": "美 재무 \"이란, 벼랑 끝에 몰려…미군·동맹국 공격시 파괴적 대응\" - 파이낸셜뉴스",
     "url": "https://fnnews.com/news/202612090226320786",
     "description": "이재우 기자 = 스콧 베선트 미국 재무장관은 8일(현지시간) 이란 정권이 미군이나 동맹국을 공격하려 한다면 파괴적 대응에 직면할 것이라고 경고했다.",
-    "age": "8 hours ago",
+    "age": "19 hours ago",
     "page_age": "2026-12-08T17:26:12",
     "profile": {
       "name": "First News",
@@ -683,7 +705,7 @@
     "title": "이란 경제 25% 역성장 전망…美 \"압박 수위 높인다\" - 파이낸셜뉴스",
     "url": "https://fnnews.com/news/202612090113521940",
     "description": "미국은 세계 원유 교역의 핵심 통로인 호르무즈 해협을 중심으로 이란의 원유 수출을 봉쇄해 왔다. 전쟁 초기 이란의 호르무즈 해협 봉쇄로 급등했던 국제유가는 고점 대비 하락했지만 미국의 경제 압박에 따른 이란의 피해는 ...",
-    "age": "8 hours ago",
+    "age": "19 hours ago",
     "page_age": "2026-12-08T17:21:44",
     "profile": {
       "name": "First News",
@@ -702,46 +724,43 @@
   },
   {
     "type": "news_result",
-    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-    "url": "https://biztoc.com/x/d22964a080bad312",
-    "description": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
-    "age": "8 hours ago",
-    "page_age": "2026-12-08T17:06:06",
+    "title": "(일본TBS) 진주만 기습으로 부터 85년을 맞이한 해에 또람뿌의 발언 - 정치유머 게시판 | 루리웹",
+    "url": "https://bbs.ruliweb.com/community/board/300148/read/38838204",
+    "description": "진주만 공격을 둘러싼 문제에서는, 올해 3월의 미-일 정상회담의 자리에서, 트럼프 대통령이 기자가 이란 공격을 일본 등의 동맹국에게 사전에 설명",
+    "age": "19 hours ago",
+    "page_age": "2026-12-08T17:18:34",
     "profile": {
-      "name": "BizToc",
-      "url": "https://biztoc.com/x/d22964a080bad312"
+      "name": "Ruliweb",
+      "url": "https://bbs.ruliweb.com/community/board/300148/read/38838204"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "biztoc.com",
-      "hostname": "biztoc.com",
-      "favicon": "https://imgs.search.brave.com/sdV-Q5tg0ETJtOXj_ftRs2XNpSMpM95Ael4gwDAxBkI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjRmMDQxZDg4/MDQxZGYwOTQzOTBl/YmRlNjQ2ZDJjNGM0/NTQ3YTk1MGQ5ODY0/ZTZlNDA1OWJiNzJj/OGM0OTE4ZS9iaXp0/b2MuY29tLw",
-      "path": "› x  › d22964a080bad312"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/_JMbnUmhJt_r9OyycOF6HXqmTJ7r7DijWMS7cBpRRVs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9iaXp0/b2MuY29tL2Nkbi9k/MjI5NjRhMDgwYmFk/MzEyX3Mud2VicA"
+      "netloc": "bbs.ruliweb.com",
+      "hostname": "bbs.ruliweb.com",
+      "favicon": "https://imgs.search.brave.com/FmRCvZqz6psTktAcFrXNHNttO1mXA3jr3JjWhl_hfzI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTMyNjdiYmMy/NmQzNDY3OWVlM2I3/N2I1YjIyNTRlYzM3/NWMyZWMxZjc3OWQz/OTk4Y2NkMzg4NzE5/NGY2MGNkNC9iYnMu/cnVsaXdlYi5jb20v",
+      "path": "› community  › board  › 300148  › read  › 38838204"
     }
   },
   {
     "type": "news_result",
-    "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag - AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
-    "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
-    "description": "The tanker, Umm Slal, was attacked on Monday and is owned by Qatar Gas Transport Company (Nakilat), Qatar’s Foreign Ministry said in a statement on X.",
-    "age": "8 hours ago",
-    "page_age": "2026-12-08T16:59:28",
+    "title": "美재무 \"이란 경제붕괴 '대공황'…美 공격하면 파괴적 대응\" | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20261209001900071",
+    "description": "(워싱턴=연합뉴스) 박성민 특파원 = 스콧 베선트 미국 재무장관은 8일(현지시간) 이란 정권의 자금줄을 옥죄는 미국의 '경제적 왕따 작전'에 대한 보복으로 \"이란이 미국이나 동맹국에 공격하려 한다면 파괴적 대응을 당할 ...",
+    "age": "20 hours ago",
+    "page_age": "2026-12-08T16:55:25",
     "profile": {
-      "name": "AL-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag"
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20261209001900071"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "al-monitor.com",
-      "hostname": "www.al-monitor.com",
-      "favicon": "https://imgs.search.brave.com/L6fMrKX0zKf_wdY0iRRf3t8zRwUIuV4vA3kONIgUwr8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGEwNzY1ODk1/OTRhYjcxYWE1NmVi/YzEzNzI3OTU0OWQ1/NmQ5ZWE3YTUzMjRj/MzZhZWY3ODE1NWU4/MGYxNTIyZS93d3cu/YWwtbW9uaXRvci5j/b20v",
-      "path": "› originals  › 2026  › 12  › qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag"
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20261209001900071"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/EXO5XyLmwv3MEl8RRFLToGsvq26FnP2iw7BCmshbdZM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YWwtbW9uaXRvci5j/b20vc2l0ZXMvZGVm/YXVsdC9maWxlcy9z/dHlsZXMvc29jaWFs/X21lZGlhX3NoYXJl/L3B1YmxpYy8yMDI2/LTEyL0dldHR5SW1h/Z2VzLTIyOTk1MTQz/MjguanBnP2g9YTQy/ZTdkNDYmYW1wO2l0/b2s9b1pZTmNNVV8"
+      "src": "https://imgs.search.brave.com/BGIJ84D3LK-RzoEdyhoH5DL6oVpceMHf4vt3Esu2QvU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc4/LnluYS5jby5rci9l/dGMvaW5uZXIvS1Iv/MjAyNi8xMi8wOS9B/S1IyMDI2MTIwOTAw/MTkwMDA3MV8wMV9p/X1A0LmpwZw"
     }
   },
   {
@@ -749,7 +768,7 @@
     "title": "센트: 이란이 북한처럼 되?? 싶다면, 같은 ? ??? 으로 행동하라 - Pravda 한국",
     "url": "https://korea.news-pravda.com/dprk/2026/12/09/81934.html",
     "description": "이 발언은 여러 면에서 주목할 만합니다. 첫째, 이란이 \"북한처럼\" 된다면 미국과 이스라엘 모두 심각한 결과를 감수하지 않고는 이란을 공격할 수 없을 것입니다.",
-    "age": "8 hours ago",
+    "age": "20 hours ago",
     "page_age": "2026-12-08T16:54:13",
     "profile": {
       "name": "News-pravda",
@@ -768,90 +787,24 @@
   },
   {
     "type": "news_result",
-    "title": "US-Iran war not over, experts say, as Hormuz attacks continue | The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/iran-news/article-917523",
-    "description": "Washington weighs further strikes against Iran as Tehran challenges the US blockade, Israel prepares for a new government, and Congress changes hands on January 3.",
-    "age": "9 hours ago",
-    "page_age": "2026-12-08T15:41:39",
+    "title": "이란, 공공장소 ‘히잡 위반’ 단속…전쟁·경제난 속 내부 통제",
+    "url": "https://koreatimes.com/article/11634564",
+    "description": "이란, 공공장소 ‘히잡 위반’ 단속…전쟁·경제난 속 내부 통제 (카이로=연합뉴스) 김상훈 특파원 = 장기화하는 전쟁과 미국의 봉쇄 여파로 극심한 경제난에 직면한 이란이 히잡 착용 규정을 어긴 식당과 카페를 상대로 집중 ...",
+    "age": "1 day ago",
+    "page_age": "2026-12-08T15:17:28",
     "profile": {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917523"
+      "name": "Korea Times",
+      "url": "https://koreatimes.com/article/11634564"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "jpost.com",
-      "hostname": "www.jpost.com",
-      "favicon": "https://imgs.search.brave.com/84gMCoDoqIESsKQETOnE70itiamk2d1Ec0HdBQIqV8o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTVhODg1NmJk/YTg0OWM1ODBjMmU2/MjRiYThiNGRiMTlh/NzljODc0MzA3YWI5/MjAyZjRjZTU3ZjEw/NjdlMDcyOC93d3cu/anBvc3QuY29tLw",
-      "path": "› middle-east  › iran-news  › article-917523"
+      "netloc": "koreatimes.com",
+      "hostname": "koreatimes.com",
+      "favicon": "https://imgs.search.brave.com/wDxJxmetAnQax5SwULCBuCA08HDZ-aMm1QP8TsjGX1Y/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZGNmYWIzZmM2/Njc2ODY0ZWQ5Yjdl/NmMxMjk3Y2Q2NDMy/MTQ4M2Q3MDQ5NDZm/NjcxODQ1OTM0YmZj/YjkwM2Q3Zi9rb3Jl/YXRpbWVzLmNvbS8",
+      "path": "› article  › 11634564"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/3qYDMxw7zEE4LHMBPktVD88D8EmgvkP7fnnAXxR7HaQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuanBvc3QuY29t/L2ltYWdlL3VwbG9h/ZC9mX2F1dG8sZmxf/bG9zc3kvcV9hdXRv/L2NfZmlsbCxnX2Zh/Y2VzOmNlbnRlcixo/XzcyMCx3XzEyODAv/NzQ4ODU1"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Bessent threatens 'devastating' US response if Iran attacks its forces, allies",
-    "url": "https://www.yahoo.com/news/politics/articles/bessent-threatens-devastating-us-response-153454840.html",
-    "description": "US Treasury Secretary Scott Bessent on Tuesday threatened a \"devastating response\" if Iran attacks Washington's forces or regional allies in response to his country's tightening web of sanctions on Te...",
-    "age": "10 hours ago",
-    "page_age": "2026-12-08T15:34:54",
-    "profile": {
-      "name": "Yahoo!",
-      "url": "https://www.yahoo.com/news/politics/articles/bessent-threatens-devastating-us-response-153454840.html"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yahoo.com",
-      "hostname": "www.yahoo.com",
-      "favicon": "https://imgs.search.brave.com/IGZFixroh2PB52rDOkvozYUa5SS6sQB3n8hsdg7IFxA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvN2EwYzFkODc1/ZjcwYzIyNTNlMmFk/YjZkYTg4NjY5OTYw/MzQxMjliNDk2MTBk/YTY1YWRhMjRmNDNk/MTA5ZDZjNS93d3cu/eWFob28uY29tLw",
-      "path": "› news  › politics  › articles  › bessent-threatens-devastating-us-response-153454840.html"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/rOPbZ3KIjfWinRIFAwvSiwFIUqjBBv-YftX5PJBWIuY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zLnlp/bWcuY29tL2xvL215/c3RlcmlvL2FwaS83/Y2EyMzllZTZiZTFm/MTIzOTY0ZjdlYjBj/NWExYjI5ZTZkNjY3/MzcwOTUzYTU0MDc4/ZDZjNzU4NDM1YmY4/Y2EyL2xpZ2h0eWVh/cl9uZXR3b3JrYXBp/L3Jlc2l6ZWZpbGxf/dzEyMDAlM0JxdWFs/aXR5XzgwJTNCZm9y/bWF0X2pwZy9odHRw/cyUzQSUyRiUyRm1l/ZGlhLnplbmZzLmNv/bSUyRmVuJTJGYWZw/LmNvbSUyRmVmZmI5/YzJhZWNhODU1YmI1/YzcwYjA5NzA0NzYz/ZWUxLmpwZ191cC5q/cGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-    "url": "https://www.arabnews.jp/en/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3001813",
-    "description": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-    "age": "10 hours ago",
-    "page_age": "2026-12-08T15:20:01",
-    "profile": {
-      "name": "Arab News",
-      "url": "https://www.arabnews.jp/en/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3001813"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "arabnews.jp",
-      "hostname": "www.arabnews.jp",
-      "favicon": "https://imgs.search.brave.com/sAGnffcxXuihSdfCzQtgroQRpljlgqcOZKBDQR9XMTo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTQxZTIyOTBl/MzU0NzIwMWZkNThk/ZDA3ZjU4NmIyZDRm/M2RiYWM0NjUxNDNl/ZTA0MTRmN2QwMGQx/Mzg0OTk1ZS93d3cu/YXJhYm5ld3MuanAv",
-      "path": "› en  › saudi-arabia  › saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3001813"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/kO0ESJ7e7W4vhXiMRGtykgdpjqrs5vUGXtla4b0_27o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubWFlc3Ryb25l/d3Nyb29tLmNvbS9t/ZWRpYS9jNGFhMWEy/Ny02Njg4LTQxOWQt/ODAxZi0zNTI2MzRh/ODhhZmMvcHJveGll/cy83N2Y3ZmJhZS0y/NDUxLTRjZmMtYjdj/Zi00NTQ0MmM0MzNk/MzMud2VicA"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "“위장 파병안 부결” 촉구…긴급 촛불문화제 열려:자주시보",
-    "url": "https://jajusibo.com/71546",
-    "description": "9 이란, 공격 범위 아라비아해까지 넓힌다…청해부대 작전구역 포함",
-    "age": "12 hours ago",
-    "page_age": "2026-12-08T13:14:00",
-    "profile": {
-      "name": "Jajusibo",
-      "url": "https://jajusibo.com/71546"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "jajusibo.com",
-      "hostname": "jajusibo.com",
-      "favicon": "https://imgs.search.brave.com/eIx5UAFnRGIJvNjkhwuajgsE28UPP9qR4DpF4XJTFeI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTc0NjFlOTkz/OTc1OTBjMWJmNjE5/ZjRhNjkwMDQxZmNk/ODliYmRhOGQxNTQx/MjVjMGFhNDc4ZjAx/NTVkYjhmYy9qYWp1/c2liby5jb20v",
-      "path": "› 71546"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/OGBA4Aqn8n4Qi3ujjpxM_R7QIFyQtbMKRnoFc3K1oHc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/amFqdXNpYm8uY29t/L2ltZ2RhdGEvamFq/dWlsYm9fY29tLzIw/MjYxMi8yMDI2MTIw/ODA1MDE0OTk2Lmpw/Zw"
+      "src": "https://imgs.search.brave.com/KfcOEbkRurwqSUF834pB2wdMPUWQUv4bXFFyAyEiPBw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LmtvcmVhdGltZXMu/Y29tL25ld3MvY21z/LzIwMjYvMTIvMDkv/bmV3cy1hLnYxLjIw/MjYxMjA4LjZlM2E3/YzlhZDQ4YTQ3OTI5/ZjU2OWQ0YzUwYmY2/ZGFmX1QxLmpwZw"
     }
   },
   {
@@ -859,7 +812,7 @@
     "title": "이란 전쟁에 참전한 미국 항모들 근황 - 유머 게시판 | 루리웹",
     "url": "https://bbs.ruliweb.com/family/4526/board/300143/read/77670019",
     "description": "제럴드 포드 항모카리브... 미사일 맞을까봐 아프리카 대륙을 한바퀴 돌아서 아라비아해에 배치됨그런데 이란 전쟁 차질이 좀 생겨서 연장 근무하게 생김조지 워싱턴 항모원래 미7함대 소속으로 일본에서 ...",
-    "age": "12 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T13:05:02",
     "profile": {
       "name": "Ruliweb",
@@ -878,7 +831,7 @@
     "title": "재한 이란인이 말한다: “제가 태어난 나라와 지금 사는 나라가 서로 적대하게 되지 않기를 바라요” | 노동자 연대",
     "url": "https://ws.or.kr/article/40190",
     "description": "재한 이란인 사라 씨(가명)는 이재명 정부의 이란 전쟁 참전 소식을 듣고 큰 충격을 받았다. 바로 몇 달 전만 해도 사라 씨는 이재명이 소셜미디어에 이스라엘 비판 글을 올린 것을 보고 그가 ‘좋은’ 대통령이라고 생각했다.",
-    "age": "13 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T12:20:18",
     "profile": {
       "name": "Ws",
@@ -897,32 +850,10 @@
   },
   {
     "type": "news_result",
-    "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’ | US-Israel war on Iran News | Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-    "description": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
-    "age": "13 hours ago",
-    "page_age": "2026-12-08T12:16:23",
-    "profile": {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "aljazeera.com",
-      "hostname": "www.aljazeera.com",
-      "favicon": "https://imgs.search.brave.com/v6ofD8-UxOz25FG97pc7hKftp3PxiHPGAa1WXzanNHo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNjJhNzgzMzNk/Y2FkMjdkN2I5YWFh/YzcwZmE1Y2U4YWY2/MzU4ZTg5YTc3ZDZi/NzRhMDFkNzkzY2I4/NWYzMWNjOC93d3cu/YWxqYXplZXJhLmNv/bS8",
-      "path": "› news  › 2026  › 12  › 8  › qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/iuTt51mfeVPO5VFfAG7fbqQqUwYXzJ9ScuEKWc8lVlM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YWxqYXplZXJhLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/Ni8xMi9yZXV0ZXJz/XzZiMTQ4NjU3LTE3/OTY1MDcyMjMuanBn/P3Jlc2l6ZT0xOTIw/JTJDMTQ0MA"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "Trump rejects Netanyahu call as US-Iran war strategy remains unclear | News Minimalist",
     "url": "https://www.newsminimalist.com/articles/trump-rejects-netanyahu-call-as-us-iran-war-strategy-remains-unclear-82ec8920",
     "description": "트럼프 대통령은 이란 공습 재개를 원하는 베냐민 네타냐후 이스라엘 총리의 전화 통화 요청을 거부하며 선을 그었지만 경제적 압박만으로 이란의 항복을 끌어낼 가능성이 희박하다는 평가가 나온다.",
-    "age": "13 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T12:01:56",
     "profile": {
       "name": "News Minimalist",
@@ -941,32 +872,10 @@
   },
   {
     "type": "news_result",
-    "title": "이란 외교장관 “최우선 목표 외교”…협상 상대로는 밴스 부통령 지목 - 경향신문",
-    "url": "https://www.khan.co.kr/article/202612082041015/",
-    "description": "아바스 아라그치 이란 외교장관이 미국 대표 보수 논객인 터커 칼슨과 마주 앉은 자리에서 “이란의 선택은 외교”라며 대화와 협상을 통한 전쟁...",
-    "age": "13 hours ago",
-    "page_age": "2026-12-08T11:41:00",
-    "profile": {
-      "name": "Khan",
-      "url": "https://www.khan.co.kr/article/202612082041015/"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "khan.co.kr",
-      "hostname": "www.khan.co.kr",
-      "favicon": "https://imgs.search.brave.com/CbhALotKV0YRV-w9F2wlDrnkUws22WlI8gS3e5R4Ohs/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYTQ5M2U0NTI1/ZDBiMTA4NGQ4MDNj/YjlkNTQyMmI0MmM2/YzcxYmQwZmE0ZjBk/ZDM0NGJjYzYwN2M0/OGJkZGFkYi93d3cu/a2hhbi5jby5rci8",
-      "path": "› article  › 202612082041015"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/QtVpr44k2iyOMbPlGcP29SQzn9P8DVVyZ_v7A9Rx1mE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/a2hhbi5jby5rci9u/ZXdzLzIwMjYvMTIv/MDgvbF8yMDI2MTIw/OTAxMDAwMjc3NjAw/MDI0NDMxLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "네타냐후 전화 ‘수신 거부’ 트럼프, 이란전 출구 전략은 ‘안갯속’ - 경향신문",
     "url": "https://www.khan.co.kr/article/202612082041005/",
     "description": "트럼프 대통령은 이란 공습 재개를 원하는 베냐민 네타냐후 이스라엘 총리의 전화 통화 요청을 거부하며 선을 그었지만 경제적 압박만으로 이란의 항복을 끌어낼 가능성이 희박하다는 평가가 나온다.",
-    "age": "13 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T11:41:00",
     "profile": {
       "name": "Khan",
@@ -987,8 +896,8 @@
     "type": "news_result",
     "title": "트럼프 “셧다운 땐 한국도 영향”…유럽 주둔 미군은 철수 준비 - 경향신문",
     "url": "https://khan.co.kr/article/202612082040005",
-    "description": "임시예산안이 만료되는 11일까지 새 예산안이 마련되지 않으면 연방정부는 셧다운에 돌입한다. 이를 막기 위해 상원에서 협상이 진행 중이지만 미·이란 전쟁 관련 예산을 둘러싼 이견으로 합의에 난항을 겪고 있다.",
-    "age": "14 hours ago",
+    "description": "이를 막기 위해 상원에서 협상이 진행 중이지만 미·이란 전쟁 관련 예산을 둘러싼 이견으로 합의에 난항을 겪고 있다. 민주당은 이란 공격 작전에 예산을 사용하지 못하도록 하되, 요격미사일 지원 등 ‘방어적 목적’에 ...",
+    "age": "1 day ago",
     "page_age": "2026-12-08T11:40:00",
     "profile": {
       "name": "Khan",
@@ -1007,32 +916,10 @@
   },
   {
     "type": "news_result",
-    "title": "Gulf tankers under attack from Iran: Is the war entering a dangerous new phase?",
-    "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396",
-    "description": "Iran's attacks on Gulf tankers escalate tensions, threatening global energy security and testing Gulf nations' diplomatic efforts for peace.",
-    "age": "14 hours ago",
-    "page_age": "2026-12-08T10:56:45",
-    "profile": {
-      "name": "Gulf News",
-      "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "gulfnews.com",
-      "hostname": "gulfnews.com",
-      "favicon": "https://imgs.search.brave.com/V_G0kV7xnoxevkrJGcd-Z2qFfHWkPCa_ydWoFRzq6mk/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzUzNDBiNDhj/MDJkYjg2MmM1ZjUy/ZTY0ZjY4ODZiZTEz/MzkwOGU5OWE4NzRl/ZmU3NDNiYTE0MWI2/YjYxNGI2ZS9ndWxm/bmV3cy5jb20v",
-      "path": "› world  › gulf  › qatar  › could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/owQBmzbLFTcSXXPvgZGWEpd7NZoamgGsj98nUwbX-y4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5hc3NldHR5cGUu/Y29tL2d1bGZuZXdz/JTJGMjAyNi0xMi0w/OCUyRmI2NjBvMWo1/JTJGVW1tLmpwZz93/PTEyMDAmYW1wO2Fy/PTQwJTNBMjEmYW1w/O2F1dG89Zm9ybWF0/JTJDY29tcHJlc3Mm/YW1wO29nSW1hZ2U9/dHJ1ZSZhbXA7bW9k/ZT1jcm9wJmFtcDtl/bmxhcmdlPXRydWUm/YW1wO292ZXJsYXk9/ZmFsc2UmYW1wO292/ZXJsYXlfcG9zaXRp/b249Ym90dG9tJmFt/cDtvdmVybGF5X3dp/ZHRoPTEwMA"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "Iran Declares National Holiday to Save Fuel Under US Blockade - Bloomberg",
     "url": "https://bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade",
     "description": "Iran declared a national holiday to conserve fuel as a US blockade of its ports squeezes supplies, underlining the war’s mounting economic toll.",
-    "age": "14 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T10:48:56",
     "profile": {
       "name": "Bloomberg",
@@ -1052,76 +939,10 @@
   },
   {
     "type": "news_result",
-    "title": "IRGC Says Three Tankers Exploded After Hitting Mines in Strait of Hormuz",
-    "url": "https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz",
-    "description": "The U.S. military, for its part, ... Republic of using drones and missiles to attack commercial ships. Log in or Sign Up to join the discussion. ... Share your stories. learn more ... Get the day's biggest stories from IranWire sent directly to your inbox....",
-    "age": "15 hours ago",
-    "page_age": "2026-12-08T10:03:26",
-    "profile": {
-      "name": "Iranwire",
-      "url": "https://iranwire.com/en/news/161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "iranwire.com",
-      "hostname": "iranwire.com",
-      "favicon": "https://imgs.search.brave.com/bJYpPAHVwgS-_YObBf6QHK_ENwSHtf_qsJzFiNHOPgQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNmFjOWRmMWQw/ZDczY2U5NzA3MjE1/MDJkYWNkMjFkOTRl/NTBjNjNmYWEwMDhh/OTYzOGM2NDUyNzA5/MmQwMDZhOS9pcmFu/d2lyZS5jb20v",
-      "path": "› en  › news  › 161293-irgc-says-three-tankers-exploded-after-hitting-mines-in-strait-of-hormuz"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/MyNqYGhuEoXqRmhqH3mgFRabRCoBH5qjhv_YkfPVqgE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMucHJvZC5pcmFu/d2lyZS5jb20vX3Zl/cnNpb25zX2pwZWcv/YXJ0aWNsZXNsaWRl/L2ltYWdlX1FodURf/X3YxMDI0eDUxMl9f/Ym94XzAlMkMxMDcl/MkM2NDAlMkM0NDMu/anBlZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "희생된 이란 어린이들 추모 | 세계일보",
-    "url": "https://segye.com/newsView/20261208514958",
-    "description": "지난 2월28일 미국의 오폭으로 어린이 최소 123명이 사망한 이란 남부 미나브의 샤자레 타예베 초등학교 현장에 7일(현지시간) 숨진 어린이들의 얼굴을 담은 책가방 모양의 조형물이 놓여 있다. 유가족들은 희생자들을 기리기 ...",
-    "age": "15 hours ago",
-    "page_age": "2026-12-08T09:55:23",
-    "profile": {
-      "name": "Sekye",
-      "url": "https://segye.com/newsView/20261208514958"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "segye.com",
-      "hostname": "segye.com",
-      "favicon": "https://imgs.search.brave.com/eEnwHCcQbEY0YavA8Mb5k8a17JAOWUC2sWNdsVNGNv0/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMWQyODBjMGIw/Y2VmNTYxNWRiN2U2/YWFlZjY3MGIzNjQw/NTU3Y2QyZDgyZWNh/ZWU0YjczMzE5MDY5/MmUxOTQ1YS9zZWd5/ZS5jb20v",
-      "path": "› newsView  › 20261208514958"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/x0P9Rh-XB3T71s94xbnNve9uJu_9gtP6BTCyBxotEkI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/c2VneWUuY29tL2Nv/bnRlbnQvaW1hZ2Uv/MjAyNi8xMi8wOC8y/MDI2MTIwODUxNTIx/Ni5qcGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "가자지구서 전사한 25세 아들 묘소 참배한 아이젠코트 - 파이낸셜뉴스",
-    "url": "https://fnnews.com/news/202612081830198367",
-    "description": "이스라엘 차기 연정 구성에 성공하며 총리 취임이 유력시되는 가디 아이젠코트 야샤르당 대표가 가자지구 전투에서 전사한 아들의 묘소를 찾았다.",
-    "age": "15 hours ago",
-    "page_age": "2026-12-08T09:45:45",
-    "profile": {
-      "name": "First News",
-      "url": "https://fnnews.com/news/202612081830198367"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "fnnews.com",
-      "hostname": "fnnews.com",
-      "favicon": "https://imgs.search.brave.com/8hRNAk6DSRJ3pip9uhwOfCNYOCoP1BvQ5Uq7J5IEIQw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3NjUzM2Mw/ZTJlNGZhY2JjNWJh/NDQyOTRkZGEyMzJj/YzdhMzlhMmVkMTA5/ZjBjMmQzMTQ2NmFm/ZDg1ZjVhZC9mbm5l/d3MuY29tLw",
-      "path": "› news  › 202612081830198367"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Ta-97gq5Siw2zFWZ1lrKE92D36xgPMQdq-WfY2rtrBI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjYvMTIvMDgvMjAy/NjEyMDgxNzIwMTYx/NzAxX2UuanBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "카타르, 자국 LNG선 피격에 이란 강력 규탄…\"위험한 확전\" | 연합뉴스",
     "url": "https://yna.co.kr/view/AKR20261208173500079",
-    "description": "카타르 외무부는 8일(현지시간) 성명을 통해 \"카타르가스운송회사 ��유의 LNG 운반선 움 살랄호를 겨냥한 공격을 가장 강력한 표현으로 규탄한다\"며 이란에 인접국 공격을 중단하라고 촉구했다.",
-    "age": "16 hours ago",
+    "description": "카타르 외무부는 8일(현지시간) 성명을 통해 \"카타르가스운송회사 소유의 LNG 운반선 움 살랄호를 겨냥한 공격을 가장 강력한 표현으로 규탄한다\"며 이란에 인접국 공격을 중단하라고 촉구했다.",
+    "age": "1 day ago",
     "page_age": "2026-12-08T09:05:39",
     "profile": {
       "name": "Yonhap News Agency",
@@ -1140,54 +961,10 @@
   },
   {
     "type": "news_result",
-    "title": "Qatar lashes Iran for attack on LNG tanker | The Times of Israel",
-    "url": "https://www.timesofisrael.com/liveblog_entry/qatar-lashes-iran-for-attack-on-lng-tanker/",
-    "description": "Qatar says Iran targeted one of ... after Iranian Foreign Minister Abbas Araghchi met his Qatari counterpart in Doha. “Qatar condemns, in the strongest terms, the targeting of the liquefied natural gas (LNG) tanker Umm Salal — owned by Qatar Gas Transport Company,” the foreign ministry says, calling on Tehran to stop attacking its ...",
-    "age": "16 hours ago",
-    "page_age": "2026-12-08T08:49:44",
-    "profile": {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/qatar-lashes-iran-for-attack-on-lng-tanker/"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "timesofisrael.com",
-      "hostname": "www.timesofisrael.com",
-      "favicon": "https://imgs.search.brave.com/OJQMSAvTflmuKWaGFi8G1JN7iB7VR_SsBpLzPv0OKAo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDRiNjdiZWJi/NTM0ZWE5YzIxMDRl/N2E2ZDc0MWViZDM3/NTRkOWE4ZjRiYWQ3/MjI1MWUyYjc1ZWQw/NTkxNmViZC93d3cu/dGltZXNvZmlzcmFl/bC5jb20v",
-      "path": "› liveblog_entry  › qatar-lashes-iran-for-attack-on-lng-tanker"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/f1x1qccGmrDqftGqV-0yR2Z7xw5FJHo_vRfnxu6NHjo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMtY2RuLnRvaS1t/ZWRpYS5jb20vd3d3/L2ltYWdlcy90b2kt/bG4tMTIwMC5wbmc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "[포착] 이란 봉쇄망 뚫으려다 ‘쾅’…미군, 정밀무기로 LPG 운반선 ‘족집게 타격’ | 나우뉴스",
-    "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601015",
-    "description": "미 중부사령부(CENTCOM)가 오만만에서 미 해군의 봉쇄망을 뚫고 도주하려던 LPG 운반선을 발포해 무력화시켰다. 중부사령부는 지난 6일(현지시간) 앙골라 국적의 ‘M/T 포가스’(Fogas)호를 정밀 유도 무기로 무력화시켰다며 해당 ...",
-    "age": "17 hours ago",
-    "page_age": "2026-12-08T08:30:00",
-    "profile": {
-      "name": "Seoul",
-      "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261208601015"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "nownews.seoul.co.kr",
-      "hostname": "nownews.seoul.co.kr",
-      "favicon": "https://imgs.search.brave.com/8b5CYja-hLbCKxsEF0Gh4ZUWKvJ8KAys_Tm8yJ2UX-c/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWI5OTdmMTRl/ZDc5YTk3NTk0NGZh/MDAxZWNkM2MxNWQ1/MzNkNzcyZTA0Yzk5/NDcxNDNiMWUxODAx/YjQ4ZDY0MS9ub3du/ZXdzLnNlb3VsLmNv/LmtyLw",
-      "path": "› news  › newsView.php"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Xafz2wHgiDsUBhdhcxoUsHVk3u03ANfpkyWWX5rI4Os/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWdu/bi5zZW91bC5jby5r/ci9pbWcvdXBsb2Fk/LzIwMjYvMTIvMDgv/U1NDXzIwMjYxMjA4/MTcxMTUzLmpwZy53/ZWJw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "우주 경쟁이 군비 경쟁으로 변하고 있다면, 인류에게는 어떤 의미일까? - BBC News 코리아",
     "url": "https://bbc.com/korean/articles/cm4gn54g7z5go",
     "description": "2026년 시큐어 월드 재단(Secure World Foundation)의 보고서에 따르면, 이와 유사한 '대우주(counter-space)' 무기 체계는 호주·프랑스·독일·이란·이스라엘·일본·북한·한국·영국 등 9개국에서도 개발되고 있다.",
-    "age": "17 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T08:04:31",
     "profile": {
       "name": "BBC",
@@ -1206,120 +983,10 @@
   },
   {
     "type": "news_result",
-    "title": "Arab News | Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-    "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623",
-    "description": "Qatar has condemned Iran for attacking its LNG tanker, Umm Slal, which threatens global energy stability. The vessel sustained damage but there were no injuries reported.",
-    "age": "17 hours ago",
-    "page_age": "2026-12-08T08:01:22",
-    "profile": {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "arabnews.com",
-      "hostname": "www.arabnews.com",
-      "favicon": "https://imgs.search.brave.com/uUp3q5lea3m28ITwNRdIImseXAy2vh9I2SBNIeUrB9w/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjE1NWZhODVi/MjEwOGU4MDA3ZTYz/ZTIzOGI2YjAxZGU5/OTljYzM2MzdmNGQz/Zjc5Y2NjNzA2M2Qz/NDQ4YzYyZS93d3cu/YXJhYm5ld3MuY29t/Lw",
-      "path": "› saudi-arabia  › saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/C0cH8GZGglpQt6X1o8NaT1BMQiTzvUd2LoXYn2w0Xa4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMubWFlc3Ryb25l/d3Nyb29tLmNvbS9t/ZWRpYS9zaGFyZWQv/d2lyZXMvcmV1dGVy/cy8yMDI2MTIwNC9h/YTRkY2E0MDNjZTYt/MjAyNi0xMi0wNFQw/NzAxMDJaXzE3MjQ4/MTg4MTJfUkMyMlhP/QVFOSzlEX1JUUk1B/RFBfM19JUkFOLUNS/SVNJUy1PTUFOLUFU/VEFDS1MuSlBH"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "이란 전쟁 파병 반대 운동 참가자들이 자주 묻는 질문에 답하기 – 노동자연대 학생그룹",
-    "url": "https://youth.ws.or.kr/a/21403",
-    "description": "파병의 이익은 지배계급이 ... 이란(과 중동) 민중이 짊어진다. 전쟁에 대한 태도를 결정할 때 근본적으로 중요한 것은 전쟁 자체의 정치적 성격이다. 교전국 정부의 정치적 성향이 아니라 말이다. 이 전쟁은 미국 제국주의자들이 중국의 부상으로 도전받는 세계 패권을 유지하고 서아시아에 대한 지배력을 강화하려 이스라엘과 함께 일으킨 ...",
-    "age": "17 hours ago",
-    "page_age": "2026-12-08T08:00:15",
-    "profile": {
-      "name": "Ws",
-      "url": "https://youth.ws.or.kr/a/21403"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "youth.ws.or.kr",
-      "hostname": "youth.ws.or.kr",
-      "favicon": "https://imgs.search.brave.com/VZks2WKCGmOHmAOYhNSvw9mi_q_ajrJMNOxj7gEtA5s/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNmY0NWFjMTdh/YWRhYjIyYWIxNmNj/NDA1YzBkMTFlMmNh/NTY3NDQzYzRkOTBi/OWI3Njc0YjI2NDVh/ODFiMjYxOS95b3V0/aC53cy5vci5rci8",
-      "path": "› a  › 21403"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/cvAVCvVy0SwRtfqbT0Pp1V2qySWd2gyugh_QjCmOy4o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly95b3V0/aC53cy5vci5rci93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/Mi9vcGVuLWdyYXBo/LWRlZmF1bHQtaW1h/Z2Uud2VicA"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran calls for diplomacy, Trump says no deal needed",
-    "url": "https://newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed",
-    "description": "Meanwhile, US President Donald ... with Iran anymore\" Saudi-led coalition said it intercepted a Houthi ballistic missile, as strikes reported in Yemen · Pro-Hezbollah protests continued for a seventh night across the Lebanon and its capital, Beirut · Syria marks the second anniversary of the end of Bashar Al-Assad's totalitarian rule · Israeli attacks and restrictions ...",
-    "age": "18 hours ago",
-    "page_age": "2026-12-08T07:32:10",
-    "profile": {
-      "name": "New Arab",
-      "url": "https://newarab.com/news/iran-calls-diplomacy-trump-says-no-deal-needed"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "newarab.com",
-      "hostname": "newarab.com",
-      "favicon": "https://imgs.search.brave.com/JDtJWeTn9u_4CvW-oBOVyCq8bHrYx24Xg_rIu8U1Cgo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzdjNWVlNDZh/Nzg1ODZmYzU2ZDk3/NTdjYzA5OTUzNjcz/MWYzYmFjNzBjMjNl/NDQwNTEzY2U5MzQy/YmFhMTYzYi9uZXdh/cmFiLmNvbS8",
-      "path": "› news  › iran-calls-diplomacy-trump-says-no-deal-needed"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/tMIRWWUBv2b34TKT5Z45PPQ-uGfWwNEtocRFIFhWAzM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/bmV3YXJhYi5jb20v/c2l0ZXMvZGVmYXVs/dC9maWxlcy9zdHls/ZXMvbmV3X2FyYWJf/b3ZlcmxheV9tZWRp/dW1fMTZfOS9wdWJs/aWMvMjMwODEzMjk3/Ni5qcGVnP2l0b2s9/c2lHTTJXR2o"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "유로존 경제, 이란 전쟁 불구 3분기 0.4% 성장 선방 - 파이낸셜뉴스",
-    "url": "https://www.fnnews.com/news/202612081521514550",
-    "description": "유로존(유로화 사용 21개국) 경제가 이란 전쟁으로 인한 에너지 가격 급등이라는 악재 속에서도 지난 3·4분기 비교적 견조한 성장세를 이어간 것으로 나타났다.",
-    "age": "18 hours ago",
-    "page_age": "2026-12-08T06:47:47",
-    "profile": {
-      "name": "First News",
-      "url": "https://www.fnnews.com/news/202612081521514550"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "fnnews.com",
-      "hostname": "www.fnnews.com",
-      "favicon": "https://imgs.search.brave.com/uCfRRJGRCgE3KsfFwxu2G-9VrCHOlsD9TrfUXR5T09U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTQzN2JmYzg2/NDdjNDBmNzMxYWIx/N2U2ZmI5MDZlOGRh/ODljNGVkMmI4ZmU3/YTQ4NzgyNzhmN2E3/ZmQxYTUyYS93d3cu/Zm5uZXdzLmNvbS8",
-      "path": "› news  › 202612081521514550"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Hn6ZSCb1HRmxw-pcfLs-LbmbXdz_s6hthHvZEHbcAqk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjYvMTEvMjcvMjAy/NjExMjcwNzIwNDg3/NDgxX2UuanBn"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "해커 먹잇감 된 AI 시스템…사이버공격 9배 폭증 - 뉴스1",
-    "url": "https://news1.kr/it-science/security-hacking/6379951",
-    "description": "AWS \"올해 1분기 68만건에서 3분기 620만건으로 800% 증가\" AI 에이전트가 13분 이내에 자율 침입 시도한 사례도 인공지능(AI) 시스템이 해커들의 새로운 공격 표적으로 떠오르고 있다. 글로벌 클라우드 업체 아마존웹서비스(AWS)의 ...",
-    "age": "18 hours ago",
-    "page_age": "2026-12-08T06:46:14",
-    "profile": {
-      "name": "News1",
-      "url": "https://news1.kr/it-science/security-hacking/6379951"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "news1.kr",
-      "hostname": "news1.kr",
-      "favicon": "https://imgs.search.brave.com/90S-5fxbTX5-2gJ2g1aitKTz_kVQv_r_qIBXoNQxNlo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzYwYTg3OWNi/ZTg5NWM5ODBjODI5/NzJiMWFhYzBhM2I5/YWJjMjUwMDVmMDI5/N2FiZDgxOWM2ZTdi/YWExNzFlNC9uZXdz/MS5rci8",
-      "path": "› it-science  › security-hacking  › 6379951"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/x21P1GTZeYotg1--5cZpO9BdpDb_Io08TRMXH1o_PGs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI2LzcvMjEvODAx/ODI5NC9oaWdoLmpw/Zw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "“트럼프, 네타냐후 통화 요청에 손사래”… 이란전 향후 판도 달라질 듯",
     "url": "https://www.chosun.com/international/international_general/2026/12/09/QWBRKZB4D5HZZPXI33CRL4ASAE/",
     "description": "J D 밴스 부통령도 “지금은 이란과 대규모 전투 작전을 벌이는 단계가 아니다”라고 했다. 이스라엘군 참모총장 출신 아이젠코트가 신임 총리가 된다 해도 이스라엘의 대이란 강경 노선은 지속될 것으로 보인다.",
-    "age": "19 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T05:49:06",
     "profile": {
       "name": "Chosun Daily",
@@ -1341,7 +1008,7 @@
     "title": "트럼프, 네타냐후와 손절?… \"네타냐후 전화 손사래, 아이젠코트와는 통화\" < 외교/안보 < POLITICS < 기사본문 - 더퍼블릭",
     "url": "https://www.thepublic.kr/news/articleView.html?idxno=330434",
     "description": "이스라엘 채널12 방송은 7일(현지 시각) 백악관 관계자를 인용해 트럼프 대통령이 지난주 네타냐후 총리에게서 전화가 왔다는 보고를 받고 손사래를 치며 통화를 거부했다고 보도했다. 이 관계자는 \"네타냐후가 전쟁을 꾸미려 하는 것처럼 들린다\"고 말했다. 채널12는 카타르의 중재로 진행 중인 미국과 이란 ...",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T05:37:18",
     "profile": {
       "name": "Thepublic",
@@ -1360,24 +1027,24 @@
   },
   {
     "type": "news_result",
-    "title": "트럼프 대통령, 셧다운 시 해외 미군 철수 경고…한국·일본 영향 불가피 | Politics",
-    "url": "https://kr.headtopics.com/news/5394447100545321346554-90545354",
-    "description": "태미 더크워스, 팀 케인 등 민주당 상원의원들은 의회가 별도로 무력 사용을 승인하기 전까지 이란에 대한 공격 작전에 국방 예산을 사용할 수 없도록 하는 조항을 임시예산안에 포함할 것을 요구한다.",
-    "age": "20 hours ago",
-    "page_age": "2026-12-08T05:36:00",
+    "title": "네타냐후 통화 거부한 트럼프, 밴스도 확전 선 긋기···그러나 여전히 혼란스러운 출구 전략 - 경향신문",
+    "url": "https://khan.co.kr/article/202612081414001",
+    "description": "지난 중간선거에서 이란 전쟁에 대한 부정적 민심이 확인된 만큼 트럼프 대통령과 밴스 부통령 모두 확전에 따른 정치적 부담을 의식하고 있는 것으로 보인다.",
+    "age": "1 day ago",
+    "page_age": "2026-12-08T05:14:00",
     "profile": {
-      "name": "Head Topics",
-      "url": "https://kr.headtopics.com/news/5394447100545321346554-90545354"
+      "name": "Khan",
+      "url": "https://khan.co.kr/article/202612081414001"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "kr.headtopics.com",
-      "hostname": "kr.headtopics.com",
-      "favicon": "https://imgs.search.brave.com/KP7KwoMangQ2GamXxxg4iMXo7LpfuQoQaZih13bas60/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTljMzg1OTky/YWNkYzIzNTlhMjUx/MTE4YmVkMjVkYzY3/OWRiYTNiMjY1ZjRh/ZTI0YjQ1Mzk3ZGZl/OWE1ZTA3YS9rci5o/ZWFkdG9waWNzLmNv/bS8",
-      "path": "› news  › 5394447100545321346554-90545354"
+      "netloc": "khan.co.kr",
+      "hostname": "khan.co.kr",
+      "favicon": "https://imgs.search.brave.com/OL4MKlDMyyR7NFlvOIwOS-w9gThgcnDOHe9c_PvpiLA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjE3YjAwMDBi/OTc2MWFiNDc4NzQx/NDZjODFhNzQ4Mjc3/MWQ5ZmM5ZGFkNWRm/MTczNDg3YmFiZmNm/Njk3YTU1Ni9raGFu/LmNvLmtyLw",
+      "path": "› article  › 202612081414001"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/rvpY5R_J9dKodDakdGIMTYDbN3dwj0Tx_o4Lrm7IplE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmhl/YWR0b3BpY3MuY29t/L2ltYWdlcy8yMDI2/LzEyLzgvaGFuaXR3/ZWV0LzUzOTQ0NDcx/MDA1NDUzMjEzNDY1/NTQtNTM5NDQ0NzEw/MDU0NTMyMTM0NjU1/NC0wMjhGMzJFNzlG/MkFCRDQ1NTIxOTJB/NDc1NkFCOENBNC53/ZWJw"
+      "src": "https://imgs.search.brave.com/izuCJuikOx_fPMlqhxG1zDyTEwdgjOGCx9vGffSF4FU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/a2hhbi5jby5rci9u/ZXdzLzIwMjYvMTIv/MDgvbmV3cy1wLnYx/LjIwMjYxMjA4LmQx/NmIzMDY5MWJkZjRm/MmY4ZWQyZDQ0ZGJi/YzkzZDViX1AxLnBu/Zw"
     }
   },
   {
@@ -1385,7 +1052,7 @@
     "title": "네타냐후 통화 거부한 트럼프, 밴스도 확전 선 긋기···그러나 여전히 혼란스러운 출구 전략 - 경향신문",
     "url": "https://www.khan.co.kr/article/202612081414001/",
     "description": "트럼프 대통령은 이란에 대한 공습 재개를 원하는 베냐민 네타냐후 이스라엘 총리의 전화 통화 요청을 거부하며 선을 그었지만, 경제적 압박만으로 이란의 항복을 끌어낼 가능성이 희박하다는 평가가 나온다.",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T05:14:00",
     "profile": {
       "name": "Khan",
@@ -1407,7 +1074,7 @@
     "title": "중부사? ?부: 우리는 이란을 패배시키는 것이 어떤 모습일지 예측하는 시나리오를 개발해야 합니다 - Pravda 한국",
     "url": "https://korea.news-pravda.com/dprk/2026/12/08/81901.html",
     "description": "특히 주목할 만한 점은 군 지휘부가 현재 이란과의 전쟁에서 어떤 결과가 승리로 간주되어야 하는지에 대해 정치 지도부와 명확히 하려고 시도하고 있다는 것입니다. 이러한 배경 속에서 베냐민 네타냐후의 유력한 후임 이스라엘 ...",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T05:09:27",
     "profile": {
       "name": "News-pravda",
@@ -1426,10 +1093,32 @@
   },
   {
     "type": "news_result",
+    "title": "이란 전쟁 파병 반대 운동 참가자들이 자주 묻는 질문에 답하기 | 노동자 연대",
+    "url": "https://ws.or.kr/article/40185",
+    "description": "파병의 이익은 지배계급이 ... 이란(과 중동) 민중이 짊어진다. 전쟁에 대한 태도를 결정할 때 근본적으로 중요한 것은 전쟁 자체의 정치적 성격이다. 교전국 정부의 정치적 성향이 아니라 말이다. 이 전쟁은 미국 제국주의자들이 중국의 부상으로 도전받는 세계 패권을 유지하고 서아시아에 대한 지배력을 강화하려 이스라엘과 함께 일으킨 ...",
+    "age": "1 day ago",
+    "page_age": "2026-12-08T05:07:33",
+    "profile": {
+      "name": "Ws",
+      "url": "https://ws.or.kr/article/40185"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "ws.or.kr",
+      "hostname": "ws.or.kr",
+      "favicon": "https://imgs.search.brave.com/EyRPs-aMpkUx1THuytz-6WFcCCLh0iFa1rPmXu7g7VU/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDU2YWI4NzVh/ODllYWNhYjM2ZmYy/NTNhYjMwM2ZjMTBk/OWIyZTY5NmRjMTQ2/YjIxN2E5NjZlZGIx/OTk4ZTBlZC93cy5v/ci5rci8",
+      "path": "› article  › 40185"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/51Ch-f-XAs8fIXfp2zisG9c53c2HnxFPVTVKiw8wIw4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMud3Mub3Iua3Iv/cmVzaXplZC8yMDI2/LzEyLzY4MWI5ZTI5/ZDg1M2Y3ODg5NTQy/ZWU3YTBjMzk0ZmEw/LndlYnA"
+    }
+  },
+  {
+    "type": "news_result",
     "title": "[신문은 선생님] [숨어있는 세계사] 자유롭던 ‘중동의 파리’, 왜 히잡 때문에 채찍질하게 됐나",
     "url": "https://chosun.com/national/nie/2026/12/09/JGR243HEYJCAREAX5SBGUW2R4M",
     "description": "그러나 이란 정부는 시위를 강경하게 진압했고, 수백 명이 목숨을 잃었어요. 올 2월 알리 하메네이가 미국과 이스라엘의 공격으로 사망한 뒤에는 그의 아들인 모즈타바 하메네이가 최고 지도자 자리에 올랐어요.",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T05:04:37",
     "profile": {
       "name": "Chosun Daily",
@@ -1451,7 +1140,7 @@
     "title": "실각 앞둔 네타냐후 전화 걸었지만···손사래 치며 안 받은 트럼프 - 뉴스 | 경향신문 뉴스",
     "url": "https://kr.headtopics.com/news/4989244033325051242191-90544477",
     "description": "도널드 트럼프 미국 대통령이 지난주 실각 위기에 놓인 베냐민 네타냐후 이스라엘 총리의 전화 통화 요청을 거부했다는 보도가 나왔다. 또 다른 미국 정부 관계자는 '트럼프 대통령이 이란에 대한 자신의 의도가 잘못 전달될 ...",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-08T04:52:00",
     "profile": {
       "name": "Head Topics",
@@ -1485,50 +1174,6 @@
     },
     "thumbnail": {
       "src": "https://imgs.search.brave.com/xwGMKO5CyCut2VDv1dLP9rNY8_tERDlKBWgAiLkQOZA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL0ZD/MkEyVFdLWVZESU5L/RlRERklDT1dIMzNB/LmpwZz9hdXRoPTVi/ZDlhNjJkNGUxMTJl/MzdjODAyODAwODgw/NjVmYWZjZmE4Y2Vk/ZTRmZTY2MzlhNDkw/Y2FhZDQyN2NjNzQ4/YzUmYW1wO3dpZHRo/PTEyMDAmYW1wO2hl/aWdodD02MzAmYW1w/O3NtYXJ0PXRydWU"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran Update, December 7, 2026 | ISW",
-    "url": "https://understandingwar.org/research/middle-east/iran-update-december-7-2026",
-    "description": "The Islamic Revolutionary Guards ... missile capabilities amid broader Iranian learning from recent conflicts. IRGC-affiliated Tasnim News Agency reported on December 5 that the IRGC displayed a new variant of the Paveh land-attack cruise missile at its Aerospace Force ...",
-    "age": "1 day ago",
-    "page_age": "2026-12-08T03:24:06",
-    "profile": {
-      "name": "Institute for the Study of War",
-      "url": "https://understandingwar.org/research/middle-east/iran-update-december-7-2026"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "understandingwar.org",
-      "hostname": "understandingwar.org",
-      "favicon": "https://imgs.search.brave.com/oXOW56nqReVNvr7NY2_PpP6RWwiUx0U0ta1SFxVMjng/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzkxZDYxN2E1/MWZhN2ExNDc4MzU4/ZGZiOWJiOGQ1NmM2/MjRiOWM4YjUwZDEx/M2I2NTIzNDE0MGRm/NTY4YzI5Zi91bmRl/cnN0YW5kaW5nd2Fy/Lm9yZy8",
-      "path": "› research  › middle-east  › iran-update-december-7-2026"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/FKKkXsyt1QdAEo7DfiR1yQcOppsNBX7Lbi0F0BdJCCI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly91bmRl/cnN0YW5kaW5nd2Fy/Lm9yZy93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8xMC9XZWJz/aXRlLUZlYXR1cmVk/LUltYWdlLTEtc2Nh/bGVkLndlYnA"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "美하원, 셧다운 방지용 임시예산안 마련…“내년 3월까지 연장”",
-    "url": "https://www.koreatimes.com/article/11634479",
-    "description": "아울러 민주당은 의회의 승인을 받지 않으면 이란을 공격하는 데 자금을 사용하는 것을 차단하는 조항을 예산안에 넣으려 하고 있고, 공격 자금에는 호르무즈 해협에서 미군이 유지 중인 해상 봉쇄 관련 예산도 포함하려 ...",
-    "age": "1 day ago",
-    "page_age": "2026-12-08T02:43:54",
-    "profile": {
-      "name": "Korea Times",
-      "url": "https://www.koreatimes.com/article/11634479"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "koreatimes.com",
-      "hostname": "www.koreatimes.com",
-      "favicon": "https://imgs.search.brave.com/eOM1hWcgdrY8XP24uVxgUxH3iYowy24by0zEW48qmb4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZWMxMTgzZDQ2/NmNmOTJiYmExMmYy/MDJkZGJiNzIzNjA2/NzM2OTQzNGRhNjU2/OTVlOTRhOTMzOTVh/NTUwOWQ4MS93d3cu/a29yZWF0aW1lcy5j/b20v",
-      "path": "› article  › 11634479"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/KesiVvDCR9emzjS00M13uBYzv5eUIQGjBY-fbV5Mwik/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LmtvcmVhdGltZXMu/Y29tL25ld3MvY21z/LzIwMjYvMTIvMDgv/bmV3cy1hLnYxLjIw/MjYxMjA4LjZhYTI5/MGQ0ZTRkMDQ5NzZh/NDI3MTQ4MTkzOWUx/ZTk5X1QxLmpwZWc"
     }
   },
   {
@@ -1577,32 +1222,10 @@
   },
   {
     "type": "news_result",
-    "title": "[URGENT: 24-HOUR INTERNATIONAL SOLIDARITY APPEAL!] No Korean Troops for America’s War: Stand in Solidarity with South Korea’s Student Hunger Strikers!",
-    "url": "https://koreaupdate.substack.com/p/urgent-24-hour-international-solidarity",
-    "description": "이란의 교전 구역과 직접 ... 일치합니다. 작전구역이 아예 겹치는 상황에서 한국군을 파병하는 것은 곧 미·이란 전쟁에의 자동 개입을 기정사실로 만드는 일입니다....",
-    "age": "1 day ago",
-    "page_age": "2026-12-08T00:49:14",
-    "profile": {
-      "name": "Substack",
-      "url": "https://koreaupdate.substack.com/p/urgent-24-hour-international-solidarity"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "koreaupdate.substack.com",
-      "hostname": "koreaupdate.substack.com",
-      "favicon": "https://imgs.search.brave.com/CdHuXLWXuXFkXXuTR2WoICzzFIhkZyv57RT38dl05Us/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzY3ZWJiYmIw/NTlmMjI3Y2E1MzVk/ZWQxZjY2Y2Q5Mjcw/OTk5NDU5MGYzNTJl/NTQxYTgxYTdiZmI4/MGRiN2EyOC9rb3Jl/YXVwZGF0ZS5zdWJz/dGFjay5jb20v",
-      "path": "› p  › urgent-24-hour-international-solidarity"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/fLF7iGxxJugTclAWZN6kzTp2xg5TxVfV3Ug22J7YcE4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdWJz/dGFja2Nkbi5jb20v/aW1hZ2UvZmV0Y2gv/JHNfIW5wSXAhLHdf/MTIwMCxoXzY3NSxj/X2ZpbGwsZl9qcGcs/cV9hdXRvOmdvb2Qs/ZmxfcHJvZ3Jlc3Np/dmU6c3RlZXAsZ19h/dXRvL2h0dHBzJTNB/JTJGJTJGc3Vic3Rh/Y2stcG9zdC1tZWRp/YS5zMy5hbWF6b25h/d3MuY29tJTJGcHVi/bGljJTJGaW1hZ2Vz/JTJGNTFiODYzZGUt/MmI2Zi00MmU4LWIz/NjctODY4MGUwMzQy/NmQ0XzM4NXg1MjEu/d2VicA"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "트럼프, '실각 위기' 네타냐후 전화 거절…\"이란 즉각 공격 계획 없다\"",
     "url": "https://www.newspim.com/news/view/20261208000175",
     "description": "[서울=뉴스핌] 최원진 기자= 도널드 트럼프 미국 대통령이 지난주 실각 위기에 처한 베냐민 네타냐후 이스라엘 총리의 전화를 받지 않았으며, 이란에 대한 군사행동을 재개할 즉각적인 계획도 없는 것으로 전해졌다.",
-    "age": "1 day ago",
+    "age": "2 days ago",
     "page_age": "2026-12-08T00:26:00",
     "profile": {
       "name": "Newspim",
@@ -1621,10 +1244,10 @@
   },
   {
     "type": "news_result",
-    "title": "Iran war live: Tower hit in Saudi capital; US issues new sanctions on Iran | Conflict News | Al Jazeera",
+    "title": "Iran war updates: US unveils new sanctions on Iran | Conflict News | Al Jazeera",
     "url": "https://aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
-    "description": "Trump says Tehran has 'no oil' and that Washington doesn't 'need to deal with Iran any more'.",
-    "age": "1 day ago",
+    "description": "These were the updates for the US-Israeli war on Iran and the Middle East crisis for Tuesday, December 8, 2026.",
+    "age": "2 days ago",
     "page_age": "2026-12-08T00:00:00",
     "profile": {
       "name": "Al Jazeera",
@@ -1641,27 +1264,5 @@
       "src": "https://imgs.search.brave.com/VgVNo3s3tpTnQgckZSCzop6Y_PcVTN4R2qpGXGBXITc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YWxqYXplZXJhLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/Ni8xMi9HZXR0eUlt/YWdlcy0yMzAzMDYx/NDM0LTE3OTY3NjI4/OTcuanBnP3Jlc2l6/ZT0xOTIwJTJDMTQ0/MA"
     },
     "search_operators_fallback": false
-  },
-  {
-    "type": "news_result",
-    "title": "Iran Attacks Qatar LNG Tanker, Triggering Doha's Warning",
-    "url": "https://menafn.com/1112081466/Iran-Attacks-Qatar-LNG-Tanker-Triggering-Dohas-Warning",
-    "description": "Iran Attacks Qatar LNG Tanker, Triggering Doha's Warning. Qatar on Tuesday denounced an Iranian attack on its liquefied natural gas (LNG) tanker Umm Salal, desc",
-    "age": "1 day ago",
-    "page_age": "2026-12-08T00:00:00",
-    "profile": {
-      "name": "MenaFN",
-      "url": "https://menafn.com/1112081466/Iran-Attacks-Qatar-LNG-Tanker-Triggering-Dohas-Warning"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "menafn.com",
-      "hostname": "menafn.com",
-      "favicon": "https://imgs.search.brave.com/2LzdbCo-DHAVuRt7mLQf0zfn36AJgZzm6SSXPnLHTIY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZDYxYTBmNWY3/MGUyOTY2NGY5NDY5/MmI1YWQ5OWRiOGRl/M2JmN2Y2NGM4Mjlm/NWM1NWY5MGMwNjg0/NDEwNzI0OC9tZW5h/Zm4uY29tLw",
-      "path": "› 1112081466  › Iran-Attacks-Qatar-LNG-Tanker-Triggering-Dohas-Warning"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Q0jGSbe2JV7lRolnShU83ngogPLeo_kbYbBLQgM_CS8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZW5h/Zm4uY29tL3VwZGF0/ZXMvcHIvTWVuYWZu/X05ld3NfSW1hZ2Vz/XGxvY2FsX3BvbGl0/aWNzXzEwNTAuanBn"
-    }
   }
 ]
