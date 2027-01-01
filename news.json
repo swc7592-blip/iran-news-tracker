@@ -1,24 +1,442 @@
 [
   {
     "type": "news_result",
-    "title": "트럼프 \"임박한 이란 공격 없다\"…이란, 역내회담 추진 - SBS Biz",
-    "url": "https://biz.sbs.co.kr/article/20000356246",
-    "description": "도널드 트럼프 미국 대통령이 이란 추가 공습이 임박하지는 않았다면서도 군사행동의 여지는 남겼습니다.로이터통신에 따르면 트럼프 대통령은 지난달 31일(현지시간) 플로리다 마러라고 리조트에서 열린 신년 전야 행사에서 ...",
-    "age": "8 minutes ago",
-    "page_age": "2027-01-01T06:26:00",
+    "title": "교황, 새해 첫 미사서 \"권력 숭배도 기술 발전도 인류 구원 보장 못 해\" - 파이낸셜뉴스",
+    "url": "https://fnnews.com/news/202701012306378187",
+    "description": "교황은 성탄절 메시지에서 우크라이나와 가자지구 어린이들이 겪는 고통을 언급하며 평화를 호소했고, 러시아·우크라이나 전쟁과 미국·이란 전쟁, 이스라엘·팔레스타인 분쟁 등에 대해서도 거듭 종식과 대화를 촉구해 왔다.",
+    "age": "1 hour ago",
+    "page_age": "2027-01-01T14:09:31",
+    "profile": {
+      "name": "First News",
+      "url": "https://fnnews.com/news/202701012306378187"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "fnnews.com",
+      "hostname": "fnnews.com",
+      "favicon": "https://imgs.search.brave.com/8hRNAk6DSRJ3pip9uhwOfCNYOCoP1BvQ5Uq7J5IEIQw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3NjUzM2Mw/ZTJlNGZhY2JjNWJh/NDQyOTRkZGEyMzJj/YzdhMzlhMmVkMTA5/ZjBjMmQzMTQ2NmFm/ZDg1ZjVhZC9mbm5l/d3MuY29tLw",
+      "path": "› news  › 202701012306378187"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/HrewjtY5X4RTWc9_XQwlkGC8d4G77MRYOSQHdBRkALI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjcvMDEvMDEvMjAy/NzAxMDEyMDMxNTc3/MzA5X2UuanBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란 “다음 주 파키스탄 등 중재국과 회담”…미-이란 협상 재개?",
+    "url": "https://hani.co.kr/arti/international/international_general/1294703.html",
+    "description": "도널드 트럼프 미국 대통령이 이란에 대한 공격 재개를 으르는 가운데 이란이 파키스탄 등 주변 중재국들과 회담을 갖는다고 밝혔다. 이란 외교부 대변인은 1일 이란 전쟁 종전을 중재해오던 파키스탄·이집트·카타르·사...",
+    "age": "2 hours ago",
+    "page_age": "2027-01-01T13:48:00",
+    "profile": {
+      "name": "Hani",
+      "url": "https://hani.co.kr/arti/international/international_general/1294703.html"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hani.co.kr",
+      "hostname": "hani.co.kr",
+      "favicon": "https://imgs.search.brave.com/KIhGALWbr9OrhWkjKuQOEFP18xbSg-c0HqH1cPeXAX4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmVkYTU1M2M0/YTE0OGEwMzQ5Zjlm/NDdkY2YwMTI5ZjNk/OWZhZjczZDE5YjBl/NzdlMTI3YjY5MDMz/ZmUzZjM1Yi9oYW5p/LmNvLmtyLw",
+      "path": "› arti  › international  › international_general  › 1294703.html"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/_TCPByrA1eL0WL1G3Lr1RvNGwWG_D9N_lJxVew68vGo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9mbGV4/aWJsZS5pbWcuaGFu/aS5jby5rci9mbGV4/aWJsZS9ub3JtYWwv/MTIwMC84MDAvaW1n/ZGIvb3JpZ2luYWwv/MjAyNy8wMTAxLzIw/MjcwMTAxNTAxODA5/LndlYnA"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "美 쿠바 공습 명분 된 드론 위협…이란, 군사지원설에 “완전한 거짓말” | 중앙일보",
+    "url": "https://joongang.co.kr/article/25492706",
+    "description": "이란의 드론 개발은 1980년대 이라크와의 전쟁 때부터 시작됐다.",
+    "age": "3 hours ago",
+    "page_age": "2027-01-01T12:44:33",
+    "profile": {
+      "name": "JoongAng Ilbo",
+      "url": "https://joongang.co.kr/article/25492706"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "joongang.co.kr",
+      "hostname": "joongang.co.kr",
+      "favicon": "https://imgs.search.brave.com/iZddyoqaMLv2rws9QeZaVJr3v_LVJxnhyjTCCtPKUws/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzQ0YjhjY2Yz/MjY1OTA2YjQ1ZGE2/ZWVkNmJmNTFlMzIx/ZjE4YWZiMzRkNDli/NWJhNDk3MzdlOTIy/MzEyN2Y0Ny9qb29u/Z2FuZy5jby5rci8",
+      "path": "› article  › 25492706"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/W2qNfEOtWQaflqUypOQgff22qdq5pE9xVxFh7peETyc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wZHMu/am9vbmdhbmcuY28u/a3IvbmV3cy9jb21w/b25lbnQvaHRtbHBo/b3RvX21tZGF0YS8y/MDI3MDEvMDEvNDg0/Yzc4ZjUtNWRjNC00/ZmJmLTgyOGUtNGM5/MWQyNzM3NGU0Lmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "\"美 공중급유기 여러 대 이스라엘 착륙\"…이란 재공습 준비하나 - 뉴스1",
+    "url": "https://news1.kr/world/middleeast-africa/6405465",
+    "description": "(런던=뉴스1) 이지예 객원기자 = 도널드 트럼프 미국 대통령이 이란에 대한 추가 공격을 검토 중인 것으로 알려진 가운데 미군의 공중급유기 여러 대가 1일(현지시간) 이스라엘 텔아비브에 들어갔다는 보도가 나왔다.",
+    "age": "3 hours ago",
+    "page_age": "2027-01-01T12:27:12",
+    "profile": {
+      "name": "News1",
+      "url": "https://news1.kr/world/middleeast-africa/6405465"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news1.kr",
+      "hostname": "news1.kr",
+      "favicon": "https://imgs.search.brave.com/90S-5fxbTX5-2gJ2g1aitKTz_kVQv_r_qIBXoNQxNlo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzYwYTg3OWNi/ZTg5NWM5ODBjODI5/NzJiMWFhYzBhM2I5/YWJjMjUwMDVmMDI5/N2FiZDgxOWM2ZTdi/YWExNzFlNC9uZXdz/MS5rci8",
+      "path": "› world  › middleeast-africa  › 6405465"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/2_RhXkpO8osRHUYNpdic5MEoQNIen7V4PnZ17e8jfkE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI3LzEvMS84Mjkx/OTI3L2hpZ2guanBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "공습 재개하나? 관세도 인상?…'트럼프'에 달린 2027년",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919733",
+    "description": "법안이 의회를 통과하더라도 트럼프 대통령의 거부권을 뒤집을 3분의 2 의석에는 미치지 못하기 때문에 현행 고관세 기조는 당분간 유지될 가능성이 높습니다. 관세와 별도로, 민주당은 쿠바 이란 등 추가 군사작전은 전쟁 ...",
+    "age": "3 hours ago",
+    "page_age": "2027-01-01T12:19:12",
+    "profile": {
+      "name": "SBS",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919733"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news.sbs.co.kr",
+      "hostname": "news.sbs.co.kr",
+      "favicon": "https://imgs.search.brave.com/r61hO9ILd2gC0g2yII6WI9pbn0if8wtV2v7Qe4p2-jY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGVmOTgwMzJk/OGJkZmE4N2JkN2Qy/N2YzYTEwYjY2ZmE0/YmRiYzViNThmODY1/MmM3OGVjODc3YTBk/Y2YwNTU0Mi9uZXdz/LnNicy5jby5rci8",
+      "path": "› news  › endPage.do"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/f6vckOXBOiPQ0BU7atiGbRbV5SeuxL3ZNcFU4_be8Og/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/c2JzLmNvLmtyL25l/d2ltZy9uZXdzLzIw/MjcwMTAxLzIwMjI1/NTYyM18xMjgwLmpw/Zw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "새해 첫날부터 호르무즈서 유조선 피격…인근 선박에 주의보 | 한국경제",
+    "url": "https://hankyung.com/article/2027010154107",
+    "description": "UKMTO는 주변 선박에 조심해서 운항하고 수상한 움직임이 보이면 바로 알려 달라고 했다. 이번 폭발은 이란이 호르무즈 해협을 봉쇄한 가운데 보고됐다. 봉쇄는 지난해 2월 말 미국·이스라엘의 공격에 맞대응한 조치다.",
+    "age": "3 hours ago",
+    "page_age": "2027-01-01T12:12:24",
+    "profile": {
+      "name": "Hankyung",
+      "url": "https://hankyung.com/article/2027010154107"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hankyung.com",
+      "hostname": "hankyung.com",
+      "favicon": "https://imgs.search.brave.com/QYXHOeosX1HK-oSxvD1Z5IhfE9iEA1C4Ci6uKqRgErc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzg1Y2VjNDI2/NzZlMjE0Y2U1MjM3/MDg0MDQ4NDQzZjE0/ZmE3MTllZGMwYjA0/Njg4OTg1MDJlYjBm/NmRkZTVmMS9oYW5r/eXVuZy5jb20v",
+      "path": "› article  › 2027010154107"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/a0GwPjSXV0hRaVaSyrbwbhVPojkoYGzowGN4gMzRNvU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/aGFua3l1bmcuY29t/L3Bob3RvLzIwMjcw/MS9aQS40Njg5ODg5/MS4xLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "새해 첫날 이스라엘 공격에 가자지구서 최소 13명 사망 | 한국경제",
+    "url": "https://hankyung.com/article/2027010154097",
+    "description": "도널드 트럼프 미국 대통령은 22일(현지시간) 가디 아이젠코트 이스라엘 신임 총리와 첫 정상회담을 열었다. 두 정상은 이날 회담에서 이란과 가자지구 등 중동 현안을 폭넓게 논의하고 양국 간 공조 의지를 확인했다.트럼...",
+    "age": "4 hours ago",
+    "page_age": "2027-01-01T11:45:28",
+    "profile": {
+      "name": "Hankyung",
+      "url": "https://hankyung.com/article/2027010154097"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hankyung.com",
+      "hostname": "hankyung.com",
+      "favicon": "https://imgs.search.brave.com/QYXHOeosX1HK-oSxvD1Z5IhfE9iEA1C4Ci6uKqRgErc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzg1Y2VjNDI2/NzZlMjE0Y2U1MjM3/MDg0MDQ4NDQzZjE0/ZmE3MTllZGMwYjA0/Njg4OTg1MDJlYjBm/NmRkZTVmMS9oYW5r/eXVuZy5jb20v",
+      "path": "› article  › 2027010154097"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/fZ_XmHQDDb24DTF1NNqrKsh4xQjq5uPvwnNwYAwTLAE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/aGFua3l1bmcuY29t/L3Bob3RvLzIwMjcw/MS9aQS40NjkwNTEx/OC4xLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고 | 서울경제",
+    "url": "https://sedaily.com/article/20133451",
+    "description": "유가와 금리를 동시에 밀어 올린 것은 중동발 지정학적 위험이다. 미국과 이스라엘이 이란에 대한 추가 공습에 대비해 공동작전계획을 수립하면서 중동에 다시 공격이 시작될 수 있다는 우려가 나왔다.",
+    "age": "4 hours ago",
+    "page_age": "2027-01-01T11:38:32",
+    "profile": {
+      "name": "Sedaily",
+      "url": "https://sedaily.com/article/20133451"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "sedaily.com",
+      "hostname": "sedaily.com",
+      "favicon": "https://imgs.search.brave.com/XoGLxCiHuLL1oR1JzGwkDwJMeUfEYWxjNGjFOQoLJqY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmFkMDM3Yjhm/MTk3ZDlhMDM5ODU3/Y2YwNWVlODA0ZDgy/NWFmNmZjZGM3N2E4/YmY2MDdkNDljMjEy/ODA5NDE1ZS9zZWRh/aWx5LmNvbS8",
+      "path": "› article  › 20133451"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/UJAUNbClb3uZNhz7GTQs1_VnfOwWXvYk9VT2uy5XiZk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjcvMDEvMDEvbmV3/cy1wLnYxLjIwMjYx/MjI4LmNmYTBkNzhj/MWFmMTQ5ZmM5NTJm/OTA5YzQwODUwZDk4/X1AxLnBuZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "새해 첫날 호르무즈서 유조선 피격…선박 좌현서 폭발 보고 - 뉴스1",
+    "url": "https://news1.kr/world/middleeast-africa/6405454",
+    "description": "이란은 지난해 2월 말 미국과 이스라엘의 공격에 대응해 중동의 핵심 석유 수송로인 호르무즈 해협을 봉쇄하고 선박 통항을 제한해 왔다.",
+    "age": "4 hours ago",
+    "page_age": "2027-01-01T11:34:38",
+    "profile": {
+      "name": "News1",
+      "url": "https://news1.kr/world/middleeast-africa/6405454"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news1.kr",
+      "hostname": "news1.kr",
+      "favicon": "https://imgs.search.brave.com/90S-5fxbTX5-2gJ2g1aitKTz_kVQv_r_qIBXoNQxNlo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzYwYTg3OWNi/ZTg5NWM5ODBjODI5/NzJiMWFhYzBhM2I5/YWJjMjUwMDVmMDI5/N2FiZDgxOWM2ZTdi/YWExNzFlNC9uZXdz/MS5rci8",
+      "path": "› world  › middleeast-africa  › 6405454"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/YWp_IIS-MfwNi2J13V14Oep2rqI-btqVXj9KJo7_8b0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI3LzEvMS84Mjkx/OTIzL2hpZ2guanBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "美 공습 명분 된 드론 지원설…이란·쿠바 나란히 전면 부인 | 서울경제",
+    "url": "https://sedaily.com/article/20133449",
+    "description": "이란이 쿠바에 대한 군사 지원설을 부인했다. 미국이 쿠바를 공습한 직접적인 원인으로 거론된 드론 지원설을 전면 반박한 것이다. 쿠바 역시 공격용 무기 개발 자체를 부인했다. 다만 양국 모두 ‘자위를 위한 권리’는 ...",
+    "age": "4 hours ago",
+    "page_age": "2027-01-01T11:11:44",
+    "profile": {
+      "name": "Sedaily",
+      "url": "https://sedaily.com/article/20133449"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "sedaily.com",
+      "hostname": "sedaily.com",
+      "favicon": "https://imgs.search.brave.com/XoGLxCiHuLL1oR1JzGwkDwJMeUfEYWxjNGjFOQoLJqY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmFkMDM3Yjhm/MTk3ZDlhMDM5ODU3/Y2YwNWVlODA0ZDgy/NWFmNmZjZGM3N2E4/YmY2MDdkNDljMjEy/ODA5NDE1ZS9zZWRh/aWx5LmNvbS8",
+      "path": "› article  › 20133449"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/-F_1xt-_LGohWthp_VFkFJnkJiRsZPa6PBZdxXPyc7k/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjcvMDEvMDEvbmV3/cy1wLnYxLjIwMjYw/OTI0LmE3YjcyZDVi/YTVkOTQ3MmVhNjZj/ZWEzZGYxNTdmNTNl/X1AxLnBuZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란, 사우디 등 5개국 외무장관 초청…내주 테헤란 회의 추진 | 한국경제",
+    "url": "https://hankyung.com/article/2027010153667",
+    "description": "사진=EPA 미국이 이란 공격 재개를 검토했다는 보도가 나온 가운데 이란이 주변국 외무장관을 테헤란으로 초청했다. 역내 국가와 공조해 군사적 긴장을 낮추려는 의도로 풀이된다.",
+    "age": "5 hours ago",
+    "page_age": "2027-01-01T10:42:34",
+    "profile": {
+      "name": "Hankyung",
+      "url": "https://hankyung.com/article/2027010153667"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hankyung.com",
+      "hostname": "hankyung.com",
+      "favicon": "https://imgs.search.brave.com/QYXHOeosX1HK-oSxvD1Z5IhfE9iEA1C4Ci6uKqRgErc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzg1Y2VjNDI2/NzZlMjE0Y2U1MjM3/MDg0MDQ4NDQzZjE0/ZmE3MTllZGMwYjA0/Njg4OTg1MDJlYjBm/NmRkZTVmMS9oYW5r/eXVuZy5jb20v",
+      "path": "› article  › 2027010153667"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/v6YGeJXl4baArHP_PRD-bYnQiSQgzeBzx3-pLOQExJI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/aGFua3l1bmcuY29t/L3Bob3RvLzIwMjcw/MS9aQS40Njg2OTE1/NS4xLmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이란, 중동 6개국 외무장관 회의 주최…美 압박 심화에 공조 모색 - 뉴스1",
+    "url": "https://news1.kr/world/middleeast-africa/6405443",
+    "description": "아바스 아라그치 이란 외무장관은 \"미국의 추가 공격은 이란뿐 아니라 중동 지역 전체를 위협한다\"며 \"이란의 강력한 군대는 어떤 새로운 침략에도 맞설 준비가 됐다\"고 말했다.",
+    "age": "5 hours ago",
+    "page_age": "2027-01-01T10:16:40",
+    "profile": {
+      "name": "News1",
+      "url": "https://news1.kr/world/middleeast-africa/6405443"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "news1.kr",
+      "hostname": "news1.kr",
+      "favicon": "https://imgs.search.brave.com/90S-5fxbTX5-2gJ2g1aitKTz_kVQv_r_qIBXoNQxNlo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzYwYTg3OWNi/ZTg5NWM5ODBjODI5/NzJiMWFhYzBhM2I5/YWJjMjUwMDVmMDI5/N2FiZDgxOWM2ZTdi/YWExNzFlNC9uZXdz/MS5rci8",
+      "path": "› world  › middleeast-africa  › 6405443"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/1S9P16atIERVnHKPvp6KK88t2Mowx3Q6MOxjpMDN-74/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pM24u/bmV3czEua3Ivc3lz/dGVtL3Bob3Rvcy8y/MDI2LzEyLzE4Lzgy/NzE0NDQvaGlnaC5q/cGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "이스라엘군 이란 보복 경계 격상…휴전 뒤 공습 압박하던 이스라엘 대신 트럼프가 주도한다 | 위키트리",
+    "url": "https://www.wikitree.co.kr/articles/1188305",
+    "description": "미군 중부사령부와 함께 이란을 공격하는 연합 계획도 준비해 온 것으로 전해져, 미국이 공격을 재개하면 이스라엘이 동참할 가능성이 커졌다. 이란 쪽에서도 보복을 시사하는 움직임이 잇따르고 있다.이스라엘 일간 ...",
+    "age": "7 hours ago",
+    "page_age": "2027-01-01T08:30:00",
+    "profile": {
+      "name": "Wikitree",
+      "url": "https://www.wikitree.co.kr/articles/1188305"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "wikitree.co.kr",
+      "hostname": "www.wikitree.co.kr",
+      "favicon": "https://imgs.search.brave.com/3Bx0PAGoR5vObi1IHFDtROts3AoH70khk0IWia7snbw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTY2NDQxODFj/YjY1MmE1MzkwYWEy/YzRmODk5YjU5NDQw/OTIzMzE5Y2UwZTI4/YzZkNDI2NjYwNzRl/NTAyYmJlMy93d3cu/d2lraXRyZWUuY28u/a3Iv",
+      "path": "› articles  › 1188305"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/loIvoFLWDE2vDNlkGHEHmXVKbjf5JkwcFkszsj9DlL4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG53/ZWIwMS53aWtpdHJl/ZS5jby5rci93ZWJk/YXRhL2VkaXRvci8y/MDI3MDEvMDEvaW1n/XzIwMjcwMTAxMTcz/NzMzXzE4MGIyOTUx/LmpwZWc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "美·이스라엘, 對이란 공동작전계획 완료 … 재공격 버튼 누르나 - 매일경제",
+    "url": "https://mk.co.kr/news/world/12247812",
+    "description": "하지만 CNN은 추가 공습이 트럼프 대통령에게 정치적 부담으로 작용할 수 있다고 지적했다. 이란 전쟁에 대한 미국 내 반감이 크고 공화당도 이란 전쟁을 지난해 중간선거 패배 원인으로 지목하고 있기 때문이다.",
+    "age": "7 hours ago",
+    "page_age": "2027-01-01T08:21:24",
+    "profile": {
+      "name": "MK",
+      "url": "https://mk.co.kr/news/world/12247812"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "mk.co.kr",
+      "hostname": "mk.co.kr",
+      "favicon": "https://imgs.search.brave.com/xA-WT8UR8GKyMQqNtzT0STgeTsRnTYmdxhzu23NqWb8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZTlhYzMzMjEx/NmJiMjVjYjM4NDAx/OWEzZWU1MzlhNTZk/YjkzYzM4ZGE0ZGZm/YzU1NTMyMGZhMDIx/NDEyZmYyNi9tay5j/by5rci8",
+      "path": "› news  › world  › 12247812"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/PxrTIUT534af7f2HRiBI0UmCP-gsXt-O-X66Hd7s9-8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9waW1n/Lm1rLmNvLmtyL25l/d3MvY21zLzIwMjcw/MS8wMi8yMDI3MDEw/Ml8wMTExMDEwODAw/MDAwMl9MMDAuanBn"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "트럼프 \"이란 못되게 굴고 있어\"... 이란 \"전쟁 준비 돼 있다\" - 오마이뉴스",
+    "url": "https://ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299289",
+    "description": "미국이 이란에 대한 대규모 공습을 재개할 것이라는 관측이 커지는 가운데 도널드 트럼프 미국 대통령이 31일(현지시간) \"아직 결정을 내리지 않았다\"라고 말했다.트럼프 대통령은 와의 인터뷰에서 이란 폭격 재개 여부를 묻자 \"",
+    "age": "7 hours ago",
+    "page_age": "2027-01-01T08:06:00",
+    "profile": {
+      "name": "OhmyNews",
+      "url": "https://ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299289"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "ohmynews.com",
+      "hostname": "ohmynews.com",
+      "favicon": "https://imgs.search.brave.com/IeOdYt06C4GW6d_ptS1MfKepww6-5ba6AtNHhSHqpwg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzgyNmQ3MWFl/N2ZhMDI1NjI2OTMz/ZTdiOWE4MGM4ODU0/MDMxYzM5MjYwOWJj/YjBjY2ZiNGJhNGQx/MzUxOWE4NC9vaG15/bmV3cy5jb20v",
+      "path": "› NWS_Web  › View  › at_pg.aspx"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/mgWWMg08ObSEH0LVe2ZjReymX9yPtkaSnGOEUYqDWew/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9vanNm/aWxlLm9obXluZXdz/LmNvbS9CSUdfSU1H/X0ZJTEUvMjAyNy8w/MTAxL0lFMDAzNzE4/MjA5X0JJRy5qcGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "파키스탄 분리주의 무장단체, 치안초소 공격…군인 18명 사망 | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20270101055900084",
+    "description": "분리주의 무장단체 ... 곳을 공격해 군인들을 사살했다고 밝혔다. 모신 나크비 파키스탄 내무부 장관은 전사한 군인들의 \"위대한 희생\"을 기리며 유가족들에게 애도를 표했다. 아프가니스탄·이란과 국경을 ...",
+    "age": "7 hours ago",
+    "page_age": "2027-01-01T07:58:14",
+    "profile": {
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20270101055900084"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20270101055900084"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/AghFh9547EuObEe2TOF6vFhKZlSp8SrHtbz8Li6opWY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcy/LnluYS5jby5rci9w/aG90by9ldGMvYWYv/MjAyNi8xMi8xNi9Q/QUYyMDI2MTIxNjEz/NjEwMTAwOV9QNC5q/cGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "[영상] \"살려줘!\" 공포의 순간…'통제 불능' 관람차에 아이들 '비명' | 연합뉴스",
+    "url": "https://yna.co.kr/view/AKR20270101053200704",
+    "description": "(서울=연합뉴스) 브라질에서 놀���공원 관람차가 갑자기 통제 불능 상태가 되면서 빠르게 회전하는 사고가 발생했습니다.",
+    "age": "8 hours ago",
+    "page_age": "2027-01-01T07:15:44",
+    "profile": {
+      "name": "Yonhap News Agency",
+      "url": "https://yna.co.kr/view/AKR20270101053200704"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "yna.co.kr",
+      "hostname": "yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
+      "path": "› view  › AKR20270101053200704"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/ZnQ4Kc7faG82fPoJimg00B1duN0eNr2Z9y2-9aSzxrw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcz/LnluYS5jby5rci9l/dGMvaW5uZXIvS1Iv/MjAyNy8wMS8wMS9B/S1IyMDI3MDEwMTA1/MzIwMDcwNF8wMV9p/X1A0LmpwZw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "트럼프 “이란이 말썽”, 이스라엘 전투기 중무장…전운 고조",
+    "url": "https://hani.co.kr/arti/international/arabafrica/1294675.html",
+    "description": "액시오스는 미 당국자들을 인용해, 트럼프 대통령이 전날 제이디 밴스 미 부통령, 마코 루비오 국무장관, 피트 헤그세스 국방장관 등과의 안보 수뇌부 회의에서 이란 전쟁을 두고 여러 선택지를 저울질했다고 보도했다.",
+    "age": "8 hours ago",
+    "page_age": "2027-01-01T06:54:00",
+    "profile": {
+      "name": "Hani",
+      "url": "https://hani.co.kr/arti/international/arabafrica/1294675.html"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "hani.co.kr",
+      "hostname": "hani.co.kr",
+      "favicon": "https://imgs.search.brave.com/KIhGALWbr9OrhWkjKuQOEFP18xbSg-c0HqH1cPeXAX4/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmVkYTU1M2M0/YTE0OGEwMzQ5Zjlm/NDdkY2YwMTI5ZjNk/OWZhZjczZDE5YjBl/NzdlMTI3YjY5MDMz/ZmUzZjM1Yi9oYW5p/LmNvLmtyLw",
+      "path": "› arti  › international  › arabafrica  › 1294675.html"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/1jsviiruO5Dq9UO8gVUR2fZ3vdBLFr_gFcywC-yECKQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9mbGV4/aWJsZS5pbWcuaGFu/aS5jby5rci9mbGV4/aWJsZS9ub3JtYWwv/ODYwLzU3My9pbWdk/Yi9vcmlnaW5hbC8y/MDI3LzAxMDEvMjAy/NzAxMDE1MDE0ODEu/d2VicA"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "미국 ‘이란 추가 공습’ 카드에 이란 “고통스러운 대가 치르게 할 것” 강력 경고···트럼프는 왜 이럴까 - 경향신문",
+    "url": "https://khan.co.kr/article/202701011535001",
+    "description": "도널드 트럼프 미국 대통령이 이란에 대한 대규모 공습 재개를 논의했다는 소식에 이란이 강력한 어조로 경고하고 나섰다. 미국·이란 전쟁부터 최근 쿠바 공습까지 전쟁을 둘러싼 미국 내 부정적인 여론에도 트럼프 대통령이 ...",
+    "age": "9 hours ago",
+    "page_age": "2027-01-01T06:35:00",
+    "profile": {
+      "name": "Khan",
+      "url": "https://khan.co.kr/article/202701011535001"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "khan.co.kr",
+      "hostname": "khan.co.kr",
+      "favicon": "https://imgs.search.brave.com/OL4MKlDMyyR7NFlvOIwOS-w9gThgcnDOHe9c_PvpiLA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjE3YjAwMDBi/OTc2MWFiNDc4NzQx/NDZjODFhNzQ4Mjc3/MWQ5ZmM5ZGFkNWRm/MTczNDg3YmFiZmNm/Njk3YTU1Ni9raGFu/LmNvLmtyLw",
+      "path": "› article  › 202701011535001"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/xLvEhJ_vaA5k3bfsyIHOch8EcTI3SUG5Kar4Z9WJgSk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/a2hhbi5jby5rci9u/ZXdzLzIwMjcvMDEv/MDEvcmN2LllOQS4y/MDI3MDEwMS5QR1Qy/MDI3MDEwMTA3MjYw/MTAwOV9QMS5qcGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "민주당 \"수출 호황에도 격차 여전…정부와 양극화 대책 구체화\" - SBS Biz",
+    "url": "https://biz.sbs.co.kr/article/20000356247",
+    "description": "더불어민주당은 1일 올해 양극화를 극복하겠다고 강조한 이재명 대통령의 신년사에 대해 \"대통령 약속을 당이 철저히 뒷받침하겠다\"고 밝혔습니다.민주당 이용우 대변인은 이날 논평에서 \"수출 1조 달러 시대를 열었지만, ...",
+    "age": "9 hours ago",
+    "page_age": "2027-01-01T06:35:00",
     "profile": {
       "name": "SBS Biz",
-      "url": "https://biz.sbs.co.kr/article/20000356246"
+      "url": "https://biz.sbs.co.kr/article/20000356247"
     },
     "meta_url": {
       "scheme": "https",
       "netloc": "biz.sbs.co.kr",
       "hostname": "biz.sbs.co.kr",
       "favicon": "https://imgs.search.brave.com/fVyBpKrJh7GHYg5STLpVWnpLRESxOqaaufJZpe6hqEY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGU5MmQ0Mjhj/MmQxODlhZjhmMzMx/ZmE4MWU0Y2RhOGNm/YzQzMGQ0MDNjY2I1/YzU0MDY3MmQwZGQ2/NjNmZjkzNy9iaXou/c2JzLmNvLmtyLw",
-      "path": "› article  › 20000356246"
+      "path": "› article  › 20000356247"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/G_jAbyzDcD1QiwEB86zWLUARL8r1mF5amTjGd9KgZjY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/Yml6LnNicy5jby5r/ci91cGxvYWQvMjAy/Ni8xMi8yOS9ndXcx/Nzk4NDc1NjEwNjIz/LTg1MC5qcGc"
+      "src": "https://imgs.search.brave.com/-58SF9UWUTLyOuwWL38Zs4hSpKZZxLM44GpB3MyIOr0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/Yml6LnNicy5jby5r/ci91cGxvYWQvMjAy/Ni8wMi8wMi9ocEMx/NzcwMDI4NjIxMjM4/LTg1MC5wbmc"
     }
   },
   {
@@ -26,7 +444,7 @@
     "title": "기름값 7개월째 내렸지만...이란전쟁 직전보다 경유 233원 비싸 | 세계일보",
     "url": "https://www.segye.com/newsView/20270101506963",
     "description": "국내 주유소 기름값이 7개월 연속 하락했지만 이란전쟁 이전 수준을 회복하지 못하고 있다. 특히 경유는 전쟁 직전보다 ℓ당 230원 넘게 비싸 휘발유보다 가격 상승폭이 컸다.",
-    "age": "13 minutes ago",
+    "age": "9 hours ago",
     "page_age": "2027-01-01T06:21:08",
     "profile": {
       "name": "Sekye",
@@ -45,120 +463,10 @@
   },
   {
     "type": "news_result",
-    "title": "佛성당서 \"알라는 위대하다\" 외친 2명 체포…테러공포에 대피소동 | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101046800009",
-    "description": "(서울=연합뉴스) 고일환 기자 = 프랑스 동부 스트라스부르의 노트르담 대성당과 교회에서 '알라후 아크바르(알라는 위대하다)'는 이슬람교 기도 구...",
-    "age": "31 minutes ago",
-    "page_age": "2027-01-01T06:02:43",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101046800009"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101046800009"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Hw1X_s-k_d5h5O4oQPn71jBi5EVSTZhapA2ntJ2D3Ec/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc3/LnluYS5jby5rci9w/aG90by9ldGMvYWYv/MjAyNi8xMi8zMS9Q/QUYyMDI2MTIzMTEx/NzEwMTAwOV9QNC5q/cGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "[연합뉴스 이 시각 헤드라인] - 15:00 | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101046000011",
-    "description": "■ 트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진",
-    "age": "34 minutes ago",
-    "page_age": "2027-01-01T06:00:00",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101046000011"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101046000011"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/fb_wd0tYAmxijVWYgD6lTN_70gr_GNqEcYRS4t0PgYg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcy/LnluYS5jby5rci9w/aG90by95bmEvWUgv/MjAyNi8xMi8zMS9Q/WUgyMDI2MTIzMTEx/NzQwMDAxMzAwX1A0/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "이란, 공습 전 '110 계획' 가동…하메네이 유고 시 4단계 후계 구도까지 - 서플",
-    "url": "https://supple.kr/news/cmyckd29sy9hcbpborcbw2v64",
-    "description": "머니투데이 · 경제/금융 핵심 정리 · 31개 주 분산 지휘로 정권 생존 도모…NYT \"샴카니 대면 회의 등 보안 허점 조사\" 이란 지도부가 지난 2월 미국·이스라엘 공습에 앞서 '110 계획'이라는 광범위한 전쟁 대비책을 마련했다고 ...",
-    "age": "1 hour ago",
-    "page_age": "2027-01-01T05:40:05",
-    "profile": {
-      "name": "Supple",
-      "url": "https://supple.kr/news/cmyckd29sy9hcbpborcbw2v64"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "supple.kr",
-      "hostname": "supple.kr",
-      "favicon": "https://imgs.search.brave.com/ZmbtYGxd_eiiSRPItJ7yG8mWKlZDsd4r6HbmYdjeUes/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTQ5ZjFiYWYy/MWZlMzgyMWYzY2Ri/NmQxYmFkOWFiOTQz/ODIzNjZlZmMwN2Yx/NzIxYTY5MDc3YTRm/YmExYzQxOC9zdXBw/bGUua3Iv",
-      "path": "› news  › cmyckd29sy9hcbpborcbw2v64"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/fmJ3WQdY_-b0CvdDzTQIijgB0wDBls4kB8VCn8GX564/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3VwcGxlLmty/Lz91cmw9aHR0cHMl/M0ElMkYlMkZ0aHVt/Yi5tdC5jby5rciUy/RjA2JTJGMjAyNyUy/RjAxJTJGMjAyNzAx/MDExMzQ2MzU3NTAz/M18xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "日 총리 \"해외 정상 등에 본인 사칭 가짜 메시지\"…주의 당부 | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101046300073",
-    "description": "(도쿄=연합뉴스) 조성미 특파원 = 다카이치 사나에 일본 총리가 자신을 사칭한 허위 메시지가 외국 정상 등에 전달된 사례가 발견됐다며 주의를 당...",
-    "age": "1 hour ago",
-    "page_age": "2027-01-01T05:37:48",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101046300073"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101046300073"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/vtk4fZO_4GlkG6U8c3wyyomKFBGgz627-UEaRTBgPT4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc2/LnluYS5jby5rci9w/aG90by9jbXMvMjAy/Ni8xMS8wNy8xNC9Q/Q00yMDI2MTEwNzAw/MDAxNDk5MF9QNC5q/cGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "제주 한림항 어선 2척 화재 4시간 만에 진화…인명피해 없어(종합2보) | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101034453056",
-    "description": "(제주=연합뉴스) 변지철 전지혜 기자 = 새해 첫날 제주 한림항에 정박 중인 어선 2척에서 발생한 화재의 큰 불길이 4시간 만에 잡혔다.",
-    "age": "1 hour ago",
-    "page_age": "2027-01-01T05:18:34",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101034453056"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101034453056"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/0JYKJISrl-SEeuDLL7cvVNbMVDZQdMav84_1NnYKWww/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc3/LnluYS5jby5rci9w/aG90by95bmEvWUgv/MjAyNy8wMS8wMS9Q/WUgyMDI3MDEwMTA2/MDEwMDA1NjAwX1A0/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "이란, 韓 청해부대 작전 확대에 재차 경고…\"美 편에 서면 패배\" - 뉴스1",
     "url": "https://archive.is/Fs3Ld",
     "description": "한국 외교부는 전날 청해부대의 작전 구역 확대는 우리 국민과 경제적 이익을 보호하기 위한 조치로, 미국과 이란 간 전쟁에 개입하지 않는다는 기존 원칙에는 변함이 없다고 밝혔다.",
-    "age": "2 hours ago",
+    "age": "10 hours ago",
     "page_age": "2027-01-01T04:59:34",
     "profile": {
       "name": "Archive.is",
@@ -177,76 +485,10 @@
   },
   {
     "type": "news_result",
-    "title": "트럼프 \"이란 타격 임박한 행동 없어\"…이란은 역내 외교 회담 시사 - 서플",
-    "url": "https://supple.kr/news/cmycikpmmv9thbpbosrsuo4eo",
-    "description": "이날 아바스 아라그치 이란 외무장관은 \"우리를 위협하지 마라\"며 \"우리는 그 어느 때보다 더 준비돼 있다\"고 말했다. 미국과 이스라엘의 이란 공습으로 지난해 2월 시작된 전쟁은 교착 상태에 빠져있다.",
-    "age": "2 hours ago",
-    "page_age": "2027-01-01T04:50:03",
-    "profile": {
-      "name": "Supple",
-      "url": "https://supple.kr/news/cmycikpmmv9thbpbosrsuo4eo"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "supple.kr",
-      "hostname": "supple.kr",
-      "favicon": "https://imgs.search.brave.com/ZmbtYGxd_eiiSRPItJ7yG8mWKlZDsd4r6HbmYdjeUes/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTQ5ZjFiYWYy/MWZlMzgyMWYzY2Ri/NmQxYmFkOWFiOTQz/ODIzNjZlZmMwN2Yx/NzIxYTY5MDc3YTRm/YmExYzQxOC9zdXBw/bGUua3Iv",
-      "path": "› news  › cmycikpmmv9thbpbosrsuo4eo"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/tJ-rpK9Uav1h2EpRBA0FV5PZY4d7fL0YHFY5FjvqKuE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3VwcGxlLmty/Lz91cmw9aHR0cHMl/M0ElMkYlMkZ0aHVt/Yi5tdC5jby5rciUy/RjA2JTJGMjAyNyUy/RjAxJTJGMjAyNzAx/MDExMzE1NDIzNDc4/NF8xLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "12월 기름값 이란전쟁 이후 최저…휘발유 1천829원, 3월보다 낮아져 < 경제일반 < 경제공감 < 기사본문 - 공감신문",
-    "url": "https://www.gokorea.kr/news/articleView.html?idxno=891216",
-    "description": "특히 11월 넷째 주에는 758.05원으로 지난해 2월 넷째 주(713.71원) 이후 최저치를 기록했고, 12월에도 788~832원대에서 등락하며 전쟁 직전 수준에 근접했다. ... 키워드 #기름값 #오피넷 #휘발유 가격 #경유 가격 #이란전쟁 #국제유가 ...",
-    "age": "2 hours ago",
-    "page_age": "2027-01-01T04:45:45",
-    "profile": {
-      "name": "Gokorea",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=891216"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "gokorea.kr",
-      "hostname": "www.gokorea.kr",
-      "favicon": "https://imgs.search.brave.com/PNJw26GwNgmhVvjJn0NzWXo04KkIITH9YhWuL2OPyuQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzYxYzI2YzUx/YmQ3YWJlMThmZjZk/OTJjODFlN2M3YjEx/MmQ4NGM3ZWY5YzQ2/YzdjNWQ0YWM2MjIw/NDZiMDZlYy93d3cu/Z29rb3JlYS5rci8",
-      "path": "› news  › articleView.html"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Ng6vjpvOfO7Ka8gTiOxYJ7AAgynAQY9XLaGLOIerRaY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/Z29rb3JlYS5rci9u/ZXdzL3RodW1ibmFp/bC8yMDI3MDEvODkx/MjE2XzE2OTE4OV80/NDNfdjE1MC5qcGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "하메네이 ‘작전계획 110’ 승인…NYT “사망 즉시 호르무즈 봉쇄·후임 4순위 지정” | 위키트리",
-    "url": "https://www.wikitree.co.kr/articles/1188258",
-    "description": "지난 2월 미국·이스라엘 ... ‘작전계획 110’을 승인해 둔 것으로 드러났다. 최고지도자와 군 수뇌부가 전쟁 첫날 한꺼번에 숨지고도 이란 정권이 무너지지 않은 배경에 사…...",
-    "age": "2 hours ago",
-    "page_age": "2027-01-01T04:33:00",
-    "profile": {
-      "name": "Wikitree",
-      "url": "https://www.wikitree.co.kr/articles/1188258"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "wikitree.co.kr",
-      "hostname": "www.wikitree.co.kr",
-      "favicon": "https://imgs.search.brave.com/3Bx0PAGoR5vObi1IHFDtROts3AoH70khk0IWia7snbw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTY2NDQxODFj/YjY1MmE1MzkwYWEy/YzRmODk5YjU5NDQw/OTIzMzE5Y2UwZTI4/YzZkNDI2NjYwNzRl/NTAyYmJlMy93d3cu/d2lraXRyZWUuY28u/a3Iv",
-      "path": "› articles  › 1188258"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/8VnEM-ymhePMkmryb2MWNS9Lu3ewy7HKDeQCWI07trg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG53/ZWIwMS53aWtpdHJl/ZS5jby5rci93ZWJk/YXRhL2VkaXRvci8y/MDI3MDEvMDEvaW1n/XzIwMjcwMTAxMTMz/NzMyXzM5NzA0MTc1/LmpwZWc"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "하메네이 ‘작전계획 110’ 승인…NYT “사망 즉시 호르무즈 봉쇄·후임 4순위 지정” | 위키트리",
     "url": "https://wikitree.co.kr/articles/1188258",
     "description": "지난 2월 미국·이스라엘 공습으로 숨진 알리 하메네이 전 이란 최고지도자가 생전에 자신이 사망하면 호르무즈 해협을 즉각 봉쇄하는 ‘작전계획 110’을 승인해 둔 것으로 드러났다. 최고지도자와 군 수뇌부가 전쟁 첫날 ...",
-    "age": "2 hours ago",
+    "age": "11 hours ago",
     "page_age": "2027-01-01T04:33:00",
     "profile": {
       "name": "Wikitree",
@@ -264,94 +506,6 @@
     }
   },
   {
-    "type": "news_result",
-    "title": "또 날뛰는 전쟁·관세에 실종된 연말연시 랠리 [트럼프 스톡커] | 서울경제",
-    "url": "https://sedaily.com/article/20133381",
-    "description": "미국 온라인 매체 악시오스도 트럼프 대통령이 이란 관련 문제를 논의하기 위해 마러라고 각료회의를 소집했다고 보도했다. 회의에는 JD 밴스 부통령, 마코 루비오 국무부 장관, 피트 헤그세스 국방부(전쟁부) 장관, 스콧 ...",
-    "age": "2 hours ago",
-    "page_age": "2027-01-01T04:05:05",
-    "profile": {
-      "name": "Sedaily",
-      "url": "https://sedaily.com/article/20133381"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "sedaily.com",
-      "hostname": "sedaily.com",
-      "favicon": "https://imgs.search.brave.com/XoGLxCiHuLL1oR1JzGwkDwJMeUfEYWxjNGjFOQoLJqY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmFkMDM3Yjhm/MTk3ZDlhMDM5ODU3/Y2YwNWVlODA0ZDgy/NWFmNmZjZGM3N2E4/YmY2MDdkNDljMjEy/ODA5NDE1ZS9zZWRh/aWx5LmNvbS8",
-      "path": "› article  › 20133381"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/RRGUQi79oL3lVt8yv_N96yaOFL5egTZHdu7aEppnhnU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjcvMDEvMDEvcmN2/LllOQS4yMDI3MDEw/MS5QUlUyMDI3MDEw/MTA3MDcwMTAwOV9Q/MS5qcGc"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "이란 추가 공습 열어둔 트럼프…중동 5개국 3일 이란행",
-    "url": "https://news.jkn.co.kr/post/1219052",
-    "description": "도널드 트럼프 미국 대통령이 이란에 대한 추가 공습이 임박하지 않았다고 밝혔지만, 공격 재개 여부와 방식은 아직 결정되지 않았다. 이란은 전쟁 대비 태세를 강조하는 동시에 카타르·튀르키예·사우디아라비아·이집트...",
-    "age": "3 hours ago",
-    "page_age": "2027-01-01T03:54:40",
-    "profile": {
-      "name": "JKN",
-      "url": "https://news.jkn.co.kr/post/1219052"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "news.jkn.co.kr",
-      "hostname": "news.jkn.co.kr",
-      "favicon": "https://imgs.search.brave.com/sBKDQrVLVCg_BKiYiDuNyMETNHtEP798XKZXAzhvPdI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGEwZjg1ZWQw/ODhhODM4NDVkNmQ2/OTBjZjI3YTkxMzkz/ZmYyM2Q5M2VhOTU1/MzIyNjA2ZGMyMDUy/MzVjMTAwZC9uZXdz/Lmprbi5jby5rci8",
-      "path": "› post  › 1219052"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/fL2tKGhvFmWKsIRVrKP3MjVHf70NtvoiKTKbfuEylK4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuamtuLmNvLmty/L2RhdGEvaW1hZ2Vz/L2Z1bGwvMTE5LzY5/LzExOTY5MTUuanBn/P3Y9MTc5ODc3NTg0/OSZ3aWR0aD0xMjAw/JmFzcGVjdF9yYXRp/bz00MDoyMQ"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진 | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101040600009",
-    "description": "미국의 압박에 대해 아바스 아라그치 이란 외무장관은 \"우리를 위협하지 말라\"며 \"어느 때보다 전쟁 준비가 돼 있다\"고 말했다.",
-    "age": "3 hours ago",
-    "page_age": "2027-01-01T03:41:34",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101040600009"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101040600009"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/qJu545BJ6UanPDxi2yhfbTrioWj8ondz7YfvselFEQM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcy/LnluYS5jby5rci9w/aG90by9yZXV0ZXJz/LzIwMjcvMDEvMDEv/UFJVMjAyNzAxMDEx/MTE2MDEwMDlfUDQu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "트럼프, 이란 때리고 호르무즈 막힌 2026년…브렌트유, 1년 새 48% 폭등 - 파이낸셜뉴스",
-    "url": "https://fnnews.com/news/202701011017420623",
-    "description": "NYT는 \"이란 전쟁은 개전 11개월째에 접어들었지만, 여전히 시장과 경제에 부담을 주고 있다\"고 주목했다.",
-    "age": "5 hours ago",
-    "page_age": "2027-01-01T01:17:33",
-    "profile": {
-      "name": "First News",
-      "url": "https://fnnews.com/news/202701011017420623"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "fnnews.com",
-      "hostname": "fnnews.com",
-      "favicon": "https://imgs.search.brave.com/8hRNAk6DSRJ3pip9uhwOfCNYOCoP1BvQ5Uq7J5IEIQw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3NjUzM2Mw/ZTJlNGZhY2JjNWJh/NDQyOTRkZGEyMzJj/YzdhMzlhMmVkMTA5/ZjBjMmQzMTQ2NmFm/ZDg1ZjVhZC9mbm5l/d3MuY29tLw",
-      "path": "› news  › 202701011017420623"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/I_BlQXog8TUQXN-rbHnCB2FlgD9Y07yS6lKxrYmA2fI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjcvMDEvMDEvMjAy/NzAxMDExMDE3MTk2/Nzk0X2UuanBn"
-    }
-  },
-  {
     "robots_decision": [
       "ai-training-disallowed"
     ],
@@ -359,7 +513,7 @@
     "title": "기름값 7개월째 하락… 이란전쟁 이후 최저 - 조선비즈",
     "url": "https://biz.chosun.com/industry/company/2027/01/01/BP35ITMOPBEYBLNVYW34DCXCDI/",
     "description": "두 유종 모두 이란전쟁 여파로 기름값이 급등하기 시작한 지난해 3월 가격을 처음으로 밑돌았다. 휘발유와 경유 가격은 지난해 5월 각각 ℓ당 2011.23원, 2005.71원까지 치솟았다. 이후 7개월 연속 하락했지만 전쟁 발발 전인 지난해 ...",
-    "age": "6 hours ago",
+    "age": "15 hours ago",
     "page_age": "2027-01-01T00:40:39",
     "profile": {
       "name": "ChosunBiz",
@@ -378,24 +532,24 @@
   },
   {
     "type": "news_result",
-    "title": "“세계에 환상 없이 떠난다”···10년간 유엔 이끈 구테흐스의 고별사 - 경향신문",
-    "url": "https://khan.co.kr/article/202701010924001",
-    "description": "구테흐스 총장의 10년은 유엔의 위상이 흔들린 시기이기도 했다. 2017년 제9대 사무총장에 취임한 그는 코로나19 팬데믹과 기후위기, 우크라이나·러시아 전쟁, 가자 전쟁, 이란 전쟁 등 잇따른 위기에 직면했다.",
-    "age": "6 hours ago",
-    "page_age": "2027-01-01T00:24:00",
+    "title": "쿠바 폭격 반응이 별로라서 다른 곳 때리려고 하는 트럼프.jpg - 유머 게시판 | 루리웹",
+    "url": "https://bbs.ruliweb.com/best/board/300143/read/77929827",
+    "description": "다시 이란에 대규모 공격하자는 회의했다고 함혹시 미쳤냐고 하고 싶은데 저놈은 미친게 맞아서 뭐라 할 수가 없네연말연초부터 어떻게 하고 싶은게 폭격",
+    "age": "15 hours ago",
+    "page_age": "2027-01-01T00:29:44",
     "profile": {
-      "name": "Khan",
-      "url": "https://khan.co.kr/article/202701010924001"
+      "name": "Ruliweb",
+      "url": "https://bbs.ruliweb.com/best/board/300143/read/77929827"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "khan.co.kr",
-      "hostname": "khan.co.kr",
-      "favicon": "https://imgs.search.brave.com/OL4MKlDMyyR7NFlvOIwOS-w9gThgcnDOHe9c_PvpiLA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjE3YjAwMDBi/OTc2MWFiNDc4NzQx/NDZjODFhNzQ4Mjc3/MWQ5ZmM5ZGFkNWRm/MTczNDg3YmFiZmNm/Njk3YTU1Ni9raGFu/LmNvLmtyLw",
-      "path": "› article  › 202701010924001"
+      "netloc": "bbs.ruliweb.com",
+      "hostname": "bbs.ruliweb.com",
+      "favicon": "https://imgs.search.brave.com/FmRCvZqz6psTktAcFrXNHNttO1mXA3jr3JjWhl_hfzI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOTMyNjdiYmMy/NmQzNDY3OWVlM2I3/N2I1YjIyNTRlYzM3/NWMyZWMxZjc3OWQz/OTk4Y2NkMzg4NzE5/NGY2MGNkNC9iYnMu/cnVsaXdlYi5jb20v",
+      "path": "› best  › board  › 300143  › read  › 77929827"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/HxfTsx-nJ8K-DHVWEtzWQa2tt6pL6_JIEawLmW2qgq8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/a2hhbi5jby5rci9u/ZXdzLzIwMjcvMDEv/MDEvcmN2LllOQS4y/MDI2MTIzMS5QQUYy/MDI2MTIzMTA1MjAw/MTAwOV9QMS5qcGc"
+      "src": "https://imgs.search.brave.com/agTVwQKL0WkyJxOrIEKD0w-CURHynQkmE8h1Ed3wV70/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pMS5y/dWxpd2ViLmNvbS9v/cmkvMjcvMDEvMDEv/MWEyY2VhNWMyMzQy/MzYxMGQud2VicA"
     }
   },
   {
@@ -403,7 +557,7 @@
     "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | US-Israel war on Iran News | Al Jazeera",
     "url": "https://aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
     "description": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-    "age": "6 hours ago",
+    "age": "15 hours ago",
     "page_age": "2027-01-01T00:16:17",
     "profile": {
       "name": "Al Jazeera",
@@ -423,32 +577,10 @@
   },
   {
     "type": "news_result",
-    "title": "이스라엘 언론 \"이란 공습 가능성 낮아…한다면 트럼프 정치적 이유 때문\" - 파이낸셜뉴스",
-    "url": "https://fnnews.com/news/202701010915228528",
-    "description": "고재은 기자 = 미국의 이란 추가 공습 가능성이 거론되는 가운데, 장기전으로 이어지거나 이란 정권 교체를 목표로 한 군사작전이 이뤄질 가능성이 극히 낮다고 이스라엘 언론이 분석했다.",
-    "age": "6 hours ago",
-    "page_age": "2027-01-01T00:15:15",
-    "profile": {
-      "name": "First News",
-      "url": "https://fnnews.com/news/202701010915228528"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "fnnews.com",
-      "hostname": "fnnews.com",
-      "favicon": "https://imgs.search.brave.com/8hRNAk6DSRJ3pip9uhwOfCNYOCoP1BvQ5Uq7J5IEIQw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3NjUzM2Mw/ZTJlNGZhY2JjNWJh/NDQyOTRkZGEyMzJj/YzdhMzlhMmVkMTA5/ZjBjMmQzMTQ2NmFm/ZDg1ZjVhZC9mbm5l/d3MuY29tLw",
-      "path": "› news  › 202701010915228528"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/NE_OwarVx3Fg7miowtV92idVlMfSdYcg7j3EghWgTyg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjcvMDEvMDEvMjAy/NzAxMDEwOTE1MDY1/NTM5X2UuanBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "이란 안보소식통 “미 재공격시 중동 넘어 전면전···적과 연관된 모든 곳 표적” - 경향신문",
     "url": "https://khan.co.kr/article/202701010910001",
     "description": "추가 공습은 트럼프 대통령에게 정치적 부담으로 작용할 수 있다는 분석도 나온다. CNN은 이란 전쟁에 대한 미국 내 여론의 반감이 큰 데다 공화당 일각에서도 전쟁을 지난 중간선거 패배의 원인으로 지목하고 있다고 전했다.",
-    "age": "6 hours ago",
+    "age": "15 hours ago",
     "page_age": "2027-01-01T00:10:00",
     "profile": {
       "name": "Khan",
@@ -467,77 +599,54 @@
   },
   {
     "type": "news_result",
-    "title": "“쿠바 공격 가능성 있다며 왜 거기서 G20을” 묻자…트럼프 “좋은 곳” 동문서답",
-    "url": "https://donga.com/news/Inter/article/all/20270101/135301554/1",
-    "description": "미 정부 당국자들은 트럼프 대통령이 쿠바 공습을 결정한 배경에 소형 해상 드론을 이용한 상선 위협 우려가 있다고 전했다. 지난해 이란 전쟁 발발 이후 호르무즈 해협에서 폭발물을 탑재한 드론 탓에 선박 운항이 마비되고 ...",
-    "age": "6 hours ago",
-    "page_age": "2027-01-01T00:06:00",
+    "title": "12월 기름값, 이란전쟁 이후 최저…작년 3월보다 낮아져 | 연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20270101016100003",
+    "description": "러시아-우크라이나 전쟁 발발 당시인 2022년(22.2%) 이후 4년 만에 가장 큰 상승률이다. 사진은 이날 서울 한 주유소의 모습. 2026.12.31 scape@yna.co.kr · (서울=연합뉴스) 조성흠 기자 = 12월 국내 주유소 기름값이 한 달 새 20원 넘게 급락하며 지난해 이란전쟁 ...",
+    "age": "16 hours ago",
+    "page_age": "2026-12-31T22:58:53",
     "profile": {
-      "name": "The DONG-A ILBO",
-      "url": "https://donga.com/news/Inter/article/all/20270101/135301554/1"
+      "name": "Yonhap News Agency",
+      "url": "https://www.yna.co.kr/view/AKR20270101016100003"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "donga.com",
-      "hostname": "donga.com",
-      "favicon": "https://imgs.search.brave.com/iKcDF28QLL_79D0lTsgsQAgRTt4ge0YJ9wKFcH2Cd0o/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmJmNmFlZWNh/M2U5OTkwNjEwMDk4/MDY0ZmYzM2Y1NTM3/YWNhMTY0NWY5NTFi/YjdmMTUyOTk0Y2Jm/YTNhMDhlOC9kb25n/YS5jb20v",
-      "path": "› news  › Inter  › article  › all  › 20270101  › 135301554  › 1"
+      "netloc": "yna.co.kr",
+      "hostname": "www.yna.co.kr",
+      "favicon": "https://imgs.search.brave.com/ugW26FHWBDuwFdUbcyT-OZeiVUxHzc9vLTH8YywdW2U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvN2E2MjI4YWMx/ZDEwZmUxZDBjMzA5/YmI3YjBkOTQzNTQ4/M2M2YmQ0YjdiMmYy/MDU0NThhMWEzNjYz/ODNkM2MxYy93d3cu/eW5hLmNvLmtyLw",
+      "path": "› view  › AKR20270101016100003"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/6UQJYhM_ud6hEnIww_6BkBkURIyMg3OM43KgTdLv1O4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kaW1n/LmRvbmdhLmNvbS93/cHMvTkVXUy9JTUFH/RS8yMDI2LzEyLzI5/LzEzNTI4NzE2Mi4x/LmpwZw"
+      "src": "https://imgs.search.brave.com/uuC2yo0VBtEDNSbswVpWA74FQBDurlW0GREe__By4vQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc0/LnluYS5jby5rci9w/aG90by95bmEvWUgv/MjAyNi8xMi8zMS9Q/WUgyMDI2MTIzMTA3/MzkwMDAxMzAwX1A0/LmpwZw"
     }
   },
   {
     "type": "news_result",
-    "title": "쿠바 다음은 이란?…트럼프, 대규모 공격 칼 뽑나",
-    "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101090308KzR",
-    "description": "[앵커] 쿠바를 공습한 트럼프 미국 대통령, 이번에는 대이란 공격 재개를 검토 중입니다. 며칠 안에 결정을 내릴 전망인데, 지하 핵시설이 있는 것으로 추정되는 ’곡괭이 산’이 다음 목표물로 거론됩니다.",
-    "age": "7 hours ago",
-    "page_age": "2027-01-01T00:03:09",
+    "title": "쿠바 다음 또 이란?…트럼프, 새해 벽두부터 ‘공습버튼’ 만지작 | 미주중앙일보",
+    "url": "https://www.koreadaily.com/article/20261231142947097",
+    "description": "[AP=연합뉴스] 도널드 트럼프 미국 대통령이 새해 벽두부터 이란에 대한 대규모 군사공격 재개를 검토하고 있다. 이스라엘이 미국과 합동 공습을 준비하는 것으로 알려졌다. 쿠바에 이어 ‘두 개의 전쟁’ 바퀴를 굴릴 수 ...",
+    "age": "17 hours ago",
+    "page_age": "2026-12-31T22:29:18",
     "profile": {
-      "name": "Yonhapnewstv",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101090308KzR"
+      "name": "The Korea Daily",
+      "url": "https://www.koreadaily.com/article/20261231142947097"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "yonhapnewstv.co.kr",
-      "hostname": "www.yonhapnewstv.co.kr",
-      "favicon": "https://imgs.search.brave.com/pQUclbEtsKfxSCUq2ngVD3tXZk5lcTfBD4VikU-kHEw/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDMzYmMxYWMz/ZjkyNjdhZmFmOGU5/OGY2MTJkYmZhMmMy/NGRkM2IzNmEyNDhk/OTFlNDY4ZmQxZjU1/M2MyNDg2Ny93d3cu/eW9uaGFwbmV3c3R2/LmNvLmtyLw",
-      "path": "› news  › MYH20270101090308KzR"
+      "netloc": "koreadaily.com",
+      "hostname": "www.koreadaily.com",
+      "favicon": "https://imgs.search.brave.com/nYoGZKEiwwHLPA8QiQOVzTvgG8D_WeE6w9d1SjIN82I/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzYxZWQ0ZDRh/OWIyZDFhZDQ5ZDk3/Y2M4NjMyNGY1M2I5/OWNlOTMxMDJlMjkz/ZDdhMzdkOTMxMGI2/NjlkNzhiMS93d3cu/a29yZWFkYWlseS5j/b20v",
+      "path": "› article  › 20261231142947097"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/_o4-W9baMgaIqO5tbOUd-3etde42Ke7vDl7E5NM6oPE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS55b25oYXBuZXdz/dHYuY28ua3IvYXJ0/aWNsZS9NWUgvMjAy/NzAxMDEvTVlIMjAy/NzAxMDEwOTAzMDhL/elIuanBn"
+      "src": "https://imgs.search.brave.com/nJrRlcLgTHKxGXUQj4XO1sHSYNupu4VER1CmA5DE1xI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/a29yZWFkYWlseS5j/b20vZGF0YS9waG90/by90aHVtYm5haWwv/MjAyNy8wMS8wMS9l/MGJmNjE4Yy04NGY5/LTQwOWUtYTI2Ny1m/NDQyZWFmMTk3M2Yu/anBn"
     }
-  },
-  {
-    "type": "news_result",
-    "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options | US-Israel war on Iran News | Al Jazeera",
-    "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-    "description": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
-    "age": "7 hours ago",
-    "page_age": "2027-01-01T00:00:00",
-    "profile": {
-      "name": "Al Jazeera",
-      "url": "https://aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "aljazeera.com",
-      "hostname": "aljazeera.com",
-      "favicon": "https://imgs.search.brave.com/x9Ya9Ez5ovQoQBY6HcaumZGrDOUE9GVYEV1mBsXSvMo/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYWNlNjJhOWEz/ZjA2ZWUwMjVhMjMz/ZjZlODA2NzgwOWJl/NzEzN2FiNTM1MDhl/MWE4NDViZjg3MDQ3/NTNiNDcwMy9hbGph/emVlcmEuY29tLw",
-      "path": "› news  › liveblog  › 2027  › 1  › 1  › iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/97KnZ3cpVbadykMcIptpC592bPotdJzMeTQ5Ig-Si6Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YWxqYXplZXJhLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/Ny8wMS8yMDI3LTAx/LTAxVDAyMDIzNVpf/NTQxMjMxMjU3X1JD/MkRKUEFKUzdTMV9S/VFJNQURQXzNfVVNB/LVRSVU1QLTE3OTg3/Njk1ODEuanBnP3Jl/c2l6ZT0xOTIwJTJD/MTQ0MA"
-    },
-    "search_operators_fallback": false
   },
   {
     "type": "news_result",
     "title": "쿠바 다음 또 이란?…트럼프, 새해 벽두부터 ‘공습버튼’ 만지작 | 중앙일보",
     "url": "https://www.joongang.co.kr/article/25492619",
-    "description": "도널드 트럼프 미국 대통령이 새해 벽두부터 이란에 대한 대규모 군사공격 재개를 검토하고 있다. 이스라엘이 미국과 합동 공습을 준비하는 것으로 알려졌다. 쿠바에 이어 ‘두 개의 전쟁’ 바퀴를 굴릴 수 있다는 전망이 ...",
-    "age": "8 hours ago",
+    "description": "도널드 트럼프 미국 대통령이 새해 벽두부터 이란에 대한 대규모 군사공격 재개를 검토하고 있다. 이스라엘이 미국과 합동 공습을 준비하는 것으로 알려졌다.",
+    "age": "17 hours ago",
     "page_age": "2026-12-31T22:29:18",
     "profile": {
       "name": "JoongAng Ilbo",
@@ -559,7 +668,7 @@
     "title": "쿠바 다음 또 이란?…트럼프, 새해 벽두부터 ‘공습버튼’ 만지작 | 미주중앙일보",
     "url": "https://koreadaily.com/article/20261231142947097",
     "description": "이스라엘 일간 타임스오... 이란에 대한 공동 작전 계획을 마련했다”며 “트럼프 대통령이 전쟁 재개를 명령하면 이스라엘도 동참할 가능성이 크다”고 보도했다. 앞서 뉴욕타임스(NYT)도 “이스라엘 정부가 미국이 수일 내 대규모 공격에 나설 수 ...",
-    "age": "8 hours ago",
+    "age": "17 hours ago",
     "page_age": "2026-12-31T22:29:18",
     "profile": {
       "name": "The Korea Daily",
@@ -573,29 +682,29 @@
       "path": "› article  › 20261231142947097"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/x9rdqsRFZkUCU0CmhRUd9SIWONVK8GQOzOcpaFeP0s0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/a29yZWFkYWlseS5j/b20vZGF0YS9waG90/by90aHVtYm5haWwv/MjAyNy8wMS8wMS9h/NjljYjk0ZS02NWFl/LTRjZDItYjMxMi1m/MjZmNjc2Y2FiMWIu/anBn"
+      "src": "https://imgs.search.brave.com/nJrRlcLgTHKxGXUQj4XO1sHSYNupu4VER1CmA5DE1xI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/a29yZWFkYWlseS5j/b20vZGF0YS9waG90/by90aHVtYm5haWwv/MjAyNy8wMS8wMS9l/MGJmNjE4Yy04NGY5/LTQwOWUtYTI2Ny1m/NDQyZWFmMTk3M2Yu/anBn"
     }
   },
   {
     "type": "news_result",
-    "title": "신년 특별 인터뷰 박해달 전 한인회장의 새로운 도전 | 미주중앙일보",
-    "url": "https://koreadaily.com/article/20261231151258867",
-    "description": "박 회장이 다시 공부하기로 ... 생각을 나누기 위해 대학원 진학을 결심했다. 박 회장은 트럼프 정부의 이민 정책, 이란 전쟁, 쿠바 공습 등에 대해 생각이 많다....",
-    "age": "8 hours ago",
-    "page_age": "2026-12-31T22:12:51",
+    "title": "“내가 살해되면 호르무즈 봉쇄하라”…하메네이 ‘작계’에 담긴 내용은 | 서울경제",
+    "url": "https://www.sedaily.com/article/20133281",
+    "description": "공습 몇 주 전에 수립된 이 계획을 바탕으로 이란 정권이 생존에 성공했다는 평가가 나온다. 지난 31일(현지 시간) 미국 일간 뉴욕타임스(NYT)는 지난해 2월 28일 미국과 이스라엘의 공격이 이뤄기지 전, 이란 지도부는 전쟁이 ...",
+    "age": "17 hours ago",
+    "page_age": "2026-12-31T22:00:05",
     "profile": {
-      "name": "The Korea Daily",
-      "url": "https://koreadaily.com/article/20261231151258867"
+      "name": "Sedaily",
+      "url": "https://www.sedaily.com/article/20133281"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "koreadaily.com",
-      "hostname": "koreadaily.com",
-      "favicon": "https://imgs.search.brave.com/2ocBytptnFUvWEbgLOZrrYW4Oi4DJjFZoIRRVb0TP8w/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2JiYmVmOGE1/MzA4NDA2NzhjMmE4/N2UwNWM0MDk0OThm/ZTUzN2JiNjZhNWU5/ZDFiNTA0YjNhNjQ0/N2I2ZjliMS9rb3Jl/YWRhaWx5LmNvbS8",
-      "path": "› article  › 20261231151258867"
+      "netloc": "sedaily.com",
+      "hostname": "www.sedaily.com",
+      "favicon": "https://imgs.search.brave.com/quTZz4-Uc12rFrAgvv7kaVhCgmGjEYfwOt_RMCu7R04/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDE0ZTA2OGNl/MDFiNjMwOWZiMGY5/M2JkOWZlMmMyYzI3/ODM3MTVjMmU5YThj/NTUwODgwZmRhODg4/MzA2ODU0OS93d3cu/c2VkYWlseS5jb20v",
+      "path": "› article  › 20133281"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/TZDjd_AfTVqlfY2AFEavQkb-0zqIJZrQzARrs3ACG4I/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/a29yZWFkYWlseS5j/b20vcmVzb3VyY2Vz/L3VzYS90aHVtYm5h/aWxfaW1hZ2UvMjAy/Ny8wMS8wMS9jODM2/ODQ0My1iZGY1LTQz/MGYtYmJmYi0wMjRh/ZjdkNzI4MmYuanBn"
+      "src": "https://imgs.search.brave.com/Gg7uU0Yg3tsYIJ8PYBc5y7Chzc3G3jHNreu92BS0FfQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93aW1n/LnNlZGFpbHkuY29t/L25ld3MvY21zLzIw/MjYvMTIvMzEvbmV3/cy1wLnYxLjIwMjYx/MjMxLmI2M2I4ZDE3/ZGQ3YTQ3ZWE5NmU0/ZGI4N2Y4MDJjNWIx/X1AxLnBuZw"
     }
   },
   {
@@ -603,7 +712,7 @@
     "title": "“내가 살해되면 호르무즈 봉쇄하라”…하메네이 ‘작계’에 담긴 내용은 | 서울경제",
     "url": "https://sedaily.com/article/20133281",
     "description": "지난 해 2월 이스라엘과 미국의 공습으로 숨진 이란 전 최고 지도자 아야톨라 알리 하메네이가 생전에 호르무즈 해협 봉쇄를 포함한 ‘작전계획 110’(Plan 110)이라는 광범위한 비상계획을 세운 것으로 알려졌다.",
-    "age": "9 hours ago",
+    "age": "17 hours ago",
     "page_age": "2026-12-31T22:00:05",
     "profile": {
       "name": "Sedaily",
@@ -624,8 +733,8 @@
     "type": "news_result",
     "title": "이란 안보소식통 \"美 재공격시 중동 고통스러운 확전\" - 파이낸셜뉴스",
     "url": "https://fnnews.com/news/202701010657198839",
-    "description": "CNN은 또 트럼프 대통령이 전날 안보 관련 고위 당국자들과 이란 군사작전을 논의했다고 보도했다. 검토 대상에는 이스라엘이 이란의 농축 우라늄과 첨단 원심분리기가 보관된 곳으로 의심하는 '곡괭이산'의 지하 시설 타격이 ...",
-    "age": "9 hours ago",
+    "description": "CNN은 이란 전쟁에 여론의 반감이 크고 공화당 일각에서도 지난 중간선거 패배의 원인으로 지목하는 만큼 재공습이 트럼프 대통령에게 정치적 부담이 될 수 있다고 지적했다.",
+    "age": "17 hours ago",
     "page_age": "2026-12-31T21:57:17",
     "profile": {
       "name": "First News",
@@ -644,32 +753,10 @@
   },
   {
     "type": "news_result",
-    "title": "이란 안보소식통 \"美 재공격시 중동 고통스러운 확전\" | 연합뉴스",
-    "url": "https://yna.co.kr/view/AKR20270101014400009",
-    "description": "(서울=연합뉴스) 강훈상 기자 = 도널드 트럼프 미국 대통령이 이란 추가 공습을 검토한다는 소식이 전해진 가운데 이란은 만일 다시 미국의 공격을 받으면 전쟁을 중동 전역과 그 너머로 확대하겠다고 경고했다.",
-    "age": "9 hours ago",
-    "page_age": "2026-12-31T21:57:02",
-    "profile": {
-      "name": "Yonhap News Agency",
-      "url": "https://yna.co.kr/view/AKR20270101014400009"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "yna.co.kr",
-      "hostname": "yna.co.kr",
-      "favicon": "https://imgs.search.brave.com/Q50NwEhKs8kw0ayGpSf6vGtcCSFy52an6FHAL95vM6A/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNGMxODZjY2My/MWQ0MWEwMTVjNjNm/ZGY4NTk3MjI0NGM5/YTRhYTEzMjU1YmMy/ZWUyOWNjZGM0MjAz/Y2U2ZGI3Mi95bmEu/Y28ua3Iv",
-      "path": "› view  › AKR20270101014400009"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/F9Ci97k6Is_r6HygEW8Fgu1u6c2XG8BOhBV-sHfPMZU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWc3/LnluYS5jby5rci9w/aG90by9ldGMvZXBh/LzIwMjYvMTAvMDIv/UEVQMjAyNjEwMDIw/MTk5MDEwMDlfUDQu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "\"이란 폭격 재개, 아직 미결정\"…카타르·오만 긴급 중재",
     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919080",
     "description": "하지만 이 발언을 그대로 믿기 어렵다는 시각도 적지 않습니다. 트럼프 대통령이 지난 2월 말 이란 전쟁 개시 하루 전에도 미결정 상태라고 밝혔지만 실제로는 이미 공격 명령을 내린 뒤였기 때문입니다.",
-    "age": "9 hours ago",
+    "age": "18 hours ago",
     "page_age": "2026-12-31T21:33:37",
     "profile": {
       "name": "SBS",
@@ -688,76 +775,10 @@
   },
   {
     "type": "news_result",
-    "title": "트럼프, 새해 벽두에 이란 폭격하나… “아직 결정 안 해”",
-    "url": "https://chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34",
-    "description": "이 자리에는 마코 루비오 국무장관, 피트 헤그세스 전쟁부 장관, 댄 케인 합참의장, 존 랫클리프 중앙정보국(CIA) 국장 등이 배석했다. 미국과 이란의 종전(終戰) 협상은 줄곧 평행선을 달렸고, 트럼프는 11월 중간선거를 앞두고 ...",
-    "age": "10 hours ago",
-    "page_age": "2026-12-31T20:30:50",
-    "profile": {
-      "name": "Chosun Daily",
-      "url": "https://chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "chosun.com",
-      "hostname": "chosun.com",
-      "favicon": "https://imgs.search.brave.com/-EKjwMI3kDvBwd_RhVH63t0DKf1jxbTPM6jB9E3jj3E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNTMyYTg1MmUz/NjQ3OTViYzE4OTIz/OWI2YjllZTNhNGFj/ZWM1NDI4NjczYmQ2/ZjhiM2EwNDZmMjQ4/Mjg0NjZmNC9jaG9z/dW4uY29tLw",
-      "path": "› international  › us  › 2027  › 01  › 01  › 35DZHOJ5YZBOBAUJZNVLQOCT34"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Z6phdL-9ZPj75Q2j1BS1_54O_H_Ixu61388e3dk2deU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL1JU/UEZENVY1SFpJUkRD/U0lONkZNUE5XVVJZ/LmpwZz9hdXRoPTBl/YmVmOGU2NzdiNmIx/M2IwZjcwNDIwOGVi/NzIwMzZkYzdlMjg3/NGY5Y2UwOTRjZTNi/YWMzMThkYWExMzk3/YjEmd2lkdGg9MTIw/MCZoZWlnaHQ9NjMw/JnNtYXJ0PXRydWU"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "트럼프, 새해 벽두에 이란 폭격하나… “아직 결정 안 해”",
-    "url": "https://www.chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34/",
-    "description": "도널드 트럼프 미국 대통령이 ... 악시오스 인터뷰에서 “아직 내려진 결정은 없다”고 했지만, 트럼프 정부가 이란에 대한 추가 공격을 검토한다는 사실이 알려지면서 국제 유가와 미국 국채 금리가 급등했다...",
-    "age": "10 hours ago",
-    "page_age": "2026-12-31T20:30:50",
-    "profile": {
-      "name": "Chosun Daily",
-      "url": "https://www.chosun.com/international/us/2027/01/01/35DZHOJ5YZBOBAUJZNVLQOCT34/"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "chosun.com",
-      "hostname": "www.chosun.com",
-      "favicon": "https://imgs.search.brave.com/HkZ-R4NmIEeqdvLQNcHlEhE8yV_77UVncFfX2NEKv8U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMjI3OWE5MDgy/YjkyMWJhNzU2MTIx/NDI0YjRlNTUyNWNi/ZjI0Zjk0MDI0NGU3/ZTYxNWE4NWNmYmU0/YWVhYzNhMS93d3cu/Y2hvc3VuLmNvbS8",
-      "path": "› international  › us  › 2027  › 01  › 01  › 35DZHOJ5YZBOBAUJZNVLQOCT34"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Z6phdL-9ZPj75Q2j1BS1_54O_H_Ixu61388e3dk2deU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y2hvc3VuLmNvbS9y/ZXNpemVyL3YyL1JU/UEZENVY1SFpJUkRD/U0lONkZNUE5XVVJZ/LmpwZz9hdXRoPTBl/YmVmOGU2NzdiNmIx/M2IwZjcwNDIwOGVi/NzIwMzZkYzdlMjg3/NGY5Y2UwOTRjZTNi/YWMzMThkYWExMzk3/YjEmd2lkdGg9MTIw/MCZoZWlnaHQ9NjMw/JnNtYXJ0PXRydWU"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "국제유가, 5년 만에 최대 연간 상승…브렌트유 올해 48%↑",
-    "url": "https://www.newspim.com/news/view/20270101000044",
-    "description": "[뉴욕=뉴스핌] 김민정 특파원 ... 트럼프 미국 대통령의 안보 고위 참모들이 이란 전쟁의 다음 단계를 논의했다는 소식에 예멘 후티 반군의 사우디아라비아 공격...",
-    "age": "10 hours ago",
-    "page_age": "2026-12-31T20:20:00",
-    "profile": {
-      "name": "Newspim",
-      "url": "https://www.newspim.com/news/view/20270101000044"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "newspim.com",
-      "hostname": "www.newspim.com",
-      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
-      "path": "› news  › view  › 20270101000044"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/4_-6Gj6jRCSuWYf0un4Mer5Tb9A8J8YQXPyeIS4g2K8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDI2LzA5/LzEwLzI2MDkxMDA4/MTE0NTgxNTBfODg1/X3RjLmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "트럼프 \"쿠바 드론, 마러라고 리조트 공격 가능성 보고받아\"",
     "url": "https://www.newspim.com/news/view/20270101000055",
     "description": "유럽증시, 트럼프의 이란 추가 공격 검토 소식에 약보합… 연간 기준 4년 연속 상승 ... [신년사] 오유경 식약처장 \"GMO 표시제·임신중지의약품 도입, 빈틈없이 관리\" [신년사] 김민석 \"성장의 과실 함께 나누는 민생 최우선 정치 실현\" [신년사] 조정식 \"국민 삶 나아지는 2027년…국회가 개헌 논의 주도하겠다\" 더보기 ... 트럼프 대통령은 31일 이스라엘이 ...",
-    "age": "10 hours ago",
+    "age": "19 hours ago",
     "page_age": "2026-12-31T20:16:00",
     "profile": {
       "name": "Newspim",
@@ -779,7 +800,7 @@
     "title": "이스라엘, 美 추가공습 가능성에 대비…\"對이란 공동 작전계획 수립\"(종합) - 뉴스1",
     "url": "https://news1.kr/world/middleeast-africa/6405123",
     "description": "이스라엘, 美 추가공습 가능성에 대비…\"對이란 공동 작전계획 수립\"(종합) 담배 4갑 훔친 중학생과 90만원에 합의…\"근데 영상을 올려?\" 되레 고소 · 초등생 합창단 2시간 기다리게 하더니…공연 시작하자 술판 \"애들이 뭔 죄\"[영상] 비트코인 3배 수익 낸 서동주…미국선 부동산, 한국선 주식 투자로 '폭망' 트럼프 \"이란 ...",
-    "age": "11 hours ago",
+    "age": "20 hours ago",
     "page_age": "2026-12-31T19:09:58",
     "profile": {
       "name": "News1",
@@ -801,7 +822,7 @@
     "title": "美 이란 재공격 가능성에…중재국 카타르·오만, 긴장 완화 논의 | 연합뉴스",
     "url": "https://www.yna.co.kr/view/AKR20270101004700099",
     "description": "(요하네스버그=연합뉴스) 나확진 특파원 = 미국이 이란에 대한 대규모 공격 재개를 검토 중이라는 미국 언론 보도가 나온 가운데 미국과 이란 사이...",
-    "age": "12 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T18:30:47",
     "profile": {
       "name": "Yonhap News Agency",
@@ -823,7 +844,7 @@
     "title": "美·이스라엘, 이란 합동 공격 계획 수립…수일 내 공습 재개 가능성 - 뉴스1",
     "url": "https://www.news1.kr/world/middleeast-africa/6405100",
     "description": "미국과 이스라엘이 이란을 합동 공격하기 위한 작전 계획을 마련했다고 이스라엘 현지 언론이 전했다.31일(현지시간) 이스라엘 매체 타임스오브이스라엘(TOI)은 이스 …",
-    "age": "16 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T15:02:13",
     "profile": {
       "name": "News1",
@@ -842,76 +863,10 @@
   },
   {
     "type": "news_result",
-    "title": "\"이스라엘군 경계태세 격상…미국과 이란 공격 준비\"",
-    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918942",
-    "description": "이 신문은 또 이스라엘군이 미군과 연합해 이란을 공격할 계획도 준비해 왔다고 보도했습니다. 보도에 따르면, 트럼프 대통령이 그제 참모들과 이란 대응 방안을 논의한 가운데 이스라엘 안보 당국자들은 이스라엘군의 경계 ...",
-    "age": "16 hours ago",
-    "page_age": "2026-12-31T14:50:42",
-    "profile": {
-      "name": "SBS",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918942"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "news.sbs.co.kr",
-      "hostname": "news.sbs.co.kr",
-      "favicon": "https://imgs.search.brave.com/r61hO9ILd2gC0g2yII6WI9pbn0if8wtV2v7Qe4p2-jY/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMGVmOTgwMzJk/OGJkZmE4N2JkN2Qy/N2YzYTEwYjY2ZmE0/YmRiYzViNThmODY1/MmM3OGVjODc3YTBk/Y2YwNTU0Mi9uZXdz/LnNicy5jby5rci8",
-      "path": "› news  › endPage.do"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/0o4iM1HV6aaNzTyt0ezRu3O5tSNOgkv9EyUeGUnPhz0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/c2JzLmNvLmtyL25l/d2ltZy9uZXdzLzIw/MjYxMjMxLzIwMjI1/NTQxOF8xMjgwLmpw/Zw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "미국증시 장초반 하락, 국제유가 6% 급등…마이크론·반도체 ETF 약세 | 김명수 기자 | 톱스타뉴스",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315479",
-    "description": "도널드 트럼프 미국 대통령이 이란에 대한 군사 공격 재개를 검토하고 있다는 보도가 나오면서 국제유가가 급등했다.",
-    "age": "16 hours ago",
-    "page_age": "2026-12-31T14:45:35",
-    "profile": {
-      "name": "Top Star News",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315479"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "topstarnews.net",
-      "hostname": "www.topstarnews.net",
-      "favicon": "https://imgs.search.brave.com/uH1piFrCa3lbDIzK5d3uKEzViuvzWtbqgfdg0FjbckA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYzI0ZmY3MWE3/ZGQ0Nzg1MzY1ZjM5/ZGIzNTlkYjg5OTU4/ZDEyODc2ZDY1YjAy/NjYzMDNkZjk5YjA4/ZmU2NDU0ZC93d3cu/dG9wc3Rhcm5ld3Mu/bmV0Lw",
-      "path": "› news  › articleView.html"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/0U18HGjxX4WFXSsvjXfH1Vsz8bqmj5SY6clhUizE6cU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/dG9wc3Rhcm5ld3Mu/bmV0L25ld3MvcGhv/dG8vMjAyNjEyLzE2/MzE1NDc5XzIxMzM2/NDNfNDUxNF9jcm9w/LmpwZw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 일제 하락…엔비디아·마이크론↓ vs 구리株 급등",
-    "url": "https://www.newspim.com/news/view/20261231001089",
-    "description": "◆ 이란 재공습 우려에 유가·국채 금리 동반 급등 · 이날 시장을 짓누른 것은 중동발 지정학적 불안과 이에 따른 국제유가 급등이다. 뉴욕타임스(NYT)는 전날 밤 미국과 이스라엘 정부 관계자들을 인용해 트럼프 대통령이 ...",
-    "age": "16 hours ago",
-    "page_age": "2026-12-31T14:10:00",
-    "profile": {
-      "name": "Newspim",
-      "url": "https://www.newspim.com/news/view/20261231001089"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "newspim.com",
-      "hostname": "www.newspim.com",
-      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
-      "path": "› news  › view  › 20261231001089"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/MUWseV8obHB11Gnwudi9rUNAIsXLQHtS4UDscDVvXj0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDIyLzA2/LzE2LzIyMDYxNjIx/MTg0NDczNTBfdDEu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "“이스라엘군, 경계 태세 격상···트럼프가 이란 공격 재개하면 동참 가능성” - 경향신문",
     "url": "https://www.khan.co.kr/article/202612312310001/",
-    "description": "도널드 트럼프 미국 대통령이 이란에 대한 대규모 공격 재개를 검토한다는 보도가 나온 가운데 이스라엘군이 경계 태세를 격상했다고 현지 일간 타임스오브이스라엘이 31일(현지시간) 전했다.",
-    "age": "16 hours ago",
+    "description": "J D 밴스 미국 부통령은 ... 알론 이스라엘 국가안보회의(NSC) 의장 겸 국가안보보좌관과 만났다. 알론 의장은 이날 아이젠코트 총리가 소집하는 안보 내각 회의에서 회동 내용을 보고할 예정이다. 타임스오브이스라엘은 다만 트럼프 대통령이 이란에 대한 또 ...",
+    "age": "1 day ago",
     "page_age": "2026-12-31T14:10:00",
     "profile": {
       "name": "Khan",
@@ -930,24 +885,24 @@
   },
   {
     "type": "news_result",
-    "title": "트럼프 이란 재공격 검토…국제유가 5% 급등 - 파이낸셜뉴스",
-    "url": "https://www.fnnews.com/news/202612312306579087",
-    "description": "【파이낸셜뉴스 뉴욕=이병철 특파원】 도널드 트럼프 미국 대통령이 이란에 대한 대규모 군사 공격 재개를 검토하고 있다는 소식에 국제유가가 6% 가까이 급등했다. 이란은 어느 때보다 전쟁 준비가 돼 있다며 강경 대응을 ...",
-    "age": "16 hours ago",
-    "page_age": "2026-12-31T14:08:24",
+    "title": "뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 일제 하락…엔비디아·마이크론↓ vs 구리株 급등",
+    "url": "https://www.newspim.com/news/view/20261231001089",
+    "description": "◆ 이란 재공습 우려에 유가·국채 금리 동반 급등 · 이날 시장을 짓누른 것은 중동발 지정학적 불안과 이에 따른 국제유가 급등이다. 뉴욕타임스(NYT)는 전날 밤 미국과 이스라엘 정부 관계자들을 인용해 트럼프 대통령이 ...",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T14:10:00",
     "profile": {
-      "name": "First News",
-      "url": "https://www.fnnews.com/news/202612312306579087"
+      "name": "Newspim",
+      "url": "https://www.newspim.com/news/view/20261231001089"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "fnnews.com",
-      "hostname": "www.fnnews.com",
-      "favicon": "https://imgs.search.brave.com/uCfRRJGRCgE3KsfFwxu2G-9VrCHOlsD9TrfUXR5T09U/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTQzN2JmYzg2/NDdjNDBmNzMxYWIx/N2U2ZmI5MDZlOGRh/ODljNGVkMmI4ZmU3/YTQ4NzgyNzhmN2E3/ZmQxYTUyYS93d3cu/Zm5uZXdzLmNvbS8",
-      "path": "› news  › 202612312306579087"
+      "netloc": "newspim.com",
+      "hostname": "www.newspim.com",
+      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
+      "path": "› news  › view  › 20261231001089"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/vXJ0axFYW-4E4FNXs8nsJOz5G7wiBFEdsoW2URiyKQE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbm5ld3MuY29t/L3Jlc291cmNlL21l/ZGlhL2ltYWdlLzIw/MjYvMTIvMjYvMjAy/NjEyMjYyMTQ5MjYy/MTczX2UuanBn"
+      "src": "https://imgs.search.brave.com/MUWseV8obHB11Gnwudi9rUNAIsXLQHtS4UDscDVvXj0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDIyLzA2/LzE2LzIyMDYxNjIx/MTg0NDczNTBfdDEu/anBn"
     }
   },
   {
@@ -955,7 +910,7 @@
     "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞",
     "url": "https://www.newspim.com/news/view/20261231001084",
     "description": "◆ 이란 재공습 가능성에 유가 급등…인플레 우려 재점화 · 이날 채권시장의 매도세에 불을 지핀 것은 중동발 지정학적 불안에 따른 국제유가 급등이었다. 뉴욕타임스(NYT)는 전날 밤 미국과 이스라엘 정부 관계자들을 인용해 ...",
-    "age": "18 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T12:48:00",
     "profile": {
       "name": "Newspim",
@@ -974,32 +929,10 @@
   },
   {
     "type": "news_result",
-    "title": "트럼프, 이란 대규모 재공습 검토…국제유가 6% 급등",
-    "url": "https://www.newspim.com/news/view/20261231001075",
-    "description": "뉴욕타임스(NYT)는 전날 밤 미국과 이스라엘 정부 관계자들을 인용해 트럼프 대통령이 이란에 대한 대규모 군사작전을 재개하는 방안을 진지하게 검토하고 있다고 보도했다.",
-    "age": "18 hours ago",
-    "page_age": "2026-12-31T12:14:00",
-    "profile": {
-      "name": "Newspim",
-      "url": "https://www.newspim.com/news/view/20261231001075"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "newspim.com",
-      "hostname": "www.newspim.com",
-      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
-      "path": "› news  › view  › 20261231001075"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/Dsi6gOJSIjXDmWWC8SpYGe7eD0-NVJIDI7-F_QZWVI4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDE4LzA1/LzE3LzE4MDUxNzAx/MzExMDgwMzFfdDEu/anBn"
-    }
-  },
-  {
-    "type": "news_result",
     "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran | US-Israel war on Iran News | Al Jazeera",
     "url": "https://aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
     "description": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-    "age": "18 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T12:12:55",
     "profile": {
       "name": "Al Jazeera",
@@ -1018,36 +951,11 @@
     "search_operators_fallback": false
   },
   {
-    "robots_decision": [
-      "ai-training-disallowed"
-    ],
-    "type": "news_result",
-    "title": "[CNN] 트럼프, 이란 대규모 공격 개시 검토중 - 포텐 터짐 최신순 - 에펨코리아",
-    "url": "https://www.fmkorea.com/best/10707740046",
-    "description": "이란이 기권할 때까지 가네 이란 망하길 기원해야지 이러다가 미국이 먼저 망하겠군 ... 솔직히 가족 죽고 햇가닥해서 미국본토가서 테러하먼 어쩔려고 원한은 수십년이 지나도 그대로인데 ... 나중에 밝혀진건데 트럼프 사실 1기때도 여기 저기 공격하자 ...",
-    "age": "18 hours ago",
-    "page_age": "2026-12-31T12:04:33",
-    "profile": {
-      "name": "FM Korea",
-      "url": "https://www.fmkorea.com/best/10707740046"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "fmkorea.com",
-      "hostname": "www.fmkorea.com",
-      "favicon": "https://imgs.search.brave.com/1UqMLpODoGuOGgFqYksJQvcudcQfc5NIpbUsjLyo7Ow/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYjhjNTc0MzI5/YTk5Y2JmZWYzYzI0/NTExZmIyYTY4ZWEz/NDE0ZGZkYWEyMDE2/NjFiODU0MTgzMWE2/YWUyNjE1NC93d3cu/Zm1rb3JlYS5jb20v",
-      "path": "› best  › 10707740046"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/MwzVzAlFSa45gEFWfRPtP4gdlzyLIzf17jjKScw48UI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5mbWtvcmVhLmNv/bS9maWxlcy9hdHRh/Y2gvbmV3NS8yMDI2/MTIzMS8xMDcwNzc0/MDA0Nl80ODY2MTZf/YzkxODQ1YmJhYTBk/NDJlNTM0MzE5NTZl/ZGFiMmQ5ZmUucG5n/P2M9MjAyNjEyMzEy/MTQ5NTg"
-    }
-  },
-  {
     "type": "news_result",
     "title": "이란, 미국 재공격에 경고 “중동 전체 위험”…국제유가 5%대 급등 | 김명수 기자 | 톱스타뉴스",
     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315403",
     "description": "○ 이란 “어느 때보다 전쟁 준비돼”…트럼프 최종 결정은 아직 · 아라그치 장관은 미국의 위협에 물러서지 않겠다는 입장을 분명히 했다. 로이터통신은 그가 어느 때보다 전쟁에 대비한 상태라고 강조했다고 전했다. 앞서 미국 뉴욕타임스(NYT)는 미국과 이스라엘 ...",
-    "age": "19 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T11:52:41",
     "profile": {
       "name": "Top Star News",
@@ -1066,10 +974,33 @@
   },
   {
     "type": "news_result",
+    "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack | US-Israel war on Iran | The Guardian",
+    "url": "https://theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "description": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T11:43:09",
+    "profile": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "theguardian.com",
+      "hostname": "theguardian.com",
+      "favicon": "https://imgs.search.brave.com/RUl9ybA9ntMGVUE4dG-E30SF5zaX2G90cR9BhutzZfI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3M2ZmODU1/Njg0MGQwZmU4ZmIx/MmExNWNkZTFkY2Q0/MzM2MDNmOWQxYWYz/MjZiZjQ4ZDIzMmYz/OTU5MmE2NC90aGVn/dWFyZGlhbi5jb20v",
+      "path": "› world  › 2026  › dec  › 31  › trump-us-mulling-new-iran-strikes-reports"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/mGh9LuJ7K5efW0_JxEI7Fri92B6kxbI5fuopJa7ruR8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmd1/aW0uY28udWsvaW1n/L21lZGlhLzAzMTZl/MGI1OTk2MzdkMDY2/NzJjODZhYmZjNmFm/ZDI4ZWE5ZWNiMmQv/MTA3XzBfMzUxOF8y/ODE1L21hc3Rlci8z/NTE4LmpwZz93aWR0/aD0xMjAwJmhlaWdo/dD02MzAmcXVhbGl0/eT04NSZhdXRvPWZv/cm1hdCZmaXQ9Y3Jv/cCZwcmVjcm9wPTQw/OjIxLG9mZnNldC14/NTAsb2Zmc2V0LXkw/Jm92ZXJsYXktYWxp/Z249Ym90dG9tJTJD/bGVmdCZvdmVybGF5/LXdpZHRoPTEwMHAm/b3ZlcmxheS1iYXNl/NjQ9TDJsdFp5OXpk/R0YwYVdNdmIzWmxj/bXhoZVhNdmRHY3Ra/R1ZtWVhWc2RDNXdi/bWMmZW5hYmxlPXVw/c2NhbGUmcz1lZWI4/MDBhOWQ5ZDI2Yzdk/MmEwYzg1NWQyMDlk/MzAyYg"
+    },
+    "search_operators_fallback": false
+  },
+  {
+    "type": "news_result",
     "title": "이스라엘, 아이젠코트 집권 이후에도 &apos;표적 암살&apos; 계속?… 이란 \"화학기업 CEO·과학자 암살 배후는 이스라엘\"",
     "url": "https://www.newspim.com/news/view/20261231001025",
     "description": "[런던=뉴스핌] 장일현 특파원 = 최근 이란에서 발생한 화학무기 개발 책임자 암살 사건은 이스라엘이 자행한 것이라고 이란의 반관영 타스님 통신이 30일(현지시각) 보도했다.",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T10:57:00",
     "profile": {
       "name": "Newspim",
@@ -1091,7 +1022,7 @@
     "title": "이란 \"미국 재공격 땐 중동 전체 위협…맞서 싸울 것\"",
     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918742",
     "description": "NYT는 또, 미 행정부 ... 이란 대응 방안을 논의했다면서 트럼프 대통령은 아직 최종 결정을 내리지 않은 것으로 전해졌다고 했습니다. 아라그치 장관의 이날 기자회견은 미국과 이스라엘의 공격으로 전쟁이 시작된 ...",
-    "age": "20 hours ago",
+    "age": "1 day ago",
     "page_age": "2026-12-31T10:16:19",
     "profile": {
       "name": "SBS",
@@ -1106,28 +1037,6 @@
     },
     "thumbnail": {
       "src": "https://imgs.search.brave.com/jb1LMGI5-T2RI_ybh32SPfy7HTPFeL_h2sydXuy9_SU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/c2JzLmNvLmtyL25l/d2ltZy9uZXdzLzIw/MjYxMTAzLzIwMjIz/NzI4OF8xMjgwLmpw/Zw"
-    }
-  },
-  {
-    "type": "news_result",
-    "title": "이스라엘도 경계 격상…불타는 호르무즈 | 채널A 뉴스",
-    "url": "https://ichannela.com/news/detail/000000566998.do",
-    "description": "[앵커] 이미 중동 호르무즈 쪽은 불타고, 폭발하고 격화되고 있습니다. 네타냐후에서 새 총리로 바뀌었지만 이스라엘, 호르무즈 경계를 격상하며, 미국의 대이란 추가 공습에 대비하고 있습니다. 장하얀 기자입니다. [기자...",
-    "age": "1 day ago",
-    "page_age": "2026-12-31T10:07:00",
-    "profile": {
-      "name": "iChannelA",
-      "url": "https://ichannela.com/news/detail/000000566998.do"
-    },
-    "meta_url": {
-      "scheme": "https",
-      "netloc": "ichannela.com",
-      "hostname": "ichannela.com",
-      "favicon": "https://imgs.search.brave.com/mgkVZN4gSqEmY703F8Mzxp4GS3IzLyBi8R8x5kLgNmg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTUzNGRiODA1/Mjc0MTBhNWEwMmZj/YzQ0ZWIwM2Q5N2Q0/MzY4YzkwNjJlMGRl/NjY5MDRlYjQ0YTFm/NDRmMTYyYi9pY2hh/bm5lbGEuY29tLw",
-      "path": "› news  › detail  › 000000566998.do"
-    },
-    "thumbnail": {
-      "src": "https://imgs.search.brave.com/RiPGv0dCATxKSBz2EkDp6C1G8GUX5JMZwa2qcq-HKNs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5pY2hhbm5lbGEu/Y29tL2ltYWdlcy9j/aGFubmVsYS8yMDI2/LzEyLzMxLzAwMDAw/MzIxNzU3MC8wMDAw/MDMyMTc1NzAyMDI2/MTIzMTE5MTcxNTg5/Ni53ZWJw"
     }
   },
   {
@@ -1176,9 +1085,32 @@
   },
   {
     "type": "news_result",
+    "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall | The Guardian",
+    "url": "https://theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+    "description": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too late, says Guardian foreign affairs commentator Simon Tisdall",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T07:00:43",
+    "profile": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "theguardian.com",
+      "hostname": "theguardian.com",
+      "favicon": "https://imgs.search.brave.com/RUl9ybA9ntMGVUE4dG-E30SF5zaX2G90cR9BhutzZfI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3M2ZmODU1/Njg0MGQwZmU4ZmIx/MmExNWNkZTFkY2Q0/MzM2MDNmOWQxYWYz/MjZiZjQ4ZDIzMmYz/OTU5MmE2NC90aGVn/dWFyZGlhbi5jb20v",
+      "path": "› commentisfree  › 2026  › dec  › 31  › trump-cuba-iran-war-disaster-2027-democrats"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/Z7zNDLhqXOBsmM7VvZFHJQ4GCSX9bCQMnWnw8Lp-sRo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmd1/aW0uY28udWsvaW1n/L21lZGlhL2IwMjJm/Y2E5ZTQ1MjgwNTFk/OTVhNjFhNTRkNDhm/NGJjYjc1MjNhNDQv/NDA2XzBfNDc0Ml8z/NzkyL21hc3Rlci80/NzQyLmpwZz93aWR0/aD0xMjAwJmhlaWdo/dD02MzAmcXVhbGl0/eT04NSZhdXRvPWZv/cm1hdCZmaXQ9Y3Jv/cCZwcmVjcm9wPTQw/OjIxLG9mZnNldC14/NTAsb2Zmc2V0LXkw/Jm92ZXJsYXktYWxp/Z249Ym90dG9tJTJD/bGVmdCZvdmVybGF5/LXdpZHRoPTEwMHAm/b3ZlcmxheS1iYXNl/NjQ9TDJsdFp5OXpk/R0YwYVdNdmIzWmxj/bXhoZVhNdmRHY3Ri/M0JwYm1sdmJuTXVj/RzVuJmVuYWJsZT11/cHNjYWxlJnM9NGY1/OGJhN2VjODg4NDdh/MzU2MmU1NzcxYjhl/OWE4Njg"
+    },
+    "search_operators_fallback": false
+  },
+  {
+    "type": "news_result",
     "title": "[취재파일] \"쿠바가 미국 공격? 터무니없고 위선적\"",
     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918265",
-    "description": "하��만 만약 미국이 그러한 결정을 내린다면, 우리는 스스로를 방어할 준비가 되어 있다. 침략받은 건 우리다. 앞으로의 상황이 어떻게 전개될지는 침략자의 행동에 달려 있다.\" ― 쿠바가 이란 등지에서 공격용 드론을 수입해 ...",
+    "description": "하지만 만약 미국이 그러한 결정을 내린다면, 우리는 스스로를 방어할 준비가 되어 있다. 침략받은 건 우리다. 앞으로의 상황이 어떻게 전개될지는 침략자의 행동에 달려 있다.\" ― 쿠바가 이란 등지에서 공격용 드론을 수입해 ...",
     "age": "1 day ago",
     "page_age": "2026-12-31T06:23:48",
     "profile": {
@@ -1221,25 +1153,92 @@
   },
   {
     "type": "news_result",
-    "title": "[종합] \"트럼프, 대이란 추가 공습 검토\"...마러라고서 안보 회의",
-    "url": "https://www.newspim.com/news/view/20261231000622",
-    "description": "[서울=뉴스핌] 최원진 기자= 도널드 트럼프 미국 대통령이 이란에 대한 대규모 군사 공격을 재개하는 방안을 진지하게 검토하고 있다고 뉴욕타임스(NYT)가 30일(현지시간) 미국과 이스라엘 당국자들을 인용해 보도했다.",
+    "title": "쿠바 공습 이어 이란도 다시 때리나…“트럼프, 대규모 공격 재개 검토” | 중앙일보",
+    "url": "https://joongang.co.kr/article/25492457",
+    "description": "쿠바 공습을 단행한 도널드 트럼프 미국 대통령이 이란에 대한 대규모 군사작전 재개를 심각하게 검토 중인 것으로 전해졌다. 미 일간 뉴욕타임스(NYT)는 30일(현지시간) 복수의 소식통을 인용해 미 행정부 당국자들이 ...",
     "age": "1 day ago",
-    "page_age": "2026-12-31T05:23:00",
+    "page_age": "2026-12-31T05:58:29",
     "profile": {
-      "name": "Newspim",
-      "url": "https://www.newspim.com/news/view/20261231000622"
+      "name": "JoongAng Ilbo",
+      "url": "https://joongang.co.kr/article/25492457"
     },
     "meta_url": {
       "scheme": "https",
-      "netloc": "newspim.com",
-      "hostname": "www.newspim.com",
-      "favicon": "https://imgs.search.brave.com/dGQ7H3SC3biYD_7_oaRJx7PSEsBmuR8eminhDA_c1PI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjk2MDlkZDA0/NzM3MmY1MTYxZDYz/ZmU5MzQ3ODcyNTRm/ZTNmNzRmMzU5ZjUw/OGNmMGQyZDAxOWUz/NmFiNjk0ZC93d3cu/bmV3c3BpbS5jb20v",
-      "path": "› news  › view  › 20261231000622"
+      "netloc": "joongang.co.kr",
+      "hostname": "joongang.co.kr",
+      "favicon": "https://imgs.search.brave.com/iZddyoqaMLv2rws9QeZaVJr3v_LVJxnhyjTCCtPKUws/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMzQ0YjhjY2Yz/MjY1OTA2YjQ1ZGE2/ZWVkNmJmNTFlMzIx/ZjE4YWZiMzRkNDli/NWJhNDk3MzdlOTIy/MzEyN2Y0Ny9qb29u/Z2FuZy5jby5rci8",
+      "path": "› article  › 25492457"
     },
     "thumbnail": {
-      "src": "https://imgs.search.brave.com/VBcsIob3CqJSHuWd3NZdHlH8NgfZxM90IWMWRVgypX0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/bmV3c3BpbS5jb20v/bmV3cy8yMDI2LzEy/LzMxLzI2MTIzMTE0/MTgxODk5NDBfNzM3/X3RjLmpwZw"
+      "src": "https://imgs.search.brave.com/PzRABgVStXaU3cFYzpavYQx_OjFKCmmA6h9JnpP-6cA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wZHMu/am9vbmdhbmcuY28u/a3IvbmV3cy9jb21w/b25lbnQvaHRtbHBo/b3RvX21tZGF0YS8y/MDI2MTIvMzEvYWU4/NTBmOWEtY2UyZS00/Yjk1LTljMjYtYzE3/MDQwZGZhOGRmLmpw/Zw"
     }
+  },
+  {
+    "type": "news_result",
+    "title": "쿠바 공습 이틀 만에 다시 이란?… 트럼프, 대규모 공격 재개 검토 | 세계일보",
+    "url": "https://www.segye.com/newsView/20261231510097",
+    "description": "호르무즈 해협에서 이란의 ... 것이다. 30일(현지시간) 미 일간 뉴욕타임스(NYT)는 미국과 이스라엘 당국자들을 인용해 트럼프 대통령이 대규모 이란 공격 재개를 심각하게 검토하고 있다고 보도했다....",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T05:36:16",
+    "profile": {
+      "name": "Sekye",
+      "url": "https://www.segye.com/newsView/20261231510097"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "segye.com",
+      "hostname": "www.segye.com",
+      "favicon": "https://imgs.search.brave.com/Qv5nhdVSSjgdEFLwGf8TCxLd3obCcDnot4K-YtdZngI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvM2RiNTZlMDgx/YWU1NGQzY2Y0NDIy/YTYzODQwZjZhYTRk/N2Q3ZTA3NmM2YTY2/N2NiNjhjNTg1NTVl/OWM4YTIyNC93d3cu/c2VneWUuY29tLw",
+      "path": "› newsView  › 20261231510097"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/Oy5BiFSfa0KXzFvBUZjiUNOGdFFgV8G7gzUw9RXdIY4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/c2VneWUuY29tL2Nv/bnRlbnQvaW1hZ2Uv/MjAyNi8xMi8zMS8y/MDI2MTIzMTUxMDI5/MC5qcGc"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "트럼프, 쿠바 이어 이란 재타격 저울질…“마러라고 안보회의 소집” | 채널A 뉴스",
+    "url": "https://ichannela.com/news/detail/000000566955.do",
+    "description": "도널드 트럼프 미 대통령이 22일(현지시각) 가디 아이젠코트 이스라엘 총리와 회담했다. 트럼프는 회담 직전 쿠바 공격이 임박하지 않았다고 밝혔다. 사진=AP/뉴시스 도널드 트럼프 미국 대통령이 쿠바 공습에 이어 이란에 대한 ...",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T05:36:00",
+    "profile": {
+      "name": "iChannelA",
+      "url": "https://ichannela.com/news/detail/000000566955.do"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "ichannela.com",
+      "hostname": "ichannela.com",
+      "favicon": "https://imgs.search.brave.com/mgkVZN4gSqEmY703F8Mzxp4GS3IzLyBi8R8x5kLgNmg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMTUzNGRiODA1/Mjc0MTBhNWEwMmZj/YzQ0ZWIwM2Q5N2Q0/MzY4YzkwNjJlMGRl/NjY5MDRlYjQ0YTFm/NDRmMTYyYi9pY2hh/bm5lbGEuY29tLw",
+      "path": "› news  › detail  › 000000566955.do"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/75mWPiyI4c-6k6u-P3BJ4hvVXXcWH4ztAr7q3RVhsog/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZS5pY2hhbm5lbGEu/Y29tL2ltYWdlcy9j/aGFubmVsYS8yMDI2/LzEyLzMxLzAwMDAw/MzIxNzIwNC8wMDAw/MDMyMTcyMDQyMDI2/MTIzMTE0MzczODkx/OC53ZWJw"
+    }
+  },
+  {
+    "type": "news_result",
+    "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted | Iran | The Guardian",
+    "url": "https://theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+    "description": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it",
+    "age": "1 day ago",
+    "page_age": "2026-12-31T05:00:40",
+    "profile": {
+      "name": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline"
+    },
+    "meta_url": {
+      "scheme": "https",
+      "netloc": "theguardian.com",
+      "hostname": "theguardian.com",
+      "favicon": "https://imgs.search.brave.com/RUl9ybA9ntMGVUE4dG-E30SF5zaX2G90cR9BhutzZfI/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMmY3M2ZmODU1/Njg0MGQwZmU4ZmIx/MmExNWNkZTFkY2Q0/MzM2MDNmOWQxYWYz/MjZiZjQ4ZDIzMmYz/OTU5MmE2NC90aGVn/dWFyZGlhbi5jb20v",
+      "path": "› world  › 2026  › dec  › 31  › trump-iran-us-president-timeline"
+    },
+    "thumbnail": {
+      "src": "https://imgs.search.brave.com/BHbVPoxdhbxXl1YJCY9n4su33dnI9sxJ4vVl1kbUKy4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLmd1/aW0uY28udWsvaW1n/L21lZGlhL2E4YzZk/ZTYxOGEzYzg0OTU4/Zjk5NjM5MDBmODE4/OWI5YjUwZTM2NWMv/NjgyXzBfNjQ0Ml81/MTUyL21hc3Rlci82/NDQyLmpwZz93aWR0/aD0xMjAwJmhlaWdo/dD02MzAmcXVhbGl0/eT04NSZhdXRvPWZv/cm1hdCZmaXQ9Y3Jv/cCZwcmVjcm9wPTQw/OjIxLG9mZnNldC14/NTAsb2Zmc2V0LXkw/Jm92ZXJsYXktYWxp/Z249Ym90dG9tJTJD/bGVmdCZvdmVybGF5/LXdpZHRoPTEwMHAm/b3ZlcmxheS1iYXNl/NjQ9TDJsdFp5OXpk/R0YwYVdNdmIzWmxj/bXhoZVhNdmRHY3Ra/R1ZtWVhWc2RDNXdi/bWMmZW5hYmxlPXVw/c2NhbGUmcz1mZGVi/MmFmNzNlZDIwODg4/N2Y2NTkzM2ZmZTE4/MmRmMw"
+    },
+    "search_operators_fallback": false
   },
   {
     "type": "news_result",
@@ -1268,7 +1267,7 @@
     "title": "Iran war updates: Araghchi warns any US attack threatens the entire region | US-Israel war on Iran News | Al Jazeera",
     "url": "https://aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
     "description": "These were the updates on the US-Israel war on Iran from Thursday, December 31, 2026.",
-    "age": "1 day ago",
+    "age": "2 days ago",
     "page_age": "2026-12-31T00:00:00",
     "profile": {
       "name": "Al Jazeera",
